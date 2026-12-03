@@ -1,0 +1,17 @@
+[0;93m2026-12-03 22:30:26.816355616 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 43: The Kentucky Bend
+  audio 59.6s
+  segment 1/8 [title] 4.7s
+  segment 2/8 [map] 9.4s
+  segment 3/8 [card] 6.7s
+  - skip File:Birds Point-New Madrid Flow.jpg: looks like a chart/blank
+  WIKI File:A tiny island on the Mississippi River at the New Madrid Water Route in New Madrid, Missouri (32fc0639-be0c-4698-9e1c-0bb5c6e73585).JPG (Public domain)
+  segment 4/8 [image] 11.9s
+  segment 5/8 [card] 8.5s
+  segment 6/8 [card] 6.5s
+  WIKI File:Efmo_View_from_Fire_Point.jpg (Public domain)
+  segment 7/8 [image] 7.6s
+  - skip File:Mississippi River Sunset.jpg: license 'CC BY-SA 4.0'
+  WIKI File:Mississippi River at sunset in Palisade, Minnesota.jpg (CC BY 2.0)
+  segment 8/8 [end] 4.2s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s043.mp4 (9.4 MB)

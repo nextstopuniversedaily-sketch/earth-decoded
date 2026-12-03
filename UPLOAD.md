@@ -1586,7 +1586,33 @@ A solo 19 km de Terranova están San Pedro y Miquelón: islas francesas donde se
 ## 49. Mon Jan 4, 12:00 PM · Short
 **Why Can't You Drive to This Part of Kentucky Without Leaving Kentucky? 🇺🇸🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s043.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s043.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s043.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s043.es.srt)
+
+**Title** (copy):
+```text
+Why Can't You Drive to This Part of Kentucky Without Leaving Kentucky? 🇺🇸🤯 #shorts
+```
+**Description** (copy):
+```text
+The Kentucky Bend is a loop of land in the Mississippi River that belongs to Kentucky but doesn't touch it. The only road in comes from Tennessee, and in 2020 just 9 people lived there.
+#KentuckyBend #Kentucky #Tennessee #Mississippi #StrangeBorders #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+kentucky bend, exclave, kentucky, tennessee, mississippi river, strange borders, us states, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué no puedes llegar en auto a esta parte de Kentucky sin salir de Kentucky? 🇺🇸🤯 #shorts
+```
+```text
+La curva de Kentucky es un pedazo de tierra en un meandro del río Misisipi que pertenece a Kentucky pero no lo toca. La única carretera llega desde Tennessee, y en 2020 solo vivían ahí 9 personas.
+#Kentucky #Tennessee #Misisipi #Fronteras #shorts
+```
+</details>
 
 ## 50. Tue Jan 5, 12:00 PM · Short
 **Why Is Michigan Split Into Two Pieces? 🇺🇸🤯 #shorts**
