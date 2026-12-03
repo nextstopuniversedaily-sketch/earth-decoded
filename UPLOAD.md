@@ -1710,7 +1710,33 @@ El país, la Ciudad de México y el Estado de México son tres lugares distintos
 ## 53. Fri Jan 8, 12:00 PM · Short
 **Why Is This American Lake Saltier Than the Ocean? 🇺🇸🧂🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s047.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s047.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s047.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s047.es.srt)
+
+**Title** (copy):
+```text
+Why Is This American Lake Saltier Than the Ocean? 🇺🇸🧂🤯 #shorts
+```
+**Description** (copy):
+```text
+Utah's Great Salt Lake is 3 to 5 times saltier than the ocean. It has no outlet: water leaves only by evaporating, and the salt stays behind. It is what's left of Ice Age Lake Bonneville, and in 2022 it hit its lowest level ever recorded.
+#GreatSaltLake #Utah #SaltLake #LakeBonneville #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+great salt lake, utah, salt lake, lake bonneville, pink lake, weird lakes, geography facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué este lago de EE. UU. es más salado que el mar? 🇺🇸🧂🤯 #shorts
+```
+```text
+El Gran Lago Salado de Utah es de 3 a 5 veces más salado que el mar. No tiene salida: el agua solo se va al evaporarse y la sal se queda. En 2022 llegó a su nivel más bajo registrado.
+#GranLagoSalado #Utah #shorts
+```
+</details>
 
 ## 54. Sat Jan 9, 11:00 AM · Long video
 **Why You'd Never Survive the Sahara Desert**
