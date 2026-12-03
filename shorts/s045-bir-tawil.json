@@ -1,0 +1,188 @@
+{
+ "number": 45,
+ "publish": "2027-01-06 12:00",
+ "kicker": "NO MAN'S LAND",
+ "title": "Bir Tawil",
+ "subtitle": "The land no country wants",
+ "yt_title": "Why Does No Country on Earth Want This Land? 🇪🇬🇸🇩🤯 #shorts",
+ "yt_title_es": "¿Por qué ningún país del mundo quiere esta tierra? 🇪🇬🇸🇩🤯 #shorts",
+ "description": "Bir Tawil, 2,060 km² of desert between Egypt and Sudan, is one of the only places on Earth no country claims. Two British borders from 1899 and 1902 explain why: claiming it would mean giving up the much bigger Halaib Triangle.\n#BirTawil #Egypt #Sudan #NoMansLand #Borders #EarthDecoded #shorts",
+ "description_es": "Bir Tawil, 2,060 km² de desierto entre Egipto y Sudán, es uno de los pocos lugares del mundo que ningún país reclama. Reclamarlo significaría renunciar al triángulo de Halaib, mucho más grande.\n#BirTawil #Egipto #Sudán #Fronteras #shorts",
+ "tags": [
+  "bir tawil",
+  "terra nullius",
+  "no man's land",
+  "egypt sudan border",
+  "halaib triangle",
+  "strange borders",
+  "geography facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "map": {
+   "extent": [
+    25,
+    40,
+    15,
+    27
+   ],
+   "highlight": [
+    "Egypt",
+    "Sudan"
+   ],
+   "marker": [
+    33.75,
+    21.87
+   ],
+   "label": "Bir Tawil",
+   "line": [
+    [
+     24,
+     22
+    ],
+    [
+     38,
+     22
+    ]
+   ],
+   "line_label": "22°N"
+  },
+  "white": "NOBODY",
+  "accent": "WANTS THIS",
+  "badge": "FREE LAND?!"
+ },
+ "segments": [
+  {
+   "text": "Why does no country on Earth want this land?",
+   "es": "¿Por qué ningún país del mundo quiere esta tierra?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Satellite image of Bir Tawil.jpg"
+    ],
+    "commons": [
+     "Nubian Desert"
+    ],
+    "query": "Sahara desert"
+   }
+  },
+  {
+   "text": "This is Bir Tawil, a patch of desert between Egypt and Sudan. It's one of the only places on Earth that no country claims.",
+   "es": "Este es Bir Tawil, un pedazo de desierto entre Egipto y Sudán. Es uno de los pocos lugares del mundo que ningún país reclama.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     25,
+     40,
+     15,
+     27
+    ],
+    "highlight": [
+     "Egypt",
+     "Sudan"
+    ],
+    "marker": [
+     33.75,
+     21.87
+    ],
+    "label": "Bir Tawil",
+    "line": [
+     [
+      24,
+      22
+     ],
+     [
+      38,
+      22
+     ]
+    ],
+    "line_label": "22nd parallel"
+   },
+   "headline": "BIR TAWIL"
+  },
+  {
+   "text": "It covers about two thousand sixty square kilometers. That's bigger than the whole city of Houston.",
+   "es": "Mide unos dos mil sesenta kilómetros cuadrados. Es más grande que toda la ciudad de Houston.",
+   "visual": {
+    "type": "card",
+    "big": "2,060 KM²",
+    "label": "that nobody claims",
+    "sub": "about 795 square miles"
+   }
+  },
+  {
+   "text": "In 1899, the British drew a straight border along the twenty-second parallel. Then in 1902, they drew a second, wiggly line, based on where local tribes actually lived.",
+   "es": "En 1899, los británicos trazaron una frontera recta sobre el paralelo veintidós. Luego, en 1902, trazaron una segunda línea irregular, según dónde vivían realmente las tribus locales.",
+   "visual": {
+    "type": "card",
+    "big": "1899 vs 1902",
+    "label": "two different borders",
+    "sub": "drawn by the British"
+   }
+  },
+  {
+   "text": "Here's the catch. Right next door is the Halaib Triangle, about ten times bigger, with a coast on the Red Sea.",
+   "es": "Aquí está el truco. Justo al lado está el triángulo de Halaib, unas diez veces más grande y con costa en el mar Rojo.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     30,
+     39,
+     19,
+     25
+    ],
+    "highlight": [
+     "Egypt",
+     "Sudan"
+    ],
+    "marker": [
+     35.6,
+     22.5
+    ],
+    "label": "Halaib Triangle"
+   },
+   "headline": "THE HALAIB TRIANGLE"
+  },
+  {
+   "text": "Egypt follows the 1899 line, which gives it Halaib. Sudan follows the 1902 line, which also gives it Halaib. Each line hands Bir Tawil to the other side, so claiming it would mean giving up the better prize.",
+   "es": "Egipto usa la línea de 1899, que le da Halaib. Sudán usa la de 1902, que también le da Halaib. Cada línea le deja Bir Tawil al otro, así que reclamarlo significaría renunciar al premio mayor.",
+   "visual": {
+    "type": "card",
+    "big": "BOTH WANT",
+    "label": "the Halaib Triangle",
+    "sub": "nobody wants Bir Tawil"
+   }
+  },
+  {
+   "text": "So Bir Tawil stays empty: no towns, no roads, no sea. People have planted flags here and declared their own countries, but no government recognizes any of them.",
+   "es": "Así que Bir Tawil sigue vacío: sin pueblos, sin caminos, sin mar. Hay gente que ha puesto banderas y declarado sus propios países, pero ningún gobierno los reconoce.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "African Nubian desert near Aswan, Egypt.jpg"
+    ],
+    "commons": [
+     "Nubian Desert"
+    ],
+    "query": "desert dunes"
+   },
+   "headline": "NO MAN'S LAND"
+  },
+  {
+   "text": "If you claimed it, what would you name your country? Tell me in the comments.",
+   "es": "Si lo reclamaras, ¿cómo le pondrías a tu país? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Camels in Nubian desert, Aswan, Egypt.jpg"
+    ],
+    "commons": [
+     "Nubian Desert camels"
+    ],
+    "query": "desert",
+    "big": "YOUR COUNTRY?"
+   }
+  }
+ ]
+}

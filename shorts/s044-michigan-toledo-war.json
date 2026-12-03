@@ -1,0 +1,163 @@
+{
+ "number": 44,
+ "publish": "2027-01-05 12:00",
+ "kicker": "LAND DEAL",
+ "title": "Michigan",
+ "subtitle": "Why is Michigan split into two pieces?",
+ "yt_title": "Why Is Michigan Split Into Two Pieces? 🇺🇸🤯 #shorts",
+ "yt_title_es": "¿Por qué Michigan está partido en dos pedazos? 🇺🇸🤯 #shorts",
+ "description": "In 1835 Michigan and Ohio sent militias to fight over the Toledo Strip. Ohio got Toledo; Michigan got statehood in 1837 and most of the Upper Peninsula, which later turned out to be full of copper and iron.\n#Michigan #ToledoWar #UpperPeninsula #Ohio #USHistory #EarthDecoded #shorts",
+ "description_es": "En 1835, Michigan y Ohio enviaron milicias a pelear por la franja de Toledo. Ohio se quedó con Toledo; Michigan obtuvo la categoría de estado en 1837 y casi toda la Península Superior, que resultó estar llena de cobre y hierro.\n#Michigan #GuerraDeToledo #Ohio #shorts",
+ "tags": [
+  "toledo war",
+  "michigan",
+  "upper peninsula",
+  "ohio",
+  "toledo strip",
+  "us states",
+  "history of borders",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Pictured Rocks National Lakeshore, Michigan.jpg"
+  ],
+  "commons": [
+   "Pictured Rocks"
+  ],
+  "query": "Pictured Rocks Michigan",
+  "white": "OHIO TOOK TOLEDO",
+  "accent": "MICHIGAN GOT THIS",
+  "badge": "THE TOLEDO WAR",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why is Michigan split into two pieces?",
+   "es": "¿Por qué Michigan está partido en dos pedazos?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Mackinac Bridge from the air3.jpg"
+    ],
+    "commons": [
+     "Mackinac Bridge"
+    ],
+    "query": "Mackinac Bridge"
+   }
+  },
+  {
+   "text": "Michigan is made of two peninsulas. The northern one, the Upper Peninsula, doesn't even touch the rest of the state. It's attached to Wisconsin instead.",
+   "es": "Michigan está formado por dos penínsulas. La del norte, la Península Superior, ni siquiera toca el resto del estado. Está pegada a Wisconsin.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -93,
+     -80,
+     40.5,
+     48.5
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -86.5,
+     46.4
+    ],
+    "label": "Upper Peninsula"
+   },
+   "headline": "TWO MICHIGANS"
+  },
+  {
+   "text": "It all started with a fight over Toledo. In the 1830s, both Michigan and Ohio claimed a strip of land along their border, because an old map put the bottom of Lake Michigan in the wrong place.",
+   "es": "Todo empezó con un pleito por Toledo. En los años 1830, Michigan y Ohio reclamaban una franja de tierra en su frontera, porque un mapa viejo puso el extremo sur del lago Míchigan en el lugar equivocado.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Adams Street (aerial view), Toledo, Ohio.jpg"
+    ],
+    "commons": [
+     "Toledo Ohio skyline"
+    ],
+    "query": "Toledo Ohio"
+   },
+   "headline": "THE TOLEDO STRIP"
+  },
+  {
+   "text": "The Toledo Strip covered four hundred sixty-eight square miles.",
+   "es": "La franja de Toledo medía unos mil doscientos diez kilómetros cuadrados.",
+   "visual": {
+    "type": "card",
+    "big": "468 MI²",
+    "label": "the Toledo Strip",
+    "sub": "about 1,210 km²"
+   }
+  },
+  {
+   "text": "In 1835, both states sent militias. They called it the Toledo War, but nobody died. The worst injury was a deputy sheriff stabbed with a penknife.",
+   "es": "En 1835, ambos estados enviaron milicias. Le llamaron la Guerra de Toledo, pero nadie murió. La peor herida fue la de un ayudante del sheriff, apuñalado con una navaja.",
+   "visual": {
+    "type": "card",
+    "big": "1835",
+    "label": "the Toledo War",
+    "sub": "zero deaths, one penknife"
+   }
+  },
+  {
+   "text": "Congress gave Toledo to Ohio. As a consolation prize, Michigan became a state in 1837, and got most of the Upper Peninsula, a cold, remote wilderness many saw as a bad trade.",
+   "es": "El Congreso le dio Toledo a Ohio. Como premio de consolación, Michigan se convirtió en estado en 1837 y recibió casi toda la Península Superior, una tierra fría y remota que muchos vieron como un mal trato.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -93,
+     -80,
+     40.5,
+     48.5
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -83.55,
+     41.65
+    ],
+    "label": "Toledo"
+   },
+   "headline": "OHIO GETS TOLEDO"
+  },
+  {
+   "text": "Then miners found copper and iron there, and the Upper Peninsula became one of America's great mining regions. Today, the five-mile Mackinac Bridge joins the two halves.",
+   "es": "Luego los mineros encontraron cobre y hierro, y la Península Superior se volvió una de las grandes regiones mineras de Estados Unidos. Hoy, el puente Mackinac, de unos ocho kilómetros, une las dos mitades.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pictured Rocks National Lakeshore, Michigan7.jpg"
+    ],
+    "commons": [
+     "Pictured Rocks"
+    ],
+    "query": "Lake Superior cliffs"
+   },
+   "headline": "THE BETTER DEAL?"
+  },
+  {
+   "text": "So who really won the Toledo War? Tell me in the comments.",
+   "es": "Entonces, ¿quién ganó de verdad la Guerra de Toledo? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Mackinac Bridge, Michigan1.jpg"
+    ],
+    "commons": [
+     "Mackinac Bridge"
+    ],
+    "query": "Mackinac Bridge",
+    "big": "WHO WON?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "number": 46,
+ "publish": "2027-01-07 12:00",
+ "kicker": "MEXICO FACTS",
+ "title": "Mexico, Mexico",
+ "subtitle": "Why does Mexico have a state called Mexico?",
+ "yt_title": "Why Does Mexico Have a State Called Mexico? 🇲🇽🤯 #shorts",
+ "yt_title_es": "¿Por qué México tiene un estado que se llama México? 🇲🇽🤯 #shorts",
+ "description": "The country of Mexico, Mexico City and the State of Mexico are three different places. The name comes from the Mexica city of Mexico-Tenochtitlan. The State of Mexico, with almost 17 million people, is the most populous state, and its capital is Toluca.\n#Mexico #MexicoCity #EstadoDeMexico #CDMX #Geography #EarthDecoded #shorts",
+ "description_es": "El país, la Ciudad de México y el Estado de México son tres lugares distintos. El nombre viene de México-Tenochtitlan. El Estado de México, con casi 17 millones de habitantes, es el más poblado, y su capital es Toluca.\n#México #CDMX #Edomex #shorts",
+ "tags": [
+  "mexico",
+  "state of mexico",
+  "mexico city",
+  "estado de mexico",
+  "cdmx",
+  "tenochtitlan",
+  "mexico facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Mexico City from above.jpg"
+  ],
+  "commons": [
+   "Mexico City aerial"
+  ],
+  "query": "Mexico City",
+  "white": "3 MEXICOS",
+  "accent": "IN 1 MEXICO?!",
+  "badge": "COUNTRY • STATE • CITY",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why does Mexico have a state called Mexico?",
+   "es": "¿Por qué México tiene un estado que se llama México?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Mexico City from above.jpg"
+    ],
+    "commons": [
+     "Mexico City aerial"
+    ],
+    "query": "Mexico City"
+   }
+  },
+  {
+   "text": "There's the country of Mexico, there's Mexico City, and there's the State of Mexico. Three different places, one name.",
+   "es": "Está el país, México. Está la Ciudad de México. Y está el Estado de México. Tres lugares distintos, un solo nombre.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -118,
+     -86,
+     14,
+     33
+    ],
+    "highlight": [
+     "Mexico"
+    ],
+    "marker": [
+     -99.13,
+     19.43
+    ],
+    "label": "Mexico City"
+   },
+   "headline": "3 MEXICOS"
+  },
+  {
+   "text": "It all starts with a city. In 1325, the Mexica, better known as the Aztecs, founded Mexico-Tenochtitlan on an island in a lake. The Spanish later built Mexico City right on top of it.",
+   "es": "Todo empieza con una ciudad. En 1325, los mexicas fundaron México-Tenochtitlan en una isla en medio de un lago. Después, los españoles construyeron la Ciudad de México encima.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "México Pintoresco Zocalo Plaza Mayor.jpg"
+    ],
+    "wiki": [
+     "Zócalo"
+    ],
+    "query": "Mexico City Zocalo"
+   },
+   "headline": "MEXICO-TENOCHTITLAN"
+  },
+  {
+   "text": "When the country won its independence in 1821, it took its name from its capital.",
+   "es": "Cuando el país consiguió su independencia en 1821, tomó su nombre de su capital.",
+   "visual": {
+    "type": "card",
+    "big": "1821",
+    "label": "independence",
+    "sub": "the country took the city's name"
+   }
+  },
+  {
+   "text": "The State of Mexico wraps around Mexico City on three sides. With almost seventeen million people, it's the most populous state in the country.",
+   "es": "El Estado de México rodea a la Ciudad de México por tres lados. Con casi diecisiete millones de habitantes, es el estado más poblado del país.",
+   "visual": {
+    "type": "card",
+    "big": "17 MILLION",
+    "label": "people in the State of Mexico",
+    "sub": "the most of any state"
+   }
+  },
+  {
+   "text": "And its capital isn't Mexico City. It's Toluca, near the snowy Nevado de Toluca volcano.",
+   "es": "Y su capital no es la Ciudad de México. Es Toluca, cerca del volcán Nevado de Toluca.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Nevado de Toluca Xinantécatl 27.jpg"
+    ],
+    "wiki": [
+     "Nevado de Toluca"
+    ],
+    "query": "Nevado de Toluca"
+   },
+   "headline": "CAPITAL: TOLUCA"
+  },
+  {
+   "text": "And Mexico City? Until 2016, it was the Federal District, the D.F. Now it's officially Ciudad de México, a federal entity much like a state.",
+   "es": "¿Y la Ciudad de México? Hasta 2016 era el Distrito Federal, el D.F. Ahora es oficialmente la Ciudad de México, una entidad federativa parecida a un estado.",
+   "visual": {
+    "type": "card",
+    "big": "2016",
+    "label": "the D.F. became CDMX",
+    "sub": "Mexico City, its own entity"
+   }
+  },
+  {
+   "text": "Did you know the difference? Tell me in the comments.",
+   "es": "¿Sabías la diferencia? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Mexico City-04.jpg"
+    ],
+    "commons": [
+     "Palacio de Bellas Artes"
+    ],
+    "query": "Mexico City",
+    "big": "¡VIVA MÉXICO!"
+   }
+  }
+ ]
+}

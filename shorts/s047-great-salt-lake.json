@@ -1,0 +1,156 @@
+{
+ "number": 47,
+ "publish": "2027-01-08 12:00",
+ "kicker": "WEIRD LAKES",
+ "title": "Great Salt Lake",
+ "subtitle": "Why is this lake saltier than the ocean?",
+ "yt_title": "Why Is This American Lake Saltier Than the Ocean? 🇺🇸🧂🤯 #shorts",
+ "yt_title_es": "¿Por qué este lago de EE. UU. es más salado que el mar? 🇺🇸🧂🤯 #shorts",
+ "description": "Utah's Great Salt Lake is 3 to 5 times saltier than the ocean. It has no outlet: water leaves only by evaporating, and the salt stays behind. It is what's left of Ice Age Lake Bonneville, and in 2022 it hit its lowest level ever recorded.\n#GreatSaltLake #Utah #SaltLake #LakeBonneville #Geography #EarthDecoded #shorts",
+ "description_es": "El Gran Lago Salado de Utah es de 3 a 5 veces más salado que el mar. No tiene salida: el agua solo se va al evaporarse y la sal se queda. En 2022 llegó a su nivel más bajo registrado.\n#GranLagoSalado #Utah #shorts",
+ "tags": [
+  "great salt lake",
+  "utah",
+  "salt lake",
+  "lake bonneville",
+  "pink lake",
+  "weird lakes",
+  "geography facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Spiral Jetty, United States (Unsplash).jpg"
+  ],
+  "wiki": [
+   "Spiral Jetty"
+  ],
+  "query": "Great Salt Lake",
+  "white": "SALTIER",
+  "accent": "THAN THE OCEAN",
+  "badge": "UP TO 5x",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why is this lake in Utah saltier than the ocean?",
+   "es": "¿Por qué este lago en Utah es más salado que el mar?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Great Salt Lake from Sunset Beach.jpg"
+    ],
+    "wiki": [
+     "Great Salt Lake"
+    ],
+    "query": "Great Salt Lake"
+   }
+  },
+  {
+   "text": "This is Utah's Great Salt Lake, the biggest lake west of the Mississippi River.",
+   "es": "Este es el Gran Lago Salado de Utah, el lago más grande al oeste del río Misisipi.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -118,
+     -104,
+     36,
+     45
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -112.5,
+     41.1
+    ],
+    "label": "Great Salt Lake"
+   },
+   "headline": "GREAT SALT LAKE"
+  },
+  {
+   "text": "Its water is usually three to five times saltier than the ocean. It's far too salty for fish.",
+   "es": "Su agua suele ser de tres a cinco veces más salada que el mar. Es demasiado salada para los peces.",
+   "visual": {
+    "type": "card",
+    "big": "3–5x",
+    "label": "saltier than the ocean",
+    "sub": "too salty for fish"
+   }
+  },
+  {
+   "text": "The reason? It has no outlet. Rivers carry tiny amounts of dissolved salt down from the mountains. But water can only leave one way: by evaporating. And the salt stays behind, year after year.",
+   "es": "¿La razón? No tiene salida. Los ríos traen pequeñas cantidades de sal disuelta desde las montañas. Pero el agua solo puede irse de una forma: evaporándose. Y la sal se queda, año tras año.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Bear Lake and Great Salt Lake (iss073e0865636).jpg"
+    ],
+    "commons": [
+     "Great Salt Lake from space"
+    ],
+    "query": "Great Salt Lake"
+   },
+   "headline": "NO WAY OUT"
+  },
+  {
+   "text": "It's what's left of Lake Bonneville, an Ice Age lake about ten times bigger, which disappeared around twelve thousand years ago.",
+   "es": "Es lo que queda del lago Bonneville, un lago de la Era de Hielo unas diez veces más grande, que desapareció hace unos doce mil años.",
+   "visual": {
+    "type": "card",
+    "big": "10x BIGGER",
+    "label": "ancient Lake Bonneville",
+    "sub": "gone about 12,000 years ago"
+   }
+  },
+  {
+   "text": "In 1959, a railroad causeway cut the lake in two. The northern half got so salty that salt-loving microbes turned its water pinkish red.",
+   "es": "En 1959, un terraplén de ferrocarril partió el lago en dos. La mitad norte se volvió tan salada que unos microbios amantes de la sal tiñeron su agua de rosa rojizo.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Spiral Jetty, United States (Unsplash).jpg"
+    ],
+    "wiki": [
+     "Spiral Jetty"
+    ],
+    "query": "Great Salt Lake pink"
+   },
+   "headline": "A PINK HALF"
+  },
+  {
+   "text": "And it's shrinking, as farms and cities take water from the rivers that feed it. In 2022, the Great Salt Lake hit its lowest level ever recorded.",
+   "es": "Y se está encogiendo, porque granjas y ciudades usan el agua de los ríos que lo alimentan. En 2022, el Gran Lago Salado llegó a su nivel más bajo jamás registrado.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Rapidly Shrinking Great Salt Lake (MODIS 2022-06-16).jpg"
+    ],
+    "commons": [
+     "Great Salt Lake MODIS"
+    ],
+    "query": "Great Salt Lake"
+   },
+   "headline": "RECORD LOW: 2022"
+  },
+  {
+   "text": "Would you float in it? Tell me in the comments.",
+   "es": "¿Flotarías en él? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Bonneville Salt Flats (28237020403).jpg"
+    ],
+    "commons": [
+     "Bonneville Salt Flats"
+    ],
+    "query": "salt flats",
+    "big": "TOO SALTY?"
+   }
+  }
+ ]
+}

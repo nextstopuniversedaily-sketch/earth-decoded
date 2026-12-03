@@ -1,0 +1,156 @@
+{
+ "number": 42,
+ "publish": "2027-01-03 12:00",
+ "kicker": "STRANGE BORDERS",
+ "title": "Saint Pierre & Miquelon",
+ "subtitle": "Why is there a piece of France next to Canada?",
+ "yt_title": "Why Is There a Piece of France Next to Canada? 🇫🇷🇨🇦🤯 #shorts",
+ "yt_title_es": "¿Por qué hay un pedazo de Francia junto a Canadá? 🇫🇷🇨🇦🤯 #shorts",
+ "description": "Just 19 km (12 miles) off Newfoundland lie Saint Pierre and Miquelon: French islands where people pay in euros and vote in French elections. They are the last piece of New France in North America.\n#SaintPierreAndMiquelon #France #Canada #Newfoundland #Borders #EarthDecoded #shorts",
+ "description_es": "A solo 19 km de Terranova están San Pedro y Miquelón: islas francesas donde se paga en euros y se vota en las elecciones de Francia. Son lo último que queda de Nueva Francia en Norteamérica.\n#SanPedroYMiquelón #Francia #Canadá #shorts",
+ "tags": [
+  "saint pierre and miquelon",
+  "france in north america",
+  "newfoundland",
+  "new france",
+  "canada",
+  "strange borders",
+  "geography facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Saint-Pierre, Saint Pierre and Miquelon, France.jpg"
+  ],
+  "commons": [
+   "Saint-Pierre harbour"
+  ],
+  "query": "Saint Pierre and Miquelon",
+  "white": "THIS IS",
+  "accent": "FRANCE?!",
+  "badge": "19 KM FROM CANADA",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why is there a piece of France right next to Canada?",
+   "es": "¿Por qué hay un pedazo de Francia justo al lado de Canadá?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Saint-Pierre, Saint Pierre and Miquelon, France.jpg"
+    ],
+    "commons": [
+     "Saint-Pierre and Miquelon"
+    ],
+    "query": "Saint Pierre and Miquelon"
+   }
+  },
+  {
+   "text": "These are Saint Pierre and Miquelon, small islands just south of Newfoundland. They're not Canadian. They're French.",
+   "es": "Estas son las islas San Pedro y Miquelón, justo al sur de Terranova. No son canadienses. Son francesas.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -62,
+     -50,
+     43,
+     50
+    ],
+    "highlight": [
+     "Canada"
+    ],
+    "marker": [
+     -56.18,
+     46.78
+    ],
+    "label": "Saint Pierre & Miquelon"
+   },
+   "headline": "FRANCE IN NORTH AMERICA"
+  },
+  {
+   "text": "They sit only nineteen kilometers, about twelve miles, off the coast of Newfoundland.",
+   "es": "Están a solo diecinueve kilómetros de la costa de Terranova.",
+   "visual": {
+    "type": "card",
+    "big": "19 KM",
+    "label": "from Newfoundland",
+    "sub": "about 12 miles"
+   }
+  },
+  {
+   "text": "France once ruled a huge part of North America, called New France. After losing a war to Britain, it gave up almost all of it in 1763. But it got these little islands back, as a base for its cod fishermen.",
+   "es": "Francia gobernó una enorme parte de Norteamérica, llamada Nueva Francia. Tras perder una guerra contra Gran Bretaña, renunció a casi todo en 1763. Pero recuperó estas pequeñas islas, como base para sus pescadores de bacalao.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Saint Pierre village and harbour, with fishing boats moored beneath the island’s rocky hills.png"
+    ],
+    "commons": [
+     "Saint-Pierre harbour"
+    ],
+    "query": "fishing harbour"
+   },
+   "headline": "ALL THAT'S LEFT OF NEW FRANCE"
+  },
+  {
+   "text": "Today about fifty-eight hundred people live here. They're French citizens, they vote in French elections, and they pay with euros.",
+   "es": "Hoy viven aquí unas cinco mil ochocientas personas. Son ciudadanos franceses, votan en las elecciones de Francia y pagan con euros.",
+   "visual": {
+    "type": "card",
+    "big": "5,800",
+    "label": "people live here",
+    "sub": "French citizens paying in euros"
+   }
+  },
+  {
+   "text": "During American Prohibition, the islands boomed. Smugglers moved huge amounts of Canadian whisky through here and into the United States.",
+   "es": "Durante la Ley Seca de Estados Unidos, las islas vivieron un auge. Los contrabandistas pasaban enormes cantidades de whisky canadiense por aquí hacia Estados Unidos.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Fishing boats in Saint Pierre Harbour, below the northeastern quarter of the village and hillside.png"
+    ],
+    "commons": [
+     "Saint-Pierre harbour"
+    ],
+    "query": "harbour"
+   },
+   "headline": "A SMUGGLERS' PARADISE"
+  },
+  {
+   "text": "Today you can take a ninety-minute ferry from Newfoundland, and step off the boat in France.",
+   "es": "Hoy puedes tomar un ferry de noventa minutos desde Terranova y bajarte del barco en Francia.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Miquelon & Langlade Islands, FR.jpg"
+    ],
+    "commons": [
+     "Miquelon Langlade"
+    ],
+    "query": "Miquelon"
+   },
+   "headline": "FERRY TO FRANCE"
+  },
+  {
+   "text": "Would you visit France without crossing the Atlantic? Tell me in the comments.",
+   "es": "¿Visitarías Francia sin cruzar el Atlántico? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Le Cap, Miquelon and Langlade Island.jpg"
+    ],
+    "commons": [
+     "Miquelon"
+    ],
+    "query": "Miquelon",
+    "big": "BONJOUR CANADA"
+   }
+  }
+ ]
+}

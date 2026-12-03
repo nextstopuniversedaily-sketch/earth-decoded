@@ -1,0 +1,166 @@
+{
+ "number": 41,
+ "publish": "2027-01-02 12:00",
+ "kicker": "STRANGE BORDERS",
+ "title": "Hans Island",
+ "subtitle": "The rock Canada and Denmark fought over for 50 years",
+ "yt_title": "Why Did Canada and Denmark Fight a Whisky War Over This Rock? 🇨🇦🇩🇰🤯 #shorts",
+ "yt_title_es": "¿Por qué Canadá y Dinamarca pelearon una guerra del whisky por esta roca? 🇨🇦🇩🇰🤯 #shorts",
+ "description": "Hans Island is a bare Arctic rock between Canada and Greenland. For decades Canada and Denmark planted flags there and left each other bottles of whisky and schnapps. In June 2022 they split it in half, giving Canada a land border with Denmark.\n#HansIsland #WhiskyWar #Canada #Denmark #Greenland #Borders #EarthDecoded #shorts",
+ "description_es": "La isla Hans es una roca del Ártico entre Canadá y Groenlandia. Durante décadas, Canadá y Dinamarca pusieron banderas ahí y se dejaron botellas de whisky y schnapps. En junio de 2022 la partieron a la mitad.\n#IslaHans #GuerraDelWhisky #Canadá #Dinamarca #shorts",
+ "tags": [
+  "hans island",
+  "whisky war",
+  "canada denmark border",
+  "greenland",
+  "arctic",
+  "strange borders",
+  "history of borders",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "map": {
+   "extent": [
+    -80,
+    -50,
+    74,
+    84
+   ],
+   "highlight": [
+    "Canada",
+    "Greenland"
+   ],
+   "marker": [
+    -66.45,
+    80.83
+   ],
+   "label": "Hans Island"
+  },
+  "white": "WHISKY WAR",
+  "accent": "OVER A ROCK?!",
+  "badge": "CANADA vs DENMARK"
+ },
+ "segments": [
+  {
+   "text": "Why did Canada and Denmark fight a whisky war over this tiny rock?",
+   "es": "¿Por qué Canadá y Dinamarca pelearon una guerra del whisky por esta pequeña roca?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Ice arch in the Nares Strait (MODIS 2020-06-29) (cropped).jpg"
+    ],
+    "commons": [
+     "Nares Strait"
+    ],
+    "query": "Arctic sea ice"
+   }
+  },
+  {
+   "text": "This is Hans Island, in the high Arctic, sitting right in the middle of the strait between Canada's Ellesmere Island and Greenland, which belongs to Denmark.",
+   "es": "Esta es la isla Hans, en el Ártico, justo a la mitad del estrecho entre la isla de Ellesmere, en Canadá, y Groenlandia, que pertenece a Dinamarca.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -80,
+     -50,
+     74,
+     84
+    ],
+    "highlight": [
+     "Canada",
+     "Greenland"
+    ],
+    "marker": [
+     -66.45,
+     80.83
+    ],
+    "label": "Hans Island"
+   },
+   "headline": "HANS ISLAND"
+  },
+  {
+   "text": "It's only about one point two square kilometers. No trees, no animals, no people. It's smaller than New York's Central Park.",
+   "es": "Mide apenas 1.2 kilómetros cuadrados. Sin árboles, sin animales, sin gente. Es más pequeña que el Central Park de Nueva York.",
+   "visual": {
+    "type": "card",
+    "big": "1.2 KM²",
+    "label": "of bare rock",
+    "sub": "smaller than Central Park"
+   }
+  },
+  {
+   "text": "In 1973, the two countries drew a sea border through the strait. But they couldn't agree on who owned the rock, so they simply left a gap.",
+   "es": "En 1973, los dos países trazaron una frontera marítima en el estrecho. Pero no se pusieron de acuerdo sobre quién era dueño de la roca, así que dejaron un hueco.",
+   "visual": {
+    "type": "card",
+    "big": "1973",
+    "label": "a border with a gap",
+    "sub": "nobody could agree on the rock"
+   }
+  },
+  {
+   "text": "In 1984, the flag wars began. Danish officials planted their flag, Canadians planted theirs, and each side left a bottle behind: Danish schnapps, or Canadian whisky.",
+   "es": "En 1984 empezó la guerra de banderas. Los daneses ponían su bandera, los canadienses la suya, y cada lado dejaba una botella: schnapps danés o whisky canadiense.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Ice in Kane Basin (MODIS 2019-07-03).jpg"
+    ],
+    "commons": [
+     "Kennedy Channel"
+    ],
+    "query": "Arctic Greenland ice"
+   },
+   "headline": "THE WHISKY WAR"
+  },
+  {
+   "text": "Then, in June 2022, they finally made peace, and cut the island in half along a natural ravine.",
+   "es": "Luego, en junio de 2022, por fin hicieron las paces y partieron la isla a la mitad, siguiendo una barranca natural.",
+   "visual": {
+    "type": "card",
+    "big": "JUNE 2022",
+    "label": "split in half",
+    "sub": "along a natural ravine"
+   }
+  },
+  {
+   "text": "Denmark got about sixty percent, Canada about forty. And Canada got something new: a land border with a country other than the United States.",
+   "es": "Dinamarca se quedó con cerca del sesenta por ciento y Canadá con el cuarenta. Y Canadá ganó algo nuevo: una frontera terrestre con un país que no es Estados Unidos.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -80,
+     -50,
+     74,
+     84
+    ],
+    "highlight": [
+     "Canada",
+     "Greenland"
+    ],
+    "marker": [
+     -66.45,
+     80.83
+    ],
+    "label": "New land border"
+   },
+   "headline": "CANADA'S 2ND LAND BORDER"
+  },
+  {
+   "text": "Was splitting it the right call? Tell me in the comments.",
+   "es": "¿Fue buena idea partirla? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Ice arch in the Nares Strait (MODIS 2020-06-29).jpg"
+    ],
+    "commons": [
+     "Greenland icebergs"
+    ],
+    "query": "Greenland ice",
+    "big": "FAIR SPLIT?"
+   }
+  }
+ ]
+}

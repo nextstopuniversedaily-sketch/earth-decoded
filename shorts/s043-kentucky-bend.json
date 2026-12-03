@@ -1,0 +1,156 @@
+{
+ "number": 43,
+ "publish": "2027-01-04 12:00",
+ "kicker": "STRANGE BORDERS",
+ "title": "The Kentucky Bend",
+ "subtitle": "The part of Kentucky you can only drive to through Tennessee",
+ "yt_title": "Why Can't You Drive to This Part of Kentucky Without Leaving Kentucky? 🇺🇸🤯 #shorts",
+ "yt_title_es": "¿Por qué no puedes llegar en auto a esta parte de Kentucky sin salir de Kentucky? 🇺🇸🤯 #shorts",
+ "description": "The Kentucky Bend is a loop of land in the Mississippi River that belongs to Kentucky but doesn't touch it. The only road in comes from Tennessee, and in 2020 just 9 people lived there.\n#KentuckyBend #Kentucky #Tennessee #Mississippi #StrangeBorders #EarthDecoded #shorts",
+ "description_es": "La curva de Kentucky es un pedazo de tierra en un meandro del río Misisipi que pertenece a Kentucky pero no lo toca. La única carretera llega desde Tennessee, y en 2020 solo vivían ahí 9 personas.\n#Kentucky #Tennessee #Misisipi #Fronteras #shorts",
+ "tags": [
+  "kentucky bend",
+  "exclave",
+  "kentucky",
+  "tennessee",
+  "mississippi river",
+  "strange borders",
+  "us states",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "map": {
+   "extent": [
+    -92,
+    -84,
+    34.5,
+    39.5
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "marker": [
+    -89.51,
+    36.53
+   ],
+   "label": "Kentucky Bend"
+  },
+  "white": "KENTUCKY",
+  "accent": "CUT OFF?!",
+  "badge": "ONLY 9 PEOPLE"
+ },
+ "segments": [
+  {
+   "text": "Why can't you drive to this part of Kentucky without leaving Kentucky?",
+   "es": "¿Por qué no puedes llegar en auto a esta parte de Kentucky sin salir de Kentucky?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Kentucky Bend from New Madrid.jpg"
+    ],
+    "commons": [
+     "Kentucky Bend"
+    ],
+    "query": "Mississippi River"
+   }
+  },
+  {
+   "text": "This is the Kentucky Bend, a loop of land in the Mississippi River. It belongs to Kentucky, but it doesn't touch the rest of Kentucky.",
+   "es": "Esta es la curva de Kentucky, un pedazo de tierra dentro de un meandro del río Misisipi. Pertenece a Kentucky, pero no toca el resto de Kentucky.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -92,
+     -84,
+     34.5,
+     39.5
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -89.51,
+     36.53
+    ],
+    "label": "Kentucky Bend"
+   },
+   "headline": "THE KENTUCKY BEND"
+  },
+  {
+   "text": "On land, it only touches Tennessee. Across the water, there's Missouri, and the rest of Kentucky.",
+   "es": "Por tierra, solo toca Tennessee. Al otro lado del agua están Misuri y el resto de Kentucky.",
+   "visual": {
+    "type": "card",
+    "big": "3 STATES",
+    "label": "around one loop of land",
+    "sub": "Kentucky, Tennessee, Missouri"
+   }
+  },
+  {
+   "text": "So how did this happen? The border between Kentucky and Tennessee was surveyed as a line heading west. But the surveyors only estimated where that line would hit the Mississippi.",
+   "es": "¿Cómo pasó esto? La frontera entre Kentucky y Tennessee se trazó como una línea hacia el oeste. Pero los topógrafos solo calcularon a ojo dónde llegaría al Misisipi.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "New-Madrid-Kentucky-Bend-mo.jpg"
+    ],
+    "commons": [
+     "New Madrid Missouri Mississippi River"
+    ],
+    "query": "Mississippi River"
+   },
+   "headline": "A SURVEYING GUESS"
+  },
+  {
+   "text": "Later surveys showed the line actually cuts across a giant river loop, leaving this peninsula stranded on the Tennessee side.",
+   "es": "Mediciones posteriores mostraron que la línea cruza un enorme meandro del río, y dejó esta península aislada del lado de Tennessee.",
+   "visual": {
+    "type": "card",
+    "big": "CUT OFF",
+    "label": "by a river loop",
+    "sub": "a line that missed the bend"
+   }
+  },
+  {
+   "text": "Today it's mostly farmland. In the 2020 census, just nine people lived here.",
+   "es": "Hoy es casi todo tierra de cultivo. En el censo de 2020, solo vivían aquí nueve personas.",
+   "visual": {
+    "type": "card",
+    "big": "9 PEOPLE",
+    "label": "lived here in 2020",
+    "sub": "in about 70 km² of land and water"
+   }
+  },
+  {
+   "text": "To reach the rest of their own state, they have to drive south into Tennessee and loop back, on the only highway in.",
+   "es": "Para llegar al resto de su propio estado, tienen que manejar al sur hacia Tennessee y dar la vuelta, por la única carretera que entra.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Mississippi River"
+    ],
+    "commons": [
+     "Mississippi River farmland"
+    ],
+    "query": "Mississippi River"
+   },
+   "headline": "ONE ROAD IN"
+  },
+  {
+   "text": "Would you live somewhere this cut off? Tell me in the comments.",
+   "es": "¿Vivirías en un lugar tan aislado? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Kentucky Bend cemetery.jpg"
+    ],
+    "commons": [
+     "Mississippi River sunset"
+    ],
+    "query": "Mississippi River sunset",
+    "big": "STILL KENTUCKY"
+   }
+  }
+ ]
+}
