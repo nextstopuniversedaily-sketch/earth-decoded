@@ -1,4 +1,4 @@
-[0;93m2026-12-03 22:26:25.331248360 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-03 22:46:39.395550804 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 41: Hans Island
   audio 69.9s
   segment 1/8 [title] 4.8s
@@ -18,4 +18,4 @@
   segment 7/8 [map] 9.9s
   WIKI File:Iceberg in North Star Bay, Greenland.jpg (Public domain)
   segment 8/8 [end] 4.1s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s041.mp4 (9.2 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s041.mp4 (9.1 MB)
