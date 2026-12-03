@@ -1,0 +1,21 @@
+[0;93m2026-12-03 22:26:25.331248360 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 41: Hans Island
+  audio 69.9s
+  segment 1/8 [title] 4.8s
+  segment 2/8 [map] 10.5s
+  segment 3/8 [card] 9.1s
+  segment 4/8 [card] 10.1s
+  - skip File:Map indicating Kennedy Channel, Nunavut, Canada.png: license 'Copyrighted free use'
+  - skip File:Nares strait border (Kennedy channel).png: looks like a chart/blank
+  - skip File:Kennedy Channel.PNG: looks like a chart/blank
+  - skip File:Nares strait.png: looks like a chart/blank
+  - skip File:Gordon 1907 Round about the North Pole 0375 The Shores of Kennedy Channel.jpg: looks like a chart/blank
+  - skip File:Fort Point Channel Parks on the Rose Kennedy Greenway Boston P1000498c.jpg: license 'CC BY-SA 4.0'
+  - skip File:Turbines and propulsion of cross-channel steamer (Rankin Kennedy, Modern Engines, Vol V).jpg: looks like a chart/blank
+  WIKI File:S65-63807 Kennedy Space Center.jpg (Public domain)
+  segment 5/8 [image] 13.1s
+  segment 6/8 [card] 8.2s
+  segment 7/8 [map] 9.9s
+  WIKI File:Iceberg in North Star Bay, Greenland.jpg (Public domain)
+  segment 8/8 [end] 4.1s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s041.mp4 (9.2 MB)

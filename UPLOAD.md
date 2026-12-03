@@ -1521,7 +1521,68 @@ La depresión de Danakil, en Etiopía, es uno de los lugares más extremos de la
 ```
 </details>
 
-## 47. Sat Jan 9, 11:00 AM · Long video
+## 47. Sat Jan 2, 12:00 PM · Short
+**Why Did Canada and Denmark Fight a Whisky War Over This Rock? 🇨🇦🇩🇰🤯 #shorts**
+
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s041.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s041.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s041.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s041.es.srt)
+
+**Title** (copy):
+```text
+Why Did Canada and Denmark Fight a Whisky War Over This Rock? 🇨🇦🇩🇰🤯 #shorts
+```
+**Description** (copy):
+```text
+Hans Island is a bare Arctic rock between Canada and Greenland. For decades Canada and Denmark planted flags there and left each other bottles of whisky and schnapps. In June 2022 they split it in half, giving Canada a land border with Denmark.
+#HansIsland #WhiskyWar #Canada #Denmark #Greenland #Borders #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+hans island, whisky war, canada denmark border, greenland, arctic, strange borders, history of borders, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué Canadá y Dinamarca pelearon una guerra del whisky por esta roca? 🇨🇦🇩🇰🤯 #shorts
+```
+```text
+La isla Hans es una roca del Ártico entre Canadá y Groenlandia. Durante décadas, Canadá y Dinamarca pusieron banderas ahí y se dejaron botellas de whisky y schnapps. En junio de 2022 la partieron a la mitad.
+#IslaHans #GuerraDelWhisky #Canadá #Dinamarca #shorts
+```
+</details>
+
+## 48. Sun Jan 3, 12:00 PM · Short
+**Why Is There a Piece of France Next to Canada? 🇫🇷🇨🇦🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 49. Mon Jan 4, 12:00 PM · Short
+**Why Can't You Drive to This Part of Kentucky Without Leaving Kentucky? 🇺🇸🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 50. Tue Jan 5, 12:00 PM · Short
+**Why Is Michigan Split Into Two Pieces? 🇺🇸🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 51. Wed Jan 6, 12:00 PM · Short
+**Why Does No Country on Earth Want This Land? 🇪🇬🇸🇩🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 52. Thu Jan 7, 12:00 PM · Short
+**Why Does Mexico Have a State Called Mexico? 🇲🇽🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 53. Fri Jan 8, 12:00 PM · Short
+**Why Is This American Lake Saltier Than the Ocean? 🇺🇸🧂🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 54. Sat Jan 9, 11:00 AM · Long video
 **Why You'd Never Survive the Sahara Desert**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-sahara.mp4)
@@ -1565,7 +1626,7 @@ El Sahara es el desierto cálido más grande de la Tierra, del tamaño de Estado
 ```
 </details>
 
-## 48. Sat Jan 16, 11:00 AM · Long video
+## 55. Sat Jan 16, 11:00 AM · Long video
 **Why You'd Never Survive Mount Everest's Death Zone**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-everest-death-zone.mp4)
@@ -1607,7 +1668,7 @@ Por encima de los 8,000 metros en el Everest está la zona de la muerte, donde h
 ```
 </details>
 
-## 49. Sat Jan 23, 11:00 AM · Long video
+## 56. Sat Jan 23, 11:00 AM · Long video
 **Why You'd Never Survive Oymyakon, the Coldest Town on Earth (-67°C)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-oymyakon.mp4)
@@ -1650,7 +1711,7 @@ En Oymyakón, Siberia, la temperatura en invierno baja seguido de -50°C y una v
 ```
 </details>
 
-## 50. Sat Jan 30, 11:00 AM · Long video
+## 57. Sat Jan 30, 11:00 AM · Long video
 **Why You'd Never Survive the Atacama, the Driest Desert on Earth**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-atacama.mp4)
@@ -1693,7 +1754,7 @@ El desierto de Atacama, en Chile, es el lugar no polar más seco de la Tierra. A
 ```
 </details>
 
-## 51. Sat Feb 6, 11:00 AM · Long video
+## 58. Sat Feb 6, 11:00 AM · Long video
 **Why You'd Never Survive Snake Island (Brazil's Forbidden Island)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-snake-island.mp4)
@@ -1735,7 +1796,7 @@ Frente a la costa de São Paulo está la Ilha da Queimada Grande, conocida como 
 ```
 </details>
 
-## 52. Sat Feb 13, 11:00 AM · Long video
+## 59. Sat Feb 13, 11:00 AM · Long video
 **Why You'd Never Survive Being Lost in the Amazon Rainforest**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-amazon-rainforest.mp4)
@@ -1780,7 +1841,7 @@ El Amazonas es la selva tropical más grande de la Tierra, con unos 390 mil mill
 ```
 </details>
 
-## 53. Sat Feb 20, 11:00 AM · Long video
+## 60. Sat Feb 20, 11:00 AM · Long video
 **Why You'd Never Survive Inside Chernobyl's Reactor 4**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-chernobyl.mp4)
@@ -1824,7 +1885,7 @@ El 26 de abril de 1986, el reactor 4 de la planta nuclear de Chernóbil explotó
 ```
 </details>
 
-## 54. Sat Feb 27, 11:00 AM · Long video
+## 61. Sat Feb 27, 11:00 AM · Long video
 **What If All the Ice on Earth Melted? (70 Meters of Sea Level Rise)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/what-if-all-ice-melted.mp4)
