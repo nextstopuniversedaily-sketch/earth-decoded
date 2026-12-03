@@ -1,28 +1,16 @@
-[0;93m2026-12-03 22:36:23.955472677 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-03 22:52:09.871103451 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 46: Mexico, Mexico
   audio 66.7s
   WIKI File:Mexico City from above.jpg (CC BY 2.0)
   segment 1/8 [title] 3.5s
   segment 2/8 [map] 8.0s
-  - skip File:Zócalo,_Ciudad_de_México_(32846556446)_(cropped).jpg: license 'CC BY-SA 2.0'
-  ! no usable NASA image for 'Mexico City Zocalo'
+  WIKI File:Vista_completa_de_Tenochtitlán.jpg (CC BY 4.0)
   segment 3/8 [image] 15.5s
   segment 4/8 [card] 7.1s
   segment 5/8 [card] 10.0s
-  - skip File:Vista_del_Nevado_de_Toluca.jpg: license 'CC BY-SA 2.0'
-  ! no usable NASA image for 'Nevado de Toluca'
+  WIKI File:Nevado de Toluca - Campanario 03.jpg (CC0)
   segment 6/8 [image] 7.0s
   segment 7/8 [card] 11.9s
-  - skip File:Mexico City Palacio de bellas artes.jpg: license 'CC BY-SA 2.5'
-  - skip File:Palacio de Bellas Artes, México D.F., México, 2013-10-13, DD 40.jpg: license 'CC BY-SA 3.0'
-  - skip File:Palace of Fine Arts (16794p).jpg: license 'CC BY-SA 4.0'
-  - skip File:Palace of Fine Arts San Francisco January 2014 003.jpg: license 'CC BY-SA 4.0'
-  - skip File:Palace of Fine Arts San Francisco January 2014 001.jpg: license 'CC BY-SA 4.0'
-  - skip File:Palacio de Bellas Artes 00 (2).JPG: license 'CC BY-SA 4.0'
-  - skip File:Palace of Fine Arts (16754sp).jpg: license 'CC BY-SA 4.0'
-  - skip File:Front view of Palacio de Bellas Artes at night.jpg: license 'CC BY-SA 3.0'
-  - skip File:Evening Palacio de Bellas Artes view from southwest.jpg: license 'CC BY-SA 3.0'
-  - skip File:Palacio de Bellas Artes, México D.F., México, 2013-10-13, DD 41.jpg: license 'CC BY-SA 4.0'
-  NASA 'Mexico City' -> PIA03716: A Hazy Day in Mexico City
+  WIKI File:Monumental Flag, Zocalo, Mexico 20250907 p1.jpg (CC BY 4.0)
   segment 8/8 [end] 3.8s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s046.mp4 (16.1 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s046.mp4 (15.6 MB)
