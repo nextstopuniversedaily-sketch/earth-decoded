@@ -22,10 +22,10 @@
  "thumbnail": {
   "map": {
    "extent": [
-    -96,
-    -82,
-    26,
-    40
+    -98,
+    -80,
+    30,
+    52
    ],
    "highlight": [
     "United States of America"
@@ -38,7 +38,11 @@
   },
   "white": "KENTUCKY",
   "accent": "CUT OFF?!",
-  "badge": "ONLY 9 PEOPLE"
+  "badge": "ONLY 9 PEOPLE",
+  "badge_at": [
+   0.5,
+   0.88
+  ]
  },
  "segments": [
   {

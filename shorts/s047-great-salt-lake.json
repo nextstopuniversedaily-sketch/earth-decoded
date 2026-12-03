@@ -21,8 +21,8 @@
  ],
  "thumbnail": {
   "files": [
-   "Bear Lake and Great Salt Lake (iss073e0865636).jpg",
-   "Rapidly Shrinking Great Salt Lake (MODIS 2022-06-16).jpg"
+   "Rapidly Shrinking Great Salt Lake (MODIS 2022-06-16).jpg",
+   "Bear Lake and Great Salt Lake (iss073e0865636).jpg"
   ],
   "commons": [
    "Great Salt Lake from space"
@@ -126,11 +126,9 @@
    "es": "Y se está encogiendo, porque granjas y ciudades usan el agua de los ríos que lo alimentan. En 2022, el Gran Lago Salado llegó a su nivel más bajo jamás registrado.",
    "visual": {
     "type": "image",
-    "files": [
-     "Rapidly Shrinking Great Salt Lake (MODIS 2022-06-16).jpg"
-    ],
     "commons": [
-     "Great Salt Lake MODIS"
+     "Great Salt Lake (MODIS 2020-08-11)",
+     "Great Salt Lake (MODIS 2024-04-25)"
     ],
     "query": "Great Salt Lake"
    },
