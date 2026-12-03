@@ -1648,7 +1648,33 @@ En 1835, Michigan y Ohio enviaron milicias a pelear por la franja de Toledo. Ohi
 ## 51. Wed Jan 6, 12:00 PM · Short
 **Why Does No Country on Earth Want This Land? 🇪🇬🇸🇩🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s045.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s045.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s045.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s045.es.srt)
+
+**Title** (copy):
+```text
+Why Does No Country on Earth Want This Land? 🇪🇬🇸🇩🤯 #shorts
+```
+**Description** (copy):
+```text
+Bir Tawil, 2,060 km² of desert between Egypt and Sudan, is one of the only places on Earth no country claims. Two British borders from 1899 and 1902 explain why: claiming it would mean giving up the much bigger Halaib Triangle.
+#BirTawil #Egypt #Sudan #NoMansLand #Borders #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+bir tawil, terra nullius, no man's land, egypt sudan border, halaib triangle, strange borders, geography facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué ningún país del mundo quiere esta tierra? 🇪🇬🇸🇩🤯 #shorts
+```
+```text
+Bir Tawil, 2,060 km² de desierto entre Egipto y Sudán, es uno de los pocos lugares del mundo que ningún país reclama. Reclamarlo significaría renunciar al triángulo de Halaib, mucho más grande.
+#BirTawil #Egipto #Sudán #Fronteras #shorts
+```
+</details>
 
 ## 52. Thu Jan 7, 12:00 PM · Short
 **Why Does Mexico Have a State Called Mexico? 🇲🇽🤯 #shorts**

@@ -1,0 +1,14 @@
+[0;93m2026-12-03 22:34:27.570336711 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 45: Bir Tawil
+  audio 75.0s
+  segment 1/8 [title] 3.1s
+  segment 2/8 [map] 9.1s
+  segment 3/8 [card] 6.3s
+  segment 4/8 [card] 14.6s
+  segment 5/8 [map] 7.6s
+  segment 6/8 [card] 17.5s
+  WIKI File:Nubian Desert NASA.jpg (Public domain)
+  segment 7/8 [image] 11.9s
+  WIKI File:Camels in Nubian desert, Aswan, Egypt.jpg (CC BY 4.0)
+  segment 8/8 [end] 4.9s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s045.mp4 (9.5 MB)
