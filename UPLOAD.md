@@ -1679,7 +1679,33 @@ Bir Tawil, 2,060 km² de desierto entre Egipto y Sudán, es uno de los pocos lug
 ## 52. Thu Jan 7, 12:00 PM · Short
 **Why Does Mexico Have a State Called Mexico? 🇲🇽🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s046.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s046.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s046.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s046.es.srt)
+
+**Title** (copy):
+```text
+Why Does Mexico Have a State Called Mexico? 🇲🇽🤯 #shorts
+```
+**Description** (copy):
+```text
+The country of Mexico, Mexico City and the State of Mexico are three different places. The name comes from the Mexica city of Mexico-Tenochtitlan. The State of Mexico, with almost 17 million people, is the most populous state, and its capital is Toluca.
+#Mexico #MexicoCity #EstadoDeMexico #CDMX #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+mexico, state of mexico, mexico city, estado de mexico, cdmx, tenochtitlan, mexico facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué México tiene un estado que se llama México? 🇲🇽🤯 #shorts
+```
+```text
+El país, la Ciudad de México y el Estado de México son tres lugares distintos. El nombre viene de México-Tenochtitlan. El Estado de México, con casi 17 millones de habitantes, es el más poblado, y su capital es Toluca.
+#México #CDMX #Edomex #shorts
+```
+</details>
 
 ## 53. Fri Jan 8, 12:00 PM · Short
 **Why Is This American Lake Saltier Than the Ocean? 🇺🇸🧂🤯 #shorts**
