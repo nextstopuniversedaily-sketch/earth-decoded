@@ -21,10 +21,11 @@
  ],
  "thumbnail": {
   "files": [
-   "Spiral Jetty, United States (Unsplash).jpg"
+   "Bear Lake and Great Salt Lake (iss073e0865636).jpg",
+   "Rapidly Shrinking Great Salt Lake (MODIS 2022-06-16).jpg"
   ],
-  "wiki": [
-   "Spiral Jetty"
+  "commons": [
+   "Great Salt Lake from space"
   ],
   "query": "Great Salt Lake",
   "white": "SALTIER",
@@ -56,10 +57,10 @@
    "visual": {
     "type": "map",
     "extent": [
-     -118,
-     -104,
-     36,
-     45
+     -126,
+     -100,
+     30,
+     46
     ],
     "highlight": [
      "United States of America"
@@ -87,11 +88,9 @@
    "es": "¿La razón? No tiene salida. Los ríos traen pequeñas cantidades de sal disuelta desde las montañas. Pero el agua solo puede irse de una forma: evaporándose. Y la sal se queda, año tras año.",
    "visual": {
     "type": "image",
-    "files": [
-     "Bear Lake and Great Salt Lake (iss073e0865636).jpg"
-    ],
     "commons": [
-     "Great Salt Lake from space"
+     "Great Salt Lake Utah USA 2005",
+     "Great Salt Lake (June 2008)"
     ],
     "query": "Great Salt Lake"
    },

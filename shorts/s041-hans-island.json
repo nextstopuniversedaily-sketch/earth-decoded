@@ -22,14 +22,13 @@
  "thumbnail": {
   "map": {
    "extent": [
-    -80,
-    -50,
-    74,
+    -85,
+    -47,
+    72,
     84
    ],
    "highlight": [
-    "Canada",
-    "Greenland"
+    "Canada"
    ],
    "marker": [
     -66.45,
@@ -62,14 +61,13 @@
    "visual": {
     "type": "map",
     "extent": [
-     -80,
-     -50,
-     74,
+     -85,
+     -47,
+     72,
      84
     ],
     "highlight": [
-     "Canada",
-     "Greenland"
+     "Canada"
     ],
     "marker": [
      -66.45,
@@ -130,14 +128,13 @@
    "visual": {
     "type": "map",
     "extent": [
-     -80,
-     -50,
-     74,
+     -85,
+     -47,
+     72,
      84
     ],
     "highlight": [
-     "Canada",
-     "Greenland"
+     "Canada"
     ],
     "marker": [
      -66.45,

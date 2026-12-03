@@ -22,10 +22,10 @@
  "thumbnail": {
   "map": {
    "extent": [
-    -92,
-    -84,
-    34.5,
-    39.5
+    -96,
+    -82,
+    26,
+    40
    ],
    "highlight": [
     "United States of America"
@@ -61,10 +61,10 @@
    "visual": {
     "type": "map",
     "extent": [
-     -92,
-     -84,
-     34.5,
-     39.5
+     -96,
+     -82,
+     26,
+     40
     ],
     "highlight": [
      "United States of America"

@@ -54,21 +54,12 @@
    "text": "Michigan is made of two peninsulas. The northern one, the Upper Peninsula, doesn't even touch the rest of the state. It's attached to Wisconsin instead.",
    "es": "Michigan está formado por dos penínsulas. La del norte, la Península Superior, ni siquiera toca el resto del estado. Está pegada a Wisconsin.",
    "visual": {
-    "type": "map",
-    "extent": [
-     -93,
-     -80,
-     40.5,
-     48.5
+    "type": "image",
+    "commons": [
+     "Lake Michigan and the United States (MODIS 2018-10-25)",
+     "Michigan Upper Peninsula satellite"
     ],
-    "highlight": [
-     "United States of America"
-    ],
-    "marker": [
-     -86.5,
-     46.4
-    ],
-    "label": "Upper Peninsula"
+    "query": "Great Lakes Michigan"
    },
    "headline": "TWO MICHIGANS"
   },
@@ -113,10 +104,10 @@
    "visual": {
     "type": "map",
     "extent": [
-     -93,
-     -80,
-     40.5,
-     48.5
+     -90,
+     -76,
+     36,
+     46
     ],
     "highlight": [
      "United States of America"

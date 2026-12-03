@@ -77,13 +77,13 @@
    "es": "Todo empieza con una ciudad. En 1325, los mexicas fundaron México-Tenochtitlan en una isla en medio de un lago. Después, los españoles construyeron la Ciudad de México encima.",
    "visual": {
     "type": "image",
-    "files": [
-     "México Pintoresco Zocalo Plaza Mayor.jpg"
-    ],
     "wiki": [
-     "Zócalo"
+     "Tenochtitlan"
     ],
-    "query": "Mexico City Zocalo"
+    "commons": [
+     "México Pintoresco Zocalo Plaza Mayor"
+    ],
+    "query": "Aztec Tenochtitlan"
    },
    "headline": "MEXICO-TENOCHTITLAN"
   },
@@ -112,11 +112,9 @@
    "es": "Y su capital no es la Ciudad de México. Es Toluca, cerca del volcán Nevado de Toluca.",
    "visual": {
     "type": "image",
-    "files": [
-     "Nevado de Toluca Xinantécatl 27.jpg"
-    ],
-    "wiki": [
-     "Nevado de Toluca"
+    "commons": [
+     "Nevado de Toluca - Campanario 03",
+     "Nevado de Toluca Xinantécatl 27"
     ],
     "query": "Nevado de Toluca"
    },
@@ -137,11 +135,9 @@
    "es": "¿Sabías la diferencia? Dímelo en los comentarios.",
    "visual": {
     "type": "end",
-    "files": [
-     "Mexico City-04.jpg"
-    ],
     "commons": [
-     "Palacio de Bellas Artes"
+     "Monumental Flag, Zocalo, Mexico 20250907 p1",
+     "June 2006 Mexico City, Zocaco 19"
     ],
     "query": "Mexico City",
     "big": "¡VIVA MÉXICO!"
