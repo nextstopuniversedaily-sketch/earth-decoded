@@ -1617,7 +1617,33 @@ La curva de Kentucky es un pedazo de tierra en un meandro del río Misisipi que 
 ## 50. Tue Jan 5, 12:00 PM · Short
 **Why Is Michigan Split Into Two Pieces? 🇺🇸🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s044.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s044.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s044.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s044.es.srt)
+
+**Title** (copy):
+```text
+Why Is Michigan Split Into Two Pieces? 🇺🇸🤯 #shorts
+```
+**Description** (copy):
+```text
+In 1835 Michigan and Ohio sent militias to fight over the Toledo Strip. Ohio got Toledo; Michigan got statehood in 1837 and most of the Upper Peninsula, which later turned out to be full of copper and iron.
+#Michigan #ToledoWar #UpperPeninsula #Ohio #USHistory #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+toledo war, michigan, upper peninsula, ohio, toledo strip, us states, history of borders, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué Michigan está partido en dos pedazos? 🇺🇸🤯 #shorts
+```
+```text
+En 1835, Michigan y Ohio enviaron milicias a pelear por la franja de Toledo. Ohio se quedó con Toledo; Michigan obtuvo la categoría de estado en 1837 y casi toda la Península Superior, que resultó estar llena de cobre y hierro.
+#Michigan #GuerraDeToledo #Ohio #shorts
+```
+</details>
 
 ## 51. Wed Jan 6, 12:00 PM · Short
 **Why Does No Country on Earth Want This Land? 🇪🇬🇸🇩🤯 #shorts**
