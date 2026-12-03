@@ -1,0 +1,21 @@
+[0;93m2026-12-03 22:28:25.327567651 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 42: Saint Pierre & Miquelon
+  audio 63.2s
+  WIKI File:Saint-Pierre, Saint Pierre and Miquelon, France.jpg (CC BY 4.0)
+  segment 1/8 [title] 3.4s
+  segment 2/8 [map] 7.6s
+  segment 3/8 [card] 6.0s
+  - skip File:Havre-Saint-Pierre Jour.jpg: license 'CC BY-SA 2.0'
+  - skip File:Havre-Saint-Pierre Nuit.jpg: license 'CC BY-SA 2.0'
+  WIKI File:Saint Pierre village from the Observatoire de l’Anse à Pierre, above the harbour and breakwater.png (CC BY 4.0)
+  segment 4/8 [image] 16.9s
+  segment 5/8 [card] 8.6s
+  - skip File:Havre-Saint-Pierre Jour.jpg: license 'CC BY-SA 2.0'
+  - skip File:Havre-Saint-Pierre Nuit.jpg: license 'CC BY-SA 2.0'
+  WIKI File:Fishing boats in Saint Pierre Harbour, below the northeastern quarter of the village and hillside.png (CC BY 4.0)
+  segment 6/8 [image] 9.5s
+  WIKI File:Miquelon & Langlade Islands, FR.jpg (CC BY 2.0)
+  segment 7/8 [image] 5.9s
+  WIKI File:Le Cap, Miquelon and Langlade Island.jpg (CC BY 2.0)
+  segment 8/8 [end] 5.3s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s042.mp4 (25.4 MB)

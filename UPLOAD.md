@@ -1555,7 +1555,33 @@ La isla Hans es una roca del Ártico entre Canadá y Groenlandia. Durante décad
 ## 48. Sun Jan 3, 12:00 PM · Short
 **Why Is There a Piece of France Next to Canada? 🇫🇷🇨🇦🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s042.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s042.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s042.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s042.es.srt)
+
+**Title** (copy):
+```text
+Why Is There a Piece of France Next to Canada? 🇫🇷🇨🇦🤯 #shorts
+```
+**Description** (copy):
+```text
+Just 19 km (12 miles) off Newfoundland lie Saint Pierre and Miquelon: French islands where people pay in euros and vote in French elections. They are the last piece of New France in North America.
+#SaintPierreAndMiquelon #France #Canada #Newfoundland #Borders #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+saint pierre and miquelon, france in north america, newfoundland, new france, canada, strange borders, geography facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué hay un pedazo de Francia junto a Canadá? 🇫🇷🇨🇦🤯 #shorts
+```
+```text
+A solo 19 km de Terranova están San Pedro y Miquelón: islas francesas donde se paga en euros y se vota en las elecciones de Francia. Son lo último que queda de Nueva Francia en Norteamérica.
+#SanPedroYMiquelón #Francia #Canadá #shorts
+```
+</details>
 
 ## 49. Mon Jan 4, 12:00 PM · Short
 **Why Can't You Drive to This Part of Kentucky Without Leaving Kentucky? 🇺🇸🤯 #shorts**
