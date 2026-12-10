@@ -1,16 +1,15 @@
-[0;93m2026-12-10 22:33:26.049510010 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-10 22:57:39.986386315 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 54: Ottawa
   audio 77.1s
-  WIKI File:Parliament Hill Queen Vic Statue Sunset 3676.jpg (CC BY 4.0)
+  WIKI File:Parliament Hill at sunset, from Kìwekì Point.jpg (CC BY 4.0)
   segment 1/7 [title] 4.9s
   segment 2/7 [card] 14.7s
   WIKI File:Queen_Victoria_by_Bassano.jpg (Public domain)
   segment 3/7 [image] 11.8s
   segment 4/7 [map] 11.3s
-  - skip File:Rideau_Canal.jpg: license 'CC BY-SA 2.5'
-  ! no usable NASA image for 'Rideau Canal Ottawa'
+  WIKI File:Entrance of the Rideau Canal, Bytown, Upper Canada (Ottawa).jpg (Public domain)
   segment 5/7 [image] 12.8s
   segment 6/7 [card] 17.4s
-  WIKI File:Parliament Hill at sunset, from Kìwekì Point.jpg (CC BY 4.0)
+  WIKI File:Rideau Canal at sunset in Ottawa.jpg (CC BY 4.0)
   segment 7/7 [end] 4.2s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s054.mp4 (11.9 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s054.mp4 (13.3 MB)
