@@ -1940,7 +1940,33 @@ Texas declaró su independencia de México el 2 de marzo de 1836, ganó en San J
 ## 60. Thu Jan 14, 12:00 PM · Short
 **Why Is the Land Around Hudson Bay Rising and Gravity Weaker? 🇨🇦🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s053.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s053.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s053.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s053.es.srt)
+
+**Title** (copy):
+```text
+Why Is the Land Around Hudson Bay Rising and Gravity Weaker? 🇨🇦🤯 #shorts
+```
+**Description** (copy):
+```text
+During the last Ice Age, an ice sheet more than 3 km thick sat on Hudson Bay and pushed the land down. The ice melted, and the land is still springing back, about a centimeter a year. That missing rock is one reason gravity there is slightly weaker than average.
+#HudsonBay #Canada #IceAge #Gravity #Geology #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+hudson bay, canada, gravity anomaly, post-glacial rebound, ice age, laurentide ice sheet, weird places, geology, geography facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué la tierra alrededor de la bahía de Hudson sube y hay menos gravedad? 🇨🇦🤯 #shorts
+```
+```text
+En la última Era de Hielo, una capa de hielo de más de 3 km de grosor aplastó la bahía de Hudson. El hielo se derritió y la tierra sigue subiendo, cerca de un centímetro al año. Por eso la gravedad ahí es un poquito más débil.
+#BahíaDeHudson #Canadá #shorts
+```
+</details>
 
 ## 61. Fri Jan 15, 12:00 PM · Short
 **Why Is Ottawa Canada's Capital and Not Toronto? 🇨🇦🤯 #shorts**
