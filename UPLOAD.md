@@ -1878,7 +1878,33 @@ Gibraltar es un territorio británico de unos 6.7 km² pegado al sur de España.
 ## 58. Tue Jan 12, 12:00 PM · Short
 **How Did a Volcano Grow Out of a Mexican Cornfield? 🇲🇽🌋🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s051.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s051.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s051.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s051.es.srt)
+
+**Title** (copy):
+```text
+How Did a Volcano Grow Out of a Mexican Cornfield? 🇲🇽🌋🤯 #shorts
+```
+**Description** (copy):
+```text
+On February 20, 1943, the ground opened in Dionisio Pulido's cornfield in Michoacán, Mexico. Paricutín grew about 50 meters in its first day and erupted until 1952, reaching 424 meters and burying two towns. Only a church tower still pokes out of the lava.
+#Paricutin #Mexico #Michoacan #Volcano #Geology #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+paricutin, paricutin volcano, michoacan, mexico, volcano, cornfield volcano, san juan parangaricutiro, geology, geography facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Cómo nació un volcán en una milpa de México? 🇲🇽🌋🤯 #shorts
+```
+```text
+El 20 de febrero de 1943, la tierra se abrió en la milpa de Dionisio Pulido, en Michoacán. El Paricutín creció unos 50 metros en su primer día, hizo erupción hasta 1952, llegó a 424 metros y sepultó dos pueblos.
+#Paricutín #Michoacán #Volcán #shorts
+```
+</details>
 
 ## 59. Wed Jan 13, 12:00 PM · Short
 **Why Was Texas Its Own Country for Almost 10 Years? 🇺🇸🇲🇽🤯 #shorts**
