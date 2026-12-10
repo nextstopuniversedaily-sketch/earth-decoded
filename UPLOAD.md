@@ -1971,7 +1971,33 @@ En la última Era de Hielo, una capa de hielo de más de 3 km de grosor aplastó
 ## 61. Fri Jan 15, 12:00 PM · Short
 **Why Is Ottawa Canada's Capital and Not Toronto? 🇨🇦🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s054.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s054.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s054.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s054.es.srt)
+
+**Title** (copy):
+```text
+Why Is Ottawa Canada's Capital and Not Toronto? 🇨🇦🤯 #shorts
+```
+**Description** (copy):
+```text
+Before Ottawa, Canada's capital kept moving between Kingston, Montreal, Toronto and Quebec City. At the end of 1857, Queen Victoria chose a small lumber town once called Bytown: it sat between English and French Canada and was farther from the US border.
+#Ottawa #Canada #Toronto #Montreal #QueenVictoria #History #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+ottawa, canada capital, toronto, montreal, queen victoria, bytown, parliament hill, capital cities, canadian history, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué la capital de Canadá es Ottawa y no Toronto? 🇨🇦🤯 #shorts
+```
+```text
+Antes de Ottawa, la capital de Canadá se movía entre Kingston, Montreal, Toronto y Quebec. A finales de 1857, la reina Victoria eligió un pequeño pueblo maderero llamado Bytown: estaba entre la Canadá inglesa y la francesa y más lejos de la frontera con EE. UU.
+#Ottawa #Canadá #shorts
+```
+</details>
 
 ## 62. Sat Jan 16, 11:00 AM · Long video
 **Why You'd Never Survive Mount Everest's Death Zone**
