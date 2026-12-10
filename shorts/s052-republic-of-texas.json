@@ -23,13 +23,13 @@
  ],
  "thumbnail": {
   "files": [
-   "The Alamo, San Antonio, Texas (50296783172).jpg",
-   "TexasStateCapitol-2010-01.JPG"
+   "Texas capitol day.jpg"
   ],
   "commons": [
-   "Alamo Mission San Antonio"
+   "Texas capitol day",
+   "Texas State Capitol Building - Austin, Texas (48525043906)"
   ],
-  "query": "Alamo",
+  "query": "Texas State Capitol",
   "white": "TEXAS WAS",
   "accent": "ITS OWN COUNTRY",
   "badge": "1836–1845",
@@ -106,13 +106,13 @@
    "es": "La República de Texas tenía sus propios presidentes, su propia moneda, su propia marina y diplomáticos en Washington, Londres y París. Incluso reclamaba tierras que hoy son parte de Nuevo México, Colorado, Oklahoma, Kansas y Wyoming.",
    "visual": {
     "type": "image",
-    "files": [
-     "Doctor's Texas Republic \"Remember the Alamo\" flag (1897).png"
+    "query": "Texas",
+    "commons": [
+     "Sam Houston portrait"
     ],
     "wiki": [
-     "Flag of Texas"
-    ],
-    "query": "Texas flag"
+     "Sam Houston"
+    ]
    },
    "headline": "A REAL COUNTRY"
   },
@@ -131,14 +131,13 @@
    "es": "En cuestión de meses, EE. UU. y México estaban en guerra por la frontera.",
    "visual": {
     "type": "image",
-    "files": [
-     "Texas capitol day.jpg",
-     "TexasStateCapitol-2010-01.JPG"
-    ],
+    "query": "Mexico",
     "commons": [
-     "Texas State Capitol"
+     "Battle of Resaca de la Palma"
     ],
-    "query": "Texas State Capitol"
+    "wiki": [
+     "Mexican–American War"
+    ]
    },
    "headline": "THEN CAME WAR"
   },

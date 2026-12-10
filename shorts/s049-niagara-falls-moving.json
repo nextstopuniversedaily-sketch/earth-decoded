@@ -23,11 +23,11 @@
  ],
  "thumbnail": {
   "files": [
-   "Niagara Falls Ontario Canada aerial view.jpg",
    "Horseshoe-Falls-Zoom.jpg"
   ],
   "commons": [
-   "Niagara Falls aerial"
+   "Horseshoe-Falls-Zoom",
+   "Horseshoe Falls, Niagara, Ontario, Canada"
   ],
   "query": "Niagara Falls",
   "white": "NIAGARA IS",
@@ -111,14 +111,11 @@
    "es": "Así se talló el cañón del Niágara: la cascada lo fue dejando atrás al moverse.",
    "visual": {
     "type": "image",
-    "files": [
-     "Niagara Gorge (2016).jpg",
-     "Niagara Gorge Trail.jpg"
-    ],
-    "wiki": [
-     "Niagara Gorge"
-    ],
-    "query": "Niagara Gorge"
+    "query": "Niagara River",
+    "commons": [
+     "Whirlpool Jet Boat Tours in Devil's Hole Rapids in Niagara River Gorge",
+     "Niagara Gorge (2016)"
+    ]
    },
    "headline": "THE TRAIL IT LEFT"
   },
@@ -137,14 +134,11 @@
    "es": "En unos cincuenta mil años, la cascada podría llegar al lago Erie y desaparecer.",
    "visual": {
     "type": "image",
-    "files": [
-     "Niagara Falls- another aerial view (27617814850).jpg",
-     "Niagara falls aerial view 002.png"
-    ],
+    "query": "Niagara Falls",
     "commons": [
-     "Niagara Falls aerial"
-    ],
-    "query": "Niagara Falls"
+     "Aerial view of the Niagara River, Niagara Parkway, and the Horseshoe Falls",
+     "Niagara Falls- another aerial view"
+    ]
    },
    "headline": "BYE, NIAGARA?"
   },
@@ -153,14 +147,12 @@
    "es": "¿Has visto las cataratas del Niágara desde EE. UU. o desde Canadá? Dímelo en los comentarios.",
    "visual": {
     "type": "end",
-    "files": [
-     "Horseshoe Falls in winter.jpg"
-    ],
-    "commons": [
-     "Niagara Falls winter"
-    ],
     "query": "Niagara Falls",
-    "big": "US OR CANADA?"
+    "big": "US OR CANADA?",
+    "commons": [
+     "Canadian Horseshoe Falls with city of Niagara Falls, Ontario in background",
+     "Horseshoe Falls in winter"
+    ]
    }
   }
  ]

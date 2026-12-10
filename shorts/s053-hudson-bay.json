@@ -132,13 +132,11 @@
    "es": "A los osos polares no les importa. Cada otoño esperan en la orilla cerca de Churchill, Manitoba, a que la bahía se congele.",
    "visual": {
     "type": "image",
-    "files": [
-     "Polar Bear in Hudson Bay - Churchill, Manitoba (27426282558).jpg"
-    ],
+    "query": "polar bear",
     "commons": [
-     "Polar bear Churchill"
-    ],
-    "query": "polar bear Churchill"
+     "Polar Bear in Hudson Bay - Churchill, Manitoba (27426282558)",
+     "polar bear Churchill Manitoba"
+    ]
    },
    "headline": "WAITING FOR ICE"
   },

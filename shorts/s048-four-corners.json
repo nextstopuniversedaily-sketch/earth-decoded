@@ -23,11 +23,11 @@
  ],
  "thumbnail": {
   "files": [
-   "Four Corners Monument marker 01.jpg",
-   "Four Corners Monument - panoramio.jpg"
+   "Four Corners Monument marker 01.jpg"
   ],
   "commons": [
-   "Four Corners Monument"
+   "Four Corners Monument marker 01",
+   "Four Corners Monument Up Close (140451025)"
   ],
   "query": "Four Corners Monument",
   "white": "4 STATES",
@@ -96,14 +96,11 @@
    "es": "Puedes estar literalmente en cuatro estados a la vez. Dos manos, dos pies, cuatro estados.",
    "visual": {
     "type": "image",
-    "files": [
-     "Four Corners Monument marker 01.jpg",
-     "Four Corners Monument Up Close (140451025).jpg"
-    ],
+    "query": "Four Corners",
     "commons": [
-     "Four Corners Monument marker"
-    ],
-    "query": "Four Corners Monument"
+     "Four Corners Monument Up Close (140451025)",
+     "Four Corners Monument (1)"
+    ]
    },
    "headline": "4 STATES AT ONCE"
   },
@@ -163,15 +160,12 @@
    "es": "¿Te pararías en cuatro estados a la vez? Dímelo en los comentarios.",
    "visual": {
     "type": "end",
-    "files": [
-     "Monument Valley Arizona Panoramic.jpg",
-     "Oljato-Monument Valley, United States (Unsplash R9S19dOFlcs).jpg"
-    ],
-    "commons": [
-     "Monument Valley"
-    ],
     "query": "Monument Valley",
-    "big": "4 STATES?"
+    "big": "4 STATES?",
+    "commons": [
+     "Oljato-Monument Valley, United States (Unsplash R9S19dOFlcs)",
+     "Monument Valley"
+    ]
    }
   }
  ]

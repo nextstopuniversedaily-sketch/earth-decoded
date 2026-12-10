@@ -100,14 +100,11 @@
    "es": "España la ha querido recuperar desde entonces. Pero en 2002, cerca del noventa y ocho por ciento de los votantes de Gibraltar rechazó compartirla con España.",
    "visual": {
     "type": "image",
-    "files": [
-     "Aerial view of Gibraltar with light aircraft Cessna 172.jpg",
-     "Aerial-view-Gibraltar-2011.jpg"
-    ],
+    "query": "Gibraltar",
     "commons": [
-     "Gibraltar aerial"
-    ],
-    "query": "Gibraltar"
+     "Aerial view of Gibraltar with light aircraft Cessna 172",
+     "Rock-of-Gibraltar-2011"
+    ]
    },
    "headline": "98% SAID NO"
   },
@@ -148,14 +145,12 @@
    "es": "¿Gibraltar debería seguir siendo británico o volver a España? Dímelo en los comentarios.",
    "visual": {
     "type": "end",
-    "files": [
-     "Rock of Gibraltar in the clouds.jpg"
-    ],
+    "query": "Gibraltar",
+    "big": "UK OR SPAIN?",
     "commons": [
-     "Rock of Gibraltar"
-    ],
-    "query": "Rock of Gibraltar",
-    "big": "UK OR SPAIN?"
+     "Rock of Gibraltar in the clouds",
+     "Rock of Gibraltar in the clouds 2"
+    ]
    }
   }
  ]

@@ -23,11 +23,10 @@
  ],
  "thumbnail": {
   "files": [
-   "Parliament Hill Queen Vic Statue Sunset 3676.jpg",
-   "Government Conference Centre from Rideau Canal, Ottawa 2010.jpg"
+   "Parliament Hill at sunset, from Kìwekì Point.jpg"
   ],
   "commons": [
-   "Parliament Hill Ottawa"
+   "Parliament Hill at sunset, from Kìwekì Point"
   ],
   "query": "Parliament Hill Ottawa",
   "white": "NOT TORONTO?",
@@ -105,14 +104,11 @@
    "es": "También estaba más lejos de la frontera con Estados Unidos que Toronto o Montreal, y era más difícil de alcanzar para un ejército invasor. Muchos aún recordaban la guerra de 1812.",
    "visual": {
     "type": "image",
-    "files": [
-     "The Rideau Canal and Ottawa Locks Canada.jpg",
-     "Rideau Canal Ottawa Canada.jpg"
-    ],
-    "wiki": [
-     "Rideau Canal"
-    ],
-    "query": "Rideau Canal Ottawa"
+    "query": "Ottawa",
+    "commons": [
+     "The Rideau Canal and Ottawa Locks Canada",
+     "Rideau Canal Ottawa Canada"
+    ]
    },
    "headline": "SAFER FROM THE US"
   },
@@ -131,14 +127,12 @@
    "es": "¿Ottawa fue la mejor opción? Dímelo en los comentarios.",
    "visual": {
     "type": "end",
-    "files": [
-     "Rideau Canal at sunset in Ottawa.jpg"
-    ],
-    "commons": [
-     "Ottawa Parliament sunset"
-    ],
     "query": "Ottawa",
-    "big": "RIGHT CHOICE?"
+    "big": "RIGHT CHOICE?",
+    "commons": [
+     "Rideau Canal at sunset in Ottawa",
+     "Government Conference Centre from Rideau Canal, Ottawa 2010"
+    ]
    }
   }
  ]
