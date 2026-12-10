@@ -1,4 +1,4 @@
-[0;93m2026-12-10 22:32:18.076179832 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-10 22:56:03.817714408 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 53: Hudson Bay
   audio 60.1s
   WIKI File:Hudson Bay Thawing (MODIS 2021-04-18).jpg (Public domain)
@@ -10,10 +10,11 @@
   segment 5/8 [card] 9.8s
   - skip File:Cloud Streets over Hudson Bay (MODIS).jpg: looks like a chart/blank
   - skip File:Hudson Bay (MODIS 2020-05-20).jpg: looks like a chart/blank
+  - skip File:Ice on Hudson Bay (MODIS 2026-05-06).jpg: looks like a chart/blank
   WIKI File:Ice in Hudson Bay (MODIS 2019-07-14).jpg (Public domain)
   segment 6/8 [image] 7.9s
-  WIKI File:Bear jail (6360643033).jpg (CC BY 2.0)
+  WIKI File:Polar Bear in Hudson Bay - Churchill, Manitoba (27426282558).jpg (CC BY 2.0)
   segment 7/8 [image] 7.4s
   WIKI File:Mouth of the Churchill River at Hudson Bay (7461042054).jpg (CC BY 2.0)
   segment 8/8 [end] 4.7s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s053.mp4 (17.1 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s053.mp4 (16.4 MB)
