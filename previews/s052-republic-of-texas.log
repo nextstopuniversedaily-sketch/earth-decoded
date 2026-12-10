@@ -1,0 +1,19 @@
+[0;93m2026-12-10 22:31:03.156642891 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 52: Texas
+  audio 71.2s
+  WIKI File:The Alamo, San Antonio, Texas (50296783172).jpg (CC BY 2.0)
+  segment 1/8 [title] 3.7s
+  segment 2/8 [map] 10.9s
+  - skip File:Alamo pano.jpg: license 'CC BY-SA 4.0'
+  WIKI File:San Antonio, the Alamo fountain.jpg (CC BY 4.0)
+  segment 3/8 [image] 11.4s
+  segment 4/8 [card] 7.9s
+  NASA 'Texas flag' -> iss061e027858: Flag in the Cupola
+  segment 5/8 [image] 16.1s
+  segment 6/8 [card] 12.2s
+  WIKI File:TexasStateCapitol-2010-01.JPG (CC BY 3.0)
+  segment 7/8 [image] 4.4s
+  - skip File:Texas State Capitol in Austin, TX July 29, 2022.jpg: license 'CC BY-SA 4.0'
+  WIKI File:Texas Capitol night.jpg (CC BY 4.0)
+  segment 8/8 [end] 4.6s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s052.mp4 (17.1 MB)

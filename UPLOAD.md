@@ -1909,7 +1909,33 @@ El 20 de febrero de 1943, la tierra se abrió en la milpa de Dionisio Pulido, en
 ## 59. Wed Jan 13, 12:00 PM · Short
 **Why Was Texas Its Own Country for Almost 10 Years? 🇺🇸🇲🇽🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s052.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s052.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s052.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s052.es.srt)
+
+**Title** (copy):
+```text
+Why Was Texas Its Own Country for Almost 10 Years? 🇺🇸🇲🇽🤯 #shorts
+```
+**Description** (copy):
+```text
+Texas declared independence from Mexico on March 2, 1836, won at San Jacinto on April 21, and was its own country until it joined the US as the 28th state on December 29, 1845. It had its own presidents, money and diplomats.
+#Texas #RepublicOfTexas #Alamo #Mexico #USHistory #History #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+republic of texas, texas, texas history, alamo, san jacinto, mexico, texas annexation, history of borders, us history, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué Texas fue un país independiente casi 10 años? 🇺🇸🇲🇽🤯 #shorts
+```
+```text
+Texas declaró su independencia de México el 2 de marzo de 1836, ganó en San Jacinto el 21 de abril y fue un país hasta que se unió a EE. UU. como el estado 28 el 29 de diciembre de 1845.
+#Texas #RepúblicaDeTexas #México #shorts
+```
+</details>
 
 ## 60. Thu Jan 14, 12:00 PM · Short
 **Why Is the Land Around Hudson Bay Rising and Gravity Weaker? 🇨🇦🤯 #shorts**
