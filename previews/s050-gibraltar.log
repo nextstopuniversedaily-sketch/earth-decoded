@@ -1,0 +1,24 @@
+[0;93m2026-12-10 22:28:47.966013283 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 50: Gibraltar
+  audio 67.3s
+  WIKI File:Aerial-view-Gibraltar-2011.jpg (CC BY 4.0)
+  segment 1/8 [title] 3.0s
+  segment 2/8 [map] 7.7s
+  segment 3/8 [card] 11.1s
+  segment 4/8 [card] 16.5s
+  WIKI File:Gibraltar Cable Car 2.jpg (CC BY 2.0)
+  segment 5/8 [image] 9.9s
+  - skip File:Gibraltar Airport panorama.jpg: license 'CC BY-SA 3.0'
+  - skip File:Gibraltar Airport runway closeup.jpg: license 'CC BY-SA 4.0'
+  WIKI File:Gibraltar Airport runway crossing.jpg (CC BY 4.0)
+  segment 6/8 [image] 7.7s
+  - skip File:Gibraltar Barbary Macaque.jpg: license 'CC BY-SA 2.5'
+  - skip File:Gibraltar Barbary Macaques BW 2015-10-26 14-07-28.jpg: license 'CC BY-SA 3.0'
+  - skip File:Macaca sylvanus head 2011 Gibraltar.jpg: license 'CC BY-SA 3.0'
+  - skip File:Gibraltar Barbary Macaques BW 2015-10-26 14-10-37.jpg: license 'CC BY-SA 3.0'
+  - skip File:Barbary macaques in Gibraltar.jpg: license 'CC BY-SA 3.0'
+  WIKI File:Barbary-macaque-Gibraltar-2011.jpg (CC BY 4.0)
+  segment 7/8 [image] 5.9s
+  WIKI File:Douglas DC-3 of BOAC at Gibraltar, silhouetted by searchlights on the Rock.jpg (Public domain)
+  segment 8/8 [end] 5.4s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s050.mp4 (12.6 MB)

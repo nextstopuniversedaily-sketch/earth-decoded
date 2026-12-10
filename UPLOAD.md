@@ -1847,7 +1847,33 @@ Las cataratas del Niágara han retrocedido unos 11 km en unos 12,500 años, desg
 ## 57. Mon Jan 11, 12:00 PM · Short
 **Why Does Britain Own This Tiny Piece of Spain? 🇬🇧🇪🇸🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s050.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s050.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s050.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s050.es.srt)
+
+**Title** (copy):
+```text
+Why Does Britain Own This Tiny Piece of Spain? 🇬🇧🇪🇸🤯 #shorts
+```
+**Description** (copy):
+```text
+Gibraltar is a British territory of about 6.7 km² glued to the south of Spain. Britain captured it in 1704 and Spain handed it over 'in perpetuity' in the Treaty of Utrecht in 1713. In 2002, about 98% of Gibraltarians rejected sharing sovereignty with Spain.
+#Gibraltar #UK #Spain #Borders #History #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+gibraltar, rock of gibraltar, treaty of utrecht, uk, spain, british overseas territory, strange borders, history of borders, geography facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué Reino Unido tiene este pedacito de España? 🇬🇧🇪🇸🤯 #shorts
+```
+```text
+Gibraltar es un territorio británico de unos 6.7 km² pegado al sur de España. Reino Unido lo tomó en 1704 y España lo cedió 'para siempre' en el Tratado de Utrecht de 1713.
+#Gibraltar #España #ReinoUnido #shorts
+```
+</details>
 
 ## 58. Tue Jan 12, 12:00 PM · Short
 **How Did a Volcano Grow Out of a Mexican Cornfield? 🇲🇽🌋🤯 #shorts**
