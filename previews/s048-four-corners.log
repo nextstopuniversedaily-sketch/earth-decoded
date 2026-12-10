@@ -1,33 +1,18 @@
-[0;93m2026-12-10 22:26:31.554493832 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-10 22:49:08.671420612 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 48: Four Corners
   audio 63.8s
   ! commons download failed File:Four Corners Monument marker 01.jpg [Errno 2] No such file or directory: '/tmp/ed-cache/wm_Four_Corners_Monument_marker_01.jpg.jpg'
-  ! commons download failed File:Four Corners Monument - panoramio.jpg [Errno 2] No such file or directory: '/tmp/ed-cache/wm_Four_Corners_Monument_-_panoramio.jpg.jpg'
-  - skip File:Flagpoles and access walkway at the Four Corners Monument, Navajo Nation.jpg: license 'CC BY-SA 4.0'
-  - skip File:Four Corners Monument plaza from southern walkway, Navajo Nation.jpg: license 'CC BY-SA 4.0'
-  - skip File:Commemorative plaque and flagpoles at the Four Corners Monument, panorama, Navajo Nation.jpg: license 'CC BY-SA 4.0'
-  - skip File:Bureau of Land Management survey marker at the Four Corners Monument, Navajo Nation.jpg: license 'CC BY-SA 4.0'
-  - skip File:Entrance, parking area and visitor buildings of the Four Corners Monument, Navajo Nation.jpg: license 'CC BY-SA 4.0'
-  - skip File:Quadripoint marker of the Four Corners Monument seen from the Arizona quadrant, panorama, Navajo Nation.jpg: license 'CC BY-SA 4.0'
-  - skip File:00 1029 The Four Corners - USA.jpg: license 'CC BY-SA 4.0'
-  - skip File:Four Corners, NM, reconstructed monument in 2010.jpg: license 'CC BY-SA 3.0'
-  - skip File:Four Corners Monument marker, November 2009.JPG: license 'CC BY-SA 4.0'
-  - skip File:Utah state seal and inscription on the Four Corners Monument marker, Navajo Nation.jpg: license 'CC BY-SA 4.0'
-  ! no usable NASA image for 'Four Corners Monument'
+  WIKI File:Four Corners Monument marker 01.jpg (CC BY 4.0)
   segment 1/8 [title] 3.4s
   segment 2/8 [map] 10.4s
-  - skip File:Bureau of Land Management survey marker at the Four Corners Monument, Navajo Nation.jpg: license 'CC BY-SA 4.0'
-  - skip File:Quadripoint marker of the Four Corners Monument seen from the Arizona quadrant, panorama, Navajo Nation.jpg: license 'CC BY-SA 4.0'
-  WIKI File:Hasbala Lake boundary marker 1959.jpg (CC BY 3.0)
+  WIKI File:Four Corners Monument Up Close (140451025).jpg (CC BY 3.0)
   segment 3/8 [image] 5.7s
-  ! commons search failed Monument Valley Landsat 'query'
-  NASA 'Monument Valley' -> s40-151-123: Lake Powell, SE Utah and NE Arizona, USA
+  WIKI File:Monument Valley Landsat 8.jpg (Public domain)
   segment 4/8 [image] 12.0s
   segment 5/8 [card] 8.2s
   segment 6/8 [card] 12.0s
   WIKI File:Shiprock.snodgrass3.jpg (CC BY 2.0)
   segment 7/8 [image] 7.3s
-  - skip File:John Ford's Point Monument Valley Luca Galuzzi 2007.jpg: license 'CC BY-SA 2.5'
-  WIKI File:Monument Valley 2.jpg (CC BY 2.0 de)
+  WIKI File:Oljato-Monument Valley, United States (Unsplash R9S19dOFlcs).jpg (CC0)
   segment 8/8 [end] 4.7s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s048.mp4 (16.5 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s048.mp4 (19.9 MB)
