@@ -1,301 +1,298 @@
 # Reusable Commons images
 
 
-## Hans Island  (8)
-- File:Location of Hans Island, Green Land-Canada.png | Public domain | 1357x628
-- File:Nares strait border (Kennedy channel).png | CC BY 2.5 | 1765x1249
-- File:Jeju Island.jpg | Public domain | 3000x2000
-- File:US Air Force A-10 Thunderbolt II formation flight over Wake Island - June 2025.jpg | Public domain | 4128x2577
-- File:The empty lot where the house of Hans Egede stood in the 18th century on the island of Illuerunnerit.jpg | CC0 | 1632x920
-- File:ISS046-E-3699.JPG | Public domain | 4928x3280
-- File:1682 map of the world by Hans Georg Bodenehr.jpg | Public domain | 33033x16475
-- File:Hans Gude--Staffa--1877.jpg | Public domain | 2610x1303
+## Four Corners Monument  (15)
+- File:Four Corners Monument marker 01.jpg | CC BY 4.0 | 4768x3158
+- File:Four Corners Monument marker 02.jpg | CC BY 4.0 | 4751x3147
+- File:Hasbala Lake boundary marker 1959.jpg | CC BY 3.0 | 2048x1536
+- File:Four Corners Monument - panoramio.jpg | CC BY 3.0 | 5184x3456
+- File:Four Corners Monument (1).jpg | CC BY 3.0 | 2304x1728
+- File:The Four Corners - 2000-6.jpg | CC BY 2.0 | 5390x3592
+- File:Four Corners Monument - panoramio (1).jpg | CC BY 3.0 | 3648x2736
+- File:Four Corners Monument Up Close (140451025).jpg | CC BY 3.0 | 2048x1365
+- File:Four Corners Monument.jpg | Public domain | 1280x960
+- File:Four Corners Monument - panoramio (2).jpg | CC BY 3.0 | 3432x2414
+- File:FourcornersMonument.jpg | Public domain | 2816x2120
+- File:Native Americans Tribal "Ranger Station" at Four Corners Monument. (c08714ed3f77408aacbc8b02371968d3).jpg | Public domain | 7970x5343
 
-## Nares Strait  (22)
-- File:Nares strait border (Kennedy channel).png | CC BY 2.5 | 1765x1249
-- File:Absence of ice arch in the Nares Strait in 2022 winter.jpg | Attribution | 5014x2567
-- File:Ice arch in the Nares Strait (MODIS 2020-06-29).jpg | Public domain | 8124x7398
-- File:Nares Strait 751 pan crop 15 (31680770393).jpg | CC BY 2.0 | 8717x10618
-- File:Nares Strait 432 pan crop 15 (31649014854).jpg | CC BY 2.0 | 8717x10618
-- File:The ice arch of the Nares Strait.jpg | Attribution | 3535x2567
-- File:Ice arch in the Nares Strait (MODIS 2020-06-29) (cropped).jpg | Public domain | 4892x2753
-- File:USCG officers visit the bridge of the Ejnar Mikkelsen -a.jpg | Public domain | 3524x2272
-- File:USCG crew visit the bridge of the Ejnar Mikkelsen -b.jpg | Public domain | 3636x2568
-- File:Admiralty Chart No 477 Trinidad Channel Surveyed by Sir George Nares K.C.B., F.R.S. and J.P. MacLear . . . H.M.S. Alert 1879, Published 1881.jpg | Public domain | 23862x16128
-- File:Gordon 1907 Round about the North Pole 0367 The East Coast of Smith Sound.jpg | Public domain | 3086x1889
-- File:Admiralty Chart No 275 Smith Sound Kennedy & Robeson Channels, Published 1875, New Edition 1915.png | Public domain | 10772x16164
+## Four Corners aerial  (14)
+- File:San Juan River and the four state corners from the air.jpg | CC0 | 3024x4032
+- File:Aerial view of southeastern Gardner, southwestern Nasewaupee, northeastern Brussels, and northwestern Forestville, all four towns in Door County, Wisconsin 2020.png | Public domain | 9252x12717
+- File:Aerial view of the VLT (dauv hude aerial4).jpg | CC BY 4.0 | 4256x2848
+- File:Construction Progress of the S-IC Test Stand-Aerial View.jpg | No restrictions | 1536x1148
+- File:Aerial view of the ESO Very Large Telescope (VLT).jpg | CC BY 4.0 | 4256x2848
+- File:1st aerial image on mars taken by Ingenuity.jpg | Public domain | 4208x3120
+- File:RWSI Aerial Photo-5 Jan 2017 (31767244890).jpg | Public domain | 4000x3000
+- File:Guggenheim Museum- New York City - Aerial View (17025685767).jpg | CC BY 2.0 | 1440x1080
+- File:Mount Tom Ski Area, USGS Aerial Frame, April 27, 2002.jpg | Public domain | 4111x4672
+- File:Aerial view of Ellison Bay and vicinity in northwestern Liberty Grove, Door County, Wisconsin 2020.png | Public domain | 9249x12675
+- File:Aerial view of the community of Duvall in northwestern Red River in Kewaunee County and also southwestern Union in Door County, Wisconsin 2020.png | Public domain | 9427x12737
+- File:Aerial view of the southeastern town of Forestville, the southwestern town of Clay Banks, and part of the northern town of Ahnapee in Door and Kewaunee counties in Wisconsin 2020.png | Public domain | 9269x12716
 
-## Kennedy Channel Greenland  (14)
-- File:Nares strait border (Kennedy channel).png | CC BY 2.5 | 1765x1249
-- File:Gordon 1907 Round about the North Pole 0375 The Shores of Kennedy Channel.jpg | Public domain | 3108x1920
-- File:The Americana; a universal reference library, comprising the arts and sciences, literature, history, biography, geography, commerce, etc., of the world (1908) (14762168871).jpg | No restrictions | 1544x2108
-- File:330-PSA-237-62 (USN 711123) (22019153805).jpg | Public domain | 3052x1764
-- File:330-PSA-232-62 (USN 711117) (22019169445).jpg | Public domain | 2832x2212
-- File:330-PSA-232-62 (USN 711119) (22019163135).jpg | Public domain | 2800x1944
-- File:330-PSA-237-62 (USN 711124) (21396350704).jpg | Public domain | 3055x2360
-- File:330-PSA-237-62 (USN 711125) (21830972850).jpg | Public domain | 3040x2384
-- File:Grandest century in the world's history; containing a full and graphic account of the marvelous achievements of one hundred years, including great battles and conquests; the rise and fall of nations; (14781562372).jpg | No restrictions | 2110x1728
-- File:330-PSA-232-62 (USN 711118) (21830991190).jpg | Public domain | 2216x2708
-- File:Great Americans and their noble deeds; containing the lives of almost fifty of our nation's heroes and heroines (1901) (14780614445).jpg | No restrictions | 1876x2922
-- File:Ice in Kane Basin (MODIS 2019-07-03).jpg | Public domain | 1221x840
+## Monument Valley  (13)
+- File:Monument Valley 2.jpg | CC BY 2.0 de | 1600x1022
+- File:Monument Valley Arizona Panoramic.jpg | CC0 | 9500x2632
+- File:Oljato-Monument Valley, United States (Unsplash R9S19dOFlcs).jpg | CC0 | 3467x2145
+- File:Monument Valley Landsat 8.jpg | Public domain | 6836x4557
+- File:Monument valley roche.jpg | CC BY 2.5 | 2024x1428
+- File:Monument Valley, Utah, US - panoramio (6).jpg | CC BY 3.0 | 5184x3456
+- File:Monument valley wildcat trail.jpg | CC BY 2.0 | 4752x3168
+- File:Monument Valley Setting Hen.jpg | CC BY 2.0 | 1890x1623
+- File:Monument Valley peak by Don Ramey Logan.jpg | CC BY 4.0 | 4496x3000
+- File:More monument Valley by Don Ramey Logan.jpg | CC BY 4.0 | 4004x2648
+- File:Mystery Valley, Monument Valley, 2005 (1).jpg | CC0 | 2272x1603
+- File:Mystery Valley, Monument Valley, 2005 (2).jpg | CC0 | 2272x1597
 
-## Saint-Pierre and Miquelon  (23)
-- File:2022-09-21 02 SUROIT (SUROÎT) – IMO 9803261 – St. Pierre & Miquelon.jpg | CC BY 4.0 | 5928x3944
-- File:2022-09-21 01 SUROIT (SUROÎT) – IMO 9803261 – St. Pierre & Miquelon.jpg | CC BY 4.0 | 5334x3549
-- File:Saint-Pierre, Saint Pierre and Miquelon, France.jpg | CC BY 4.0 | 6827x4551
-- File:The Prefecture of Saint Pierre and Miquelon, headquarters of the French state’s territorial administration.png | CC BY 4.0 | 3871x2581
-- File:Saint-Pierre, Saint Pierre and Miquelon, France (cropped).jpg | CC BY 4.0 | 6827x4098
-- File:St. Pierre Cathedral in Saint Pierre, opened in 1907 near the harbourfront.png | CC BY 4.0 | 5712x3808
-- File:Saint-Pierre, Saint Pierre and Miquelon, 97500, France (CAPELLA C11 SP GEO HH 20241129144336 20241129144408).png | CC BY 4.0 | 2212x2259
-- File:Saint Pierre village from the Observatoire de l’Anse à Pierre, above the harbour and breakwater.png | CC BY 4.0 | 3985x2656
-- File:Fishing boats in Saint Pierre Harbour, below the northeastern quarter of the village and hillside.png | CC BY 4.0 | 4032x2688
-- File:Saint Pierre village and harbour, with fishing boats moored beneath the island’s rocky hills.png | CC BY 4.0 | 4032x2688
-- File:Rue Albert Briand, a pedestrianized street in Saint Pierre lined with bars and restaurants.png | CC BY 4.0 | 4614x3076
-- File:Saint Pierre and Miquelon Islands - SRTM.jpg | Public domain | 3835x904
+## Shiprock  (25)
+- File:Shiprock.snodgrass3.jpg | CC BY 2.0 | 3008x2000
+- File:Shiprock - Flickr - aspidoscelis (2).jpg | CC0 | 3600x2400
+- File:Shiprock, New Mexico (5399104).jpg | CC BY 2.0 | 1670x998
+- File:Shiprock, New Mexico (5794726).jpg | CC BY 2.0 | 1660x1100
+- File:Shiprock - New Mexico - After Midnight.jpg | CC BY 2.0 | 5184x3008
+- File:Shiprock, New Mexico, USA - panoramio.jpg | CC BY 3.0 | 2714x3914
+- File:Shiprock, New Mexico, USA - panoramio (1).jpg | CC BY 3.0 | 2601x1717
+- File:Shiprock High School.jpg | CC0 | 3465x800
+- File:AT FOUR CORNERS POWER PLANT NEAR SHIPROCK, NEW MEXICO - NARA - 549632.jpg | Public domain | 3000x2025
+- File:Shiprock Chapter House.jpg | CC0 | 4096x1900
+- File:San Juan River Bridge at Shiprock.jpg | CC0 | 3271x1953
+- File:Nataani Nez Complex, Northern Navajo Agency.jpg | CC BY 2.0 | 1600x1200
 
-## Saint-Pierre harbour  (26)
-- File:Saint Pierre village from the Observatoire de l’Anse à Pierre, above the harbour and breakwater.png | CC BY 4.0 | 3985x2656
-- File:Fishing boats in Saint Pierre Harbour, below the northeastern quarter of the village and hillside.png | CC BY 4.0 | 4032x2688
-- File:Cannons at Pointe aux Canons overlooking Saint-Pierre Harbour, with the town visible across the water.png | CC BY 4.0 | 5712x3808
-- File:Saint Pierre village and harbour, with fishing boats moored beneath the island’s rocky hills.png | CC BY 4.0 | 4032x2688
-- File:Havre St Pierre 006.jpg | CC BY 4.0 | 1600x1200
-- File:Hâvre Saint Pièrre Port Dgèrnésy 2.jpg | Public domain | 1543x873
-- File:Hâvre Saint Pièrre Port Dgèrnésy 3.jpg | Public domain | 1313x939
-- File:Hâvre Saint Pièrre Port Dgèrnésy.jpg | Public domain | 1578x961
-- File:Pointe aux Canons lighthouse in Saint Pierre, standing at the entrance to the inner harbour.png | CC BY 4.0 | 3904x2603
-- File:Cannons at Pointe aux Canons, with the lighthouse and harbour jetty visible behind them in Saint-Pierre.png | CC BY 4.0 | 4032x2688
-- File:013 014 Havre St Pierre.jpg | CC BY 4.0 | 4095x2730
-- File:Caûchie Saint Pièrre Port Dgèrnésy.jpg | Public domain | 1577x518
+## Niagara Falls aerial  (20)
+- File:Niagara Falls Ontario Canada aerial view.jpg | CC0 | 3008x2000
+- File:Niagara falls aerial view 002.png | CC BY 3.0 | 4644x3084
+- File:View from 48th floor, Hilton Falls View, Niagara Falls, Ontario.jpg | CC BY 4.0 | 3600x3317
+- File:Niagara Falls Aerial View (3723270243).jpg | CC BY 2.0 | 1200x800
+- File:Aerial view of the Niagara River, Niagara Parkway, and the Horseshoe Falls in Niagara Falls, Ontario, Canada.jpg | CC0 | 1250x1880
+- File:Niagara Falls- another aerial view (27617814850).jpg | CC BY 2.0 | 4928x3264
+- File:AERIAL VIEW OF NIAGARA FALLS SHOWING THE AMERICAN FALLS (UPPER LEFT) AND THE CANADIAN OR HORSESHOE FALLS- (CENTER) - NARA - 549473 02.jpg | Public domain | 2909x1724
+- File:Niagara falls aerial view 001.png | CC BY 3.0 | 4644x3084
+- File:Aerial view of Niagara Falls, New York LCCN96508035.jpg | Public domain | 4096x3240
+- File:Niagara Falls (5437436788).jpg | CC BY 2.0 | 2500x1875
+- File:Around Niagara Falls, Ontario (470648) (9447290337).jpg | CC BY 2.0 | 3922x2942
+- File:AERIAL VIEW OF NIAGARA FALLS, SHOWING THE AMERICAN FALLS (UPPER LEFT) AND THE CANADIAN OR "HORSESHOE FALLS" (CENTER).... - NARA - 549473.jpg | Public domain | 3000x2057
 
-## Miquelon Langlade  (14)
-- File:Miquelon & Langlade Islands, FR.jpg | CC BY 2.0 | 2962x2829
-- File:Le Cap, Miquelon and Langlade Island.jpg | CC BY 2.0 | 3328x2448
-- File:SPM Telecom Miquelon-Langlade, 2025.jpg | CC BY 4.0 | 3055x2444
-- File:Langlade Petit Miquelon.jpg | CC BY 2.0 | 4089x2044
-- File:Miquelon street.jpg | CC BY 2.0 | 1536x2048
-- File:Admiralty Chart No 303 Miquelon Islands, Published 1875.jpg | Public domain | 13664x11271
-- File:Miquelon banner.jpg | CC BY 2.0 | 2048x292
-- File:Aerial view of Saint-Pierre-et-Miquelon.jpg | CC BY 2.0 | 3099x2858
-- File:Miquelon shore.jpg | CC BY 2.0 | 2048x1536
-- File:Saint Pierre and Miquelon Islands - SRTM.jpg | Public domain | 3835x904
-- File:Saint-Pierre and Miquelon 3D.png | Public domain | 4000x3000
-- File:Admiralty Chart No 893 Birin Harbour to Devil Bay, Published 1883.jpg | Public domain | 11263x16396
+## Horseshoe Falls  (9)
+- File:Niagara-Falls-Horseshoe-Falls-view.jpg | CC BY 2.0 | 2971x2346
+- File:Horseshoe-Falls-Zoom.jpg | CC0 | 4624x3472
+- File:Horseshoe Falls - panoramio.jpg | CC BY 3.0 | 3000x4000
+- File:Horseshoe Falls, Niagara, Ontario, Canada.jpg | CC0 | 2048x1536
+- File:Horseshoe falls upclose.jpg | CC BY 4.0 | 8160x6120
+- File:Horseshoe Falls in winter.jpg | CC BY 4.0 | 4032x3024
+- File:Canadian Horseshoe Falls with city of Niagara Falls, Ontario in background.jpg | Public domain | 1600x1200
+- File:75 William England - Horseshoe Falls, Niagara.jpg | Public domain | 3719x3278
+- File:Crowd viewing Horseshoe Falls (Niagara Falls, Canada) from Table Rock.jpg | CC0 | 2048x1536
 
-## Kentucky Bend  (37)
-- File:Kentucky Bend cemetery.jpg | Public domain | 2816x1584
-- File:New-Madrid-Kentucky-Bend-mo.jpg | CC BY 4.0 | 4288x2848
-- File:Kentucky Bend from New Madrid.jpg | Public domain | 2816x1584
-- File:Tebbs Bend Monument street.jpg | Public domain | 1600x1200
-- File:Detached limestone block (Kentucky Avenue, Mammoth Cave, Kentucky, USA) (38909490762).jpg | CC BY 2.0 | 4000x3000
-- File:Tebbs Bend Battlefield.jpg | Public domain | 2816x2112
-- File:Battle of Tebb's Bend Monument.jpg | Public domain | 1600x1200
-- File:Beech-Bend-Park.jpg | CC0 | 1200x364
-- File:Tebbs Bend Monument inscription.jpg | Public domain | 1600x1200
-- File:Tebbs Bend historical marker.jpg | Public domain | 2816x2112
-- File:Battle of Tebb's Bend Monument far.jpg | Public domain | 1600x1200
-- File:Battle of Tebb's Bend Monument close.jpg | Public domain | 1600x1200
+## Niagara Gorge  (20)
+- File:Whirlpool Jet Boat Tours in Devil's Hole Rapids in Niagara River Gorge.jpg | Public domain | 1440x960
+- File:William England - Blondin crossing Niagara river.jpg | Public domain | 2990x2866
+- File:Niagara Gorge Railroad (1913).jpg | No restrictions | 2176x1492
+- File:Boats below the Falls Niagara Falls NY 2025-09-06 14-50-36 1.jpg | CC BY 4.0 | 8256x5504
+- File:Niagara Gorge Trail.jpg | CC0 | 3872x2592
+- File:Niagara Gorge (2016).jpg | CC BY 4.0 | 3065x2405
+- File:Niagara Gorge Railroad.jpg | Public domain | 4648x3588
+- File:Niagara Gorge Railroad - upper end of gorge (1900).jpg | No restrictions | 1924x1456
+- File:Niagara Gorge Railroad (1900).jpg | No restrictions | 1909x1499
+- File:The Niagara Gorge (2935698809).jpg | CC BY 2.0 | 2560x1920
+- File:The Niagara Gorge (2936538314).jpg | CC BY 2.0 | 2560x1920
+- File:The Niagara Gorge (2936557886).jpg | CC BY 2.0 | 2560x1920
 
-## New Madrid Mississippi River  (41)
-- File:Birds Point-New Madrid Flow.jpg | Public domain | 2000x1363
-- File:Birds Point - New Madrid Floodway.png | Public domain | 1650x1275
-- File:Birds Point - New Madrid Map.png | Public domain | 1275x1650
-- File:Ohio and Mississippi River Flooding May 2011 Landsat comparison.jpg | Public domain | 1234x910
-- File:New-Madrid-Kentucky-Bend-mo.jpg | CC BY 4.0 | 4288x2848
-- File:A tiny island on the Mississippi River at the New Madrid Water Route in New Madrid, Missouri (32fc0639-be0c-4698-9e1c-0bb5c6e73585).JPG | Public domain | 3648x2736
-- File:New Madrid historical marker overlooking the Mississippi River at the New Madrid Water Route in New Madrid, Missouri (7009d183-e2a6-4534-b2af-b88ea6436c27).JPG | Public domain | 2736x3648
-- File:Storm clouds form over the Mississippi River at the New Madrid Water Route in New Madrid, Missouri (46a73fdf-479c-4f08-93b9-2c8211b95d60).JPG | Public domain | 3648x2736
-- File:A walking trail leads to an overlook with scenic views of the Mississippi River at the New Madrid Water Route in New Madrid (51693df1-401c-4051-9b45-adad40427cda).JPG | Public domain | 3648x2736
-- File:Grassy river banks along the Mississippi River at the New Madrid Water Route in New Madrid, Missouri (3e420412-14a7-4a16-b771-4c2418a37b2e).JPG | Public domain | 3648x2736
-- File:An overlook on the Mississippi River at the New Madrid Water Route in New Madrid, Missouri (a05c7426-3b9c-4590-a370-62b607458fb2).JPG | Public domain | 3648x2736
-- File:The New Madrid Riverfront Park sign overlooking the Mississippi River at the New Madrid Water Route in New Madrid, Missouri (12ab7d8b-19e1-4366-b48b-cfdb1d9cdc36).JPG | Public domain | 3648x2736
+## American Falls dry 1969  (0)
 
-## Reelfoot Lake  (11)
-- File:Reelfoot Lake Samburg.jpg | Public domain | 3072x2304
-- File:Tennessee - Reelfoot Lake - NARA - 68149000 (page 1).jpg | Public domain | 5485x6923
-- File:Samburg-Reelfoot-Lake-tn1.jpg | CC BY 4.0 | 1500x1000
-- File:Samburg-Reelfoot-Lake-tn2.jpg | CC BY 4.0 | 1500x1000
-- File:Samburg-Reelfoot-Lake-marker-tn.jpg | CC BY 4.0 | 1500x1000
-- File:Tennessee - Reelfoot Lake - NARA - 68149010.jpg | Public domain | 6923x5485
-- File:Tennessee - Reelfoot Lake - NARA - 68148986.jpg | Public domain | 6923x5485
-- File:Tennessee - Reelfoot Lake - NARA - 68148991 (page 1).jpg | Public domain | 6923x5485
-- File:Tennessee - Reelfoot Lake - NARA - 68149003 (page 1).jpg | Public domain | 6923x5485
-- File:Tennessee - Reelfoot Lake - NARA - 68148988 (page 1).jpg | Public domain | 6923x5485
-- File:Tennessee - Reelfoot Lake - NARA - 68148994 (page 1).jpg | Public domain | 6923x5485
+## Rock of Gibraltar  (18)
+- File:Douglas DC-3 of BOAC at Gibraltar, silhouetted by searchlights on the Rock.jpg | Public domain | 2486x2480
+- File:Rock-of-Gibraltar-2011.jpg | CC BY 4.0 | 3648x2736
+- File:Inside the Rock of Gibraltar (41037363170).jpg | CC BY 2.0 | 5377x3810
+- File:-Rock of Gibraltar- MET DP71287.jpg | CC0 | 2429x1851
+- File:Rock of Gibraltar in the clouds.jpg | CC0 | 4080x3060
+- File:Penny Magazine 1834 020 The Rock of Gibraltar.jpg | Public domain | 1701x1406
+- File:Penny Magazine 1834 021 Interior of the Rock of Gibraltar.jpg | Public domain | 1712x1244
+- File:Rock of Gibraltar in the clouds 2.jpg | CC0 | 4080x3060
+- File:North face of Rock of Gibraltar.jpg | CC BY 2.0 | 2112x2816
+- File:Rock of Gibraltar at Catalan Bay.jpg | CC BY 2.0 | 4173x3129
+- File:Rock of Gibraltar at Catalan Bay Road.jpg | CC BY 2.0 | 4608x3456
+- File:Gibraltar Rock 06.jpg | CC BY 3.0 | 3427x2569
 
-## Mackinac Bridge  (19)
-- File:Big Mac hamburger.jpg | CC0 | 2640x2280
-- File:St. Ignace, Michigan, 2026.jpg | CC0 | 3922x2206
-- File:Mackinac Bridge from the air3.jpg | CC BY 2.0 | 2048x1365
-- File:Mackinac Bridge Walk.jpg | CC BY 4.0 | 4032x3024
-- File:Mackinac Bridge, Michigan1.jpg | CC BY 2.0 | 7864x4131
-- File:Mackinac Bridge 2022.jpg | CC0 | 4000x2250
-- File:Mackinac Bridge (ship, 2015) IMO 9689603 Port of Antwerp, Belgium.jpg | CC0 | 4608x3456
-- File:Wide view of 2015 Mackinac Bridge Walk, Michigan National Guard.jpg | Public domain | 7360x4912
-- File:Mackinac Bridge II.JPG | CC BY 3.0 | 2816x1880
-- File:Mackinac Bridge-3.jpg | CC BY 2.0 | 2547x1806
-- File:Mackinac Bridge, Michigan2.jpg | CC BY 2.0 | 1944x2592
-- File:Mackinac Bridge III.JPG | CC BY 3.0 | 2816x1581
+## Gibraltar aerial  (14)
+- File:Gibraltar Cable Car 2.jpg | CC BY 2.0 | 2136x2848
+- File:Rock of Gibraltar cablecar.jpg | CC BY 2.0 | 2848x4288
+- File:Gibraltar Cable Car 4.jpg | Public domain | 1523x1920
+- File:Top Cable Car station view.JPG | Public domain | 2430x1765
+- File:Rock Cable Car.jpg | CC BY 2.0 | 2816x2112
+- File:Cable Car flags.jpg | CC BY 2.0 | 1280x960
+- File:Aerial view of Gibraltar with light aircraft Cessna 172.jpg | CC BY 4.0 | 2500x1674
+- File:Aerial-view-Gibraltar-2011.jpg | CC BY 4.0 | 3480x2480
+- File:Cable car station from the roof of the O'Callaghan Eliott Hotel.jpg | CC BY 2.0 | 2852x2140
+- File:Gibraltar GM 2008 (19).JPG | Public domain | 2114x1808
+- File:Gibraltar, Aerial view 2007 - panoramio - fitzyt.jpg | CC BY 3.0 | 2048x1536
+- File:Gibraltar, Michigan marina, 2011.jpg | Public domain | 4256x2832
 
-## Pictured Rocks  (45)
-- File:Pictured Rocks Bridalveil Falls.jpg | Public domain | 3232x2117
-- File:Pictured Rocks National Lakeshore, Michigan.jpg | CC BY 2.0 | 7864x5200
-- File:Pictured Rocks National Lakeshore, Michigan7.jpg | CC BY 2.0 | 7412x4901
-- File:Pictured Rocks National Lakeshore, Michigan2.jpg | CC BY 2.0 | 7864x5200
-- File:Pictured Rocks National Lakeshore, Michigan8.jpg | CC BY 2.0 | 7864x5200
-- File:Pictured Rocks National Lakeshore, Michigan3.jpg | CC BY 2.0 | 5200x7864
-- File:Pictured Rocks National Lakeshore, Michigan1.jpg | CC BY 2.0 | 7004x4631
-- File:Pictured Rocks National Lakeshore, Michigan6.jpg | CC BY 2.0 | 7864x5200
-- File:Pictured Rocks National Lakeshore, Michigan5.jpg | CC BY 2.0 | 7594x4368
-- File:Pictured Rocks National Lakeshore, Michigan4.jpg | CC BY 2.0 | 7864x5200
-- File:Pictured Rocks National Lakeshore PALEOSOL.jpg | Public domain | 2800x1843
-- File:Pictured Rocks National Lakeshore (11552213).jpeg | CC BY 3.0 | 2048x1366
+## Gibraltar airport runway  (18)
+- File:Gibraltar Airport runway crossing.jpg | CC BY 4.0 | 6000x4000
+- File:Gibraltar Runway Overview Wide.jpg | CC0 | 2048x921
+- File:Gibraltar Airport runway crossing (20170588853).jpg | CC BY 2.0 | 2816x2112
+- File:Gibraltar Airport runway (42917330391).jpg | CC BY 2.0 | 6220x4459
+- File:Gibraltar Airport main runway with 4-lane road crossing.jpg | CC BY 2.0 | 3888x2211
+- File:Crossing the Gibraltar Airport runway on foot 20121020 145639.jpg | CC BY 2.0 | 4320x2432
+- File:Gibraltar Airport runway.jpg | CC BY 2.0 | 2136x2848
+- File:Gibraltar Airport.jpg | CC BY 2.0 | 2816x2112
+- File:Gibraltar Airport (48803536861).jpg | CC0 | 7370x3361
+- File:Airport and Stadium in Gibraltar.jpg | CC BY 2.0 | 4592x3056
+- File:Gibraltar Defence Police shed at runway crossing.JPG | CC BY 3.0 | 5184x3456
+- File:Gibraltar airport (38980644150) (cropped).jpg | CC BY 2.0 | 3611x2706
 
-## Upper Peninsula Michigan  (49)
-- File:Bigfoot (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 6000x4000
-- File:Milkweed (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 4000x6000
-- File:Clover (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 6000x4000
-- File:Forest (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 6000x4000
-- File:Moose1 (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 2736x2706
-- File:Deer (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 6000x4000
-- File:Daisies (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 4000x6000
-- File:Hypericum (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 6000x4000
-- File:Cirsium (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 4000x6000
-- File:Ducks (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 3008x2000
-- File:Fabaceae (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 6000x4000
-- File:Daisy (Upper Peninsula of Michigan).jpg | CC BY 2.0 | 3008x2000
+## Barbary macaque Gibraltar  (29)
+- File:Barbary-macaque-Gibraltar-2011.jpg | CC BY 4.0 | 3648x2736
+- File:Barbary-macaque- Gibraltar-railing-2011.jpg | CC BY 4.0 | 3462x2736
+- File:Barbary-macaque-in-Gibraltar-2011.jpg | CC BY 4.0 | 3648x2736
+- File:Barbary-macaques-Gibraltar-2011.jpg | CC BY 4.0 | 2664x3452
+- File:Barbary Macaques Gibraltar 14.jpg | CC BY 4.0 | 6240x4160
+- File:Barbary Macaques Gibraltar 15.jpg | CC BY 4.0 | 5534x3678
+- File:Barbary Macaques Gibraltar 22.jpg | CC BY 4.0 | 3130x4160
+- File:Barbary Macaques Gibraltar 12.jpg | CC BY 4.0 | 6240x4147
+- File:Barbary Macaques Gibraltar 05.jpg | CC BY 4.0 | 6240x4160
+- File:Barbary Macaques Gibraltar 03.jpg | CC BY 4.0 | 5142x3417
+- File:Barbary Macaques Gibraltar 01.jpg | CC BY 4.0 | 4809x3196
+- File:Barbary Macaques Gibraltar 10.jpg | CC BY 4.0 | 6240x4160
 
-## Toledo Ohio  (11)
-- File:Adams Street (aerial view), Toledo, Ohio.jpg | Public domain | 2942x1932
-- File:Toledo Fire Department, Toledo, Ohio - DPLA - 5697e195521b20da8bc689d850ee7799 (page 1).jpg | Public domain | 5044x3231
-- File:Steamship City of Toledo, Toledo, Ohio - DPLA - 0c086b9eaddbdd9ba682d4fc4b6e36f0 (page 1).jpg | Public domain | 3242x2070
-- File:Dresden W. H. Howard, Toledo, Ohio (approximately 1870) - DPLA - ab4f59ad7f31aa31be6ade2d5129d9fa.jpg | Public domain | 1783x2135
-- File:Toledo Fire Department, Toledo, Ohio - DPLA - 5697e195521b20da8bc689d850ee7799 (page 2).jpg | Public domain | 5075x3251
-- File:Dresden W. H. Howard, Toledo, Ohio (approximately 1888) - DPLA - 423365560db7e94b2ef52b789e576473.jpg | Public domain | 1523x1680
-- File:Toledo And Ohio Central Railroad Docks, Toledo, Ohio (approximately 1900) - DPLA - 04bc4e3bbe28286d34bfb2832842ce2d.jpg | Public domain | 2311x1738
-- File:Toledo Girl Scouts, Toledo, Ohio, 1917 - DPLA - 1785cc577419c5a970319dd6d670fe56.jpg | Public domain | 1216x1033
-- File:Docks, Toledo, Ohio, 1914 - DPLA - 6d8ec35e7a60a69517897d323fcdf1c3.jpg | Public domain | 1577x1109
-- File:Fire Station -6, Toledo, Ohio, 1895 - DPLA - 5747b36c59cda3050ab21707beab713d.jpg | Public domain | 1887x570
-- File:Bicycle Club, Toledo, Ohio (approximately 1880) - DPLA - d420f5bd8634250d67ae9a522572bb3e.jpg | Public domain | 1760x1165
+## Paricutin  (8)
+- File:Paricutin.jpg | CC BY 2.0 | 3112x2018
+- File:USS Paricutin (AE-18) approaches aircraft carrier c1967.jpg | Public domain | 1526x612
+- File:Basaltic Andesite from Paricutin volcano in Mexico - Smithsonian Rock Sample.jpg | CC0 | 3072x2048
+- File:AE-18 Paricutin - DPLA - f4c44d59cf99f39d21287f98066fd4da.jpg | Public domain | 3150x2510
+- File:Paricutin.JPG | CC BY 3.0 | 2421x1574
+- File:Volcán Paricutín (vista).jpg | CC BY 4.0 | 1536x1022
+- File:Paracutin and the surrounding cooled lava fields - panoramio.jpg | CC BY 3.0 | 3872x2592
+- File:Cráter del Paricutín.jpg | CC BY 4.0 | 1536x2048
 
-## Bir Tawil  (7)
-- File:Satellite image of Bir Tawil.jpg | Public domain | 4031x1996
-- File:WV banner Bir Tawil map.jpg | Public domain | 2800x400
-- File:Bir Tawil 250 txu-oclc-6594739-nf36-11.jpg | Public domain | 4600x3486
-- File:Topographic Map of Bir Tawil.png | CC0 | 1832x828
-- File:TreugKhalaib m.png | Public domain | 1439x1193
-- File:TreugKhalaib m (hy).png | Public domain | 1979x1640
-- File:Great Britain Geographical Section (War office, General Staff), Egypt 02-wadi-haifa (FL25569819 2370112).jpg | Public domain | 18466x15192
+## Paricutin volcano eruption  (2)
+- File:Basaltic Andesite from Paricutin volcano in Mexico - Smithsonian Rock Sample.jpg | CC0 | 3072x2048
+- File:Paricutin.JPG | CC BY 3.0 | 2421x1574
 
-## Nubian Desert  (7)
-- File:Camels in Nubian desert, Aswan, Egypt.jpg | CC BY 4.0 | 3072x2048
-- File:African Nubian desert near Aswan, Egypt.jpg | CC BY 4.0 | 3072x2048
-- File:Nubian desert,Wadi Halfa.jpg | CC BY 3.0 | 1600x1066
-- File:A Necropolis in Nubian Desert, Bamiyan 5th to 6th century.jpg | CC0 | 1536x2048
-- File:Jean-Léon Gérôme - On the Desert - Walters 3734.jpg | Public domain | 1800x1415
-- File:(1852) ROUTE FROM CAIRO TO KORDOFAN.jpg | Public domain | 1209x2193
-- File:YaelEilat ST 07.JPG | Attribution | 1945x1589
+## San Juan Parangaricutiro church  (1)
+- File:San Juan Parangaricutiro y Paricutín.jpg | CC BY 4.0 | 1536x2048
 
-## Halaib Triangle  (21)
-- File:Map of the Hala'ib triangle.jpg | Public domain | 12962x6841
-- File:Cut Map of the Hala'ib triangle.jpg | Public domain | 8567x3782
-- File:TreugKhalaib m.png | Public domain | 1439x1193
-- File:TreugKhalaib m (hy).png | Public domain | 1979x1640
-- File:Bir Tawil 250 txu-oclc-6594739-nf36-11.jpg | Public domain | 4600x3486
-- File:Admiralty Chart No 14 Harbours and Anchorages in the Red Sea, Published 1873.jpg | Public domain | 10672x8446
-- File:Torgos tracheliotos imported from iNaturalist photo 105974162 on 5 July 2026.jpg | CC0 | 2048x1365
-- File:Torgos tracheliotos imported from iNaturalist photo 105974152 on 5 July 2026.jpg | CC0 | 2048x1365
-- File:Torgos tracheliotos imported from iNaturalist photo 105974144 on 5 July 2026.jpg | CC0 | 1365x2048
-- File:Torgos tracheliotos in Sudan from iNaturalist photo 105974140 on 5 July 2026.jpg | CC0 | 1365x2048
-- File:Torgos tracheliotos imported from iNaturalist photo 105974174 on 5 July 2026.jpg | CC0 | 2048x1365
-- File:Torgos tracheliotos imported from iNaturalist photo 105974157 on 5 July 2026.jpg | CC0 | 2048x1365
+## Alamo San Antonio  (21)
+- File:San Antonio, the Alamo fountain.jpg | CC BY 4.0 | 3072x2048
+- File:San Antonio TX 1997 - „Remember the Alamo!“.jpg | CC BY 4.0 | 2808x1872
+- File:Visitors to the Alamo 1.jpg | CC BY 4.0 | 2048x1365
+- File:Crockett Hotel behind the Alamo 1.jpg | CC BY 4.0 | 2048x1487
+- File:The Alamo, San Antonio, Texas (50296783172).jpg | CC BY 2.0 | 5184x3456
+- File:The Alamo, San Antonio, Texas (50296783352).jpg | CC BY 2.0 | 5184x3456
+- File:The Alamo, San Antonio, Texas (50296781522).jpg | CC BY 2.0 | 5184x3456
+- File:The Alamo, San Antonio, Texas (50296781732).jpg | CC BY 2.0 | 5184x3456
+- File:The Alamo, San Antonio, Texas (50296782227).jpg | CC BY 2.0 | 5184x3456
+- File:The Alamo, San Antonio, Texas (50295947658).jpg | CC BY 2.0 | 5184x3456
+- File:The Alamo, San Antonio, Texas (50296625826).jpg | CC BY 2.0 | 3456x5184
+- File:San Antonio, TX - Alamo Mission San Antonio de Valero - panoramio.jpg | CC BY 3.0 | 1766x1320
 
-## Mexico City aerial  (7)
-- File:Mexico City from above.jpg | CC BY 2.0 | 2816x2112
-- File:Mexico City-04.jpg | CC BY 2.0 | 3008x2000
-- File:Mexico - Mexico City - NARA - 68155473.jpg | Public domain | 6895x5360
-- File:Aerial photographs of Mexico airport - 2015.JPG | CC0 | 3264x2033
-- File:Aerial photographs of Mexico, D. F. - 1.JPG | CC0 | 2448x3264
-- File:Aerial photographs of Mexico, D. F. - 3.JPG | CC0 | 2448x3264
-- File:Aerial photographs of Mexico, D. F. - 2.JPG | CC0 | 2448x2895
+## Republic of Texas flag  (35)
+- File:Pandemonium (Six Flags Over Texas).jpg | CC0 | 5184x3888
+- File:Titan (Six Flags Over Texas).jpg | CC0 | 5184x3888
+- File:Shockwave (Six Flags Over Texas)2.jpg | CC0 | 5184x3888
+- File:Doctor's Texas Republic "Remember the Alamo" flag (1897).png | CC0 | 3777x2284
+- File:Titan (Six Flags Over Texas) (cropped).jpg | CC0 | 3110x3110
+- File:Shockwave loopings (Six Flags Over Texas).jpg | CC0 | 5184x3888
+- File:Shockwave (Six Flags Over Texas)1.jpg | CC0 | 5184x3888
+- File:Six Flags over Texas (Entrance).JPG | Public domain | 1280x960
+- File:Titan (Six Flags Over Texas) 1.jpg | CC BY 2.0 | 1600x1200
+- File:Catwoman Whip (Six Flags Over Texas) 1.jpg | CC BY 2.0 | 4080x3072
+- File:Shockwave (Six Flags Over Texas) 3.jpg | CC BY 2.0 | 2736x1824
+- File:Pandemonium (Six Flags Over Texas) 3.jpg | CC BY 2.0 | 2736x1824
 
-## Zocalo Mexico City  (23)
-- File:Monumental Flag, Zocalo, Mexico 20250907 p1.jpg | CC BY 4.0 | 2489x4147
-- File:Flag Lowering Ceremony zocalo 20250907 p2.jpg | CC BY 4.0 | 3024x3432
-- File:June 2006 Mexico City, Zocaco 19.jpg | CC0 | 2592x1944
-- File:México Pintoresco Zocalo Plaza Mayor.jpg | Public domain | 3927x2546
-- File:Mexico City Zocalo Panorama (49275255128).jpg | CC BY 2.0 | 13555x3958
-- File:June 2006 Mexico City, Zocaco 17.jpg | CC0 | 2048x1536
-- File:June 2006 Mexico City, Zocaco 11.jpg | CC0 | 2048x1536
-- File:June 2006 Mexico City, Zocaco 3.jpg | CC0 | 2048x1536
-- File:June 2006 Mexico City, Zocaco 8.jpg | CC0 | 1536x2048
-- File:June 2006 Mexico City, Zocaco 16.jpg | CC0 | 2048x1536
-- File:June 2006 Mexico City, Zocaco 4.jpg | CC0 | 2048x1536
-- File:June 2006 Mexico City, Zocaco 2.jpg | CC0 | 2048x1536
+## Texas capitol Austin  (14)
+- File:TexasStateCapitol-2010-01.JPG | CC BY 3.0 | 2673x1782
+- File:Texas State Capitol - Austin, Texas - DSC08268.jpg | CC0 | 3648x5472
+- File:Texas State Capitol - Austin, Texas - DSC07601.jpg | CC0 | 3648x5472
+- File:Bullock Museum Capitol Mall Austin Texas 2023.jpg | CC BY 4.0 | 3000x2000
+- File:Texas capitol day.jpg | CC BY 4.0 | 2400x1641
+- File:Texas Capitol night.jpg | CC BY 4.0 | 2400x1800
+- File:Texas State Capitol Building - Austin, Texas (48525043906).jpg | CC BY 2.0 | 3978x2652
+- File:Texas capitol skylights.jpg | CC BY 4.0 | 1903x1268
+- File:Texas State Capitol 20200119-OSEC-LSC-0001.jpg | Public domain | 3718x5061
+- File:Texas State Capitol Closed Covid 2020.jpg | CC BY 4.0 | 1787x1191
+- File:Texas capitol walk.jpg | CC BY 4.0 | 1781x1187
+- File:Congress Avenue Austin Texas 1980s.jpg | CC BY 4.0 | 3001x2000
 
-## Nevado de Toluca  (8)
-- File:Nevado de Toluca - Campanario 03.jpg | CC0 | 5184x3456
-- File:Nevado de Toluca Xinantécatl 27.jpg | CC0 | 5184x3456
-- File:Nevado de Toluca Xinantécatl 29.jpg | CC0 | 5184x3456
-- File:Nevado de Toluca Xinantécatl 11.jpg | CC0 | 5184x3456
-- File:Nevado de Toluca Xinantécatl 04.jpg | CC0 | 5184x3456
-- File:Nevado de Toluca Xinantécatl 07.jpg | CC0 | 5184x3456
-- File:Nevado de Toluca Xinantécatl 18.jpg | CC0 | 5184x3456
-- File:Nevado de Toluca Xinantécatl 08.jpg | CC0 | 5184x3456
+## Hudson Bay from space  (40)
+- File:Hudson Bay from space.png | CC BY 3.0 | 1527x970
+- File:Ice on Hudson Bay (MODIS 2026-06-28).jpg | Public domain | 5971x4861
+- File:Eastern Hudson Bay, Canada (8635900122).jpg | Public domain | 4000x5200
+- File:NASA Hudson Bay Nastapoka Arc.jpg | Public domain | 1600x1600
+- File:Hudson Bay (MODIS 2020-05-20).jpg | Public domain | 4921x3928
+- File:Spring Thaw at Hudson Bay (MODIS).jpg | Public domain | 4123x2839
+- File:Hudson Bay Thawing (MODIS 2021-04-18).jpg | Public domain | 5310x3919
+- File:Cloud Streets over Hudson Bay (MODIS).jpg | Public domain | 4760x4149
+- File:Ice in Hudson Bay (MODIS 2019-07-14).jpg | Public domain | 3503x2814
+- File:Smoke over Hudson Bay (9494969781).jpg | Public domain | 5600x4400
+- File:Ice on Hudson Bay (MODIS 2026-05-06).jpg | Public domain | 2787x2183
+- File:Ice forming on Hudson Bay (MODIS 2021-12-12).jpg | Public domain | 4131x2988
 
-## Toluca  (5)
-- File:Toluca de Lerdo city.jpg | CC BY 4.0 | 1280x581
-- File:Puerta Tollotzin al atardecer.jpg | CC0 | 1280x960
-- File:Hongos silvestres en zona industrial de Toluca Edomex.jpg | CC BY 4.0 | 1200x1600
-- File:Cerro de Coatepec - Toluca 2026 (03).jpg | CC BY 4.0 | 4032x3024
-- File:Instituto de Estudios Legislativos.jpg | CC0 | 1280x960
+## Hudson Bay ice  (32)
+- File:Ice on Hudson Bay (MODIS 2026-06-28).jpg | Public domain | 5971x4861
+- File:Late sea ice formation in Hudson Bay (Copernicus).jpg | Attribution | 4461x2540
+- File:Hudson Bay fast ice breaking.JPG | Public domain | 4000x3000
+- File:Shifting Ice in the Hudson Bay (CIRA 2026-01-05).png | Public domain | 1920x1080
+- File:Sea ice on Hudson Bay near Cape Churchill.JPG | Public domain | 3008x2000
+- File:Ice Breakup on the Hudson Bay (NESDIS 2018-06-15).png | Public domain | 1920x1080
+- File:Ice on Hudson Bay (MODIS 2026-05-06).jpg | Public domain | 2787x2183
+- File:Sea ice in Hudson Bay (MODIS 2016-07-13).jpg | Public domain | 5000x6400
+- File:Shifting and Receding Ice in the Hudson Bay (CIRA 2026-05-03).png | Public domain | 1920x1080
+- File:Ice forming on Hudson Bay (MODIS 2021-12-12).jpg | Public domain | 4131x2988
+- File:Ice in Hudson Bay (MODIS 2019-07-14).jpg | Public domain | 3503x2814
+- File:Ice Retreat Begins on Hudson Bay (MODIS 2024-04-20).jpg | Public domain | 4614x3584
 
-## Great Salt Lake  (9)
-- File:2012.10.01.171036 Doves sculpture South Temple Salt Lake City Utah.jpg | CC0 | 1920x1280
-- File:Bear Lake and Great Salt Lake (iss073e0865636).jpg | Public domain | 4928x2768
-- File:Great Salt Lake (MODIS 2025-06-16).jpg | Public domain | 1629x1157
-- File:Panorama of the Great Salt Lake Desert.jpg | Public domain | 2696x400
-- File:First Salt Lake City Plat Map, Great Salt Lake City Plot A, 1857.jpg | Public domain | 1936x3219
-- File:Plate 36 View on Great Salt Lake Desert.jpg | Public domain | 1807x1131
-- File:Great Salt Lake (June 2008).jpg | CC BY 2.0 | 1920x1277
-- File:Great Salt Lake from Sunset Beach.jpg | Public domain | 2580x1932
-- File:Great Salt Lake Utah USA 2005.jpg | CC0 | 3264x2448
+## Polar bear Hudson Bay  (31)
+- File:The beach on Hudson Bay near Churchill is a major tourist destination for polar bear watchers (7461043036).jpg | Public domain | 1280x659
+- File:Polar Bear in Hudson Bay - Churchill, Manitoba (27426282558).jpg | CC BY 2.0 | 3888x2592
+- File:Ontario Northland FP7 hauled Polar Bear Express.jpg | CC BY 2.0 | 2399x1457
+- File:Hudson Bay from Churchill, MB.jpg | CC BY 2.0 | 4608x3456
+- File:Polar bear express (2785984418).jpg | CC BY 2.0 | 3888x2592
+- File:Ice in Hudson Bay (MODIS 2019-07-14).jpg | Public domain | 3503x2814
+- File:Ice forming on Hudson Bay (MODIS 2021-12-12).jpg | Public domain | 4131x2988
+- File:A Split Spring for Hudson Bay Sea Ice (153118 - 20240608 lrg).jpg | Public domain | 2581x2330
+- File:Ontario Northland Station, Moosonee.jpg | CC BY 2.0 | 2399x1457
+- File:Sea ice in Hudson Bay (MODIS 2016-07-13).jpg | Public domain | 5000x6400
+- File:Early Summer Color in Hudson Bay (MODIS 2024-06-25).jpg | Public domain | 2292x1768
+- File:2 Ontario Northland Photos from Roger Puta (27024572503).jpg | Public domain | 2000x1156
 
-## Great Salt Lake from space  (30)
-- File:Great Salt Lake (MODIS 2026-01-20).jpg | Public domain | 1831x1327
-- File:Great Salt Lake (MODIS).jpg | Public domain | 1341x1023
-- File:Utah's Great Salt Lake ESA22132874.jpeg | Attribution | 15164x10980
-- File:The Shrinking Great Salt Lake (SVS15020).png | Public domain | 1280x720
-- File:Bear Lake and Great Salt Lake (iss073e0865636).jpg | Public domain | 4928x2768
-- File:Great Salt Lake (MODIS 2025-06-16).jpg | Public domain | 1629x1157
-- File:Great Salt Lake (MODIS 2020-08-11).jpg | Public domain | 1888x1596
-- File:Great Salt Lake (MODIS 2024-04-25).jpg | Public domain | 1392x1109
-- File:Great Salt Lake (MODIS 2021-04-09).jpg | Public domain | 1594x1235
-- File:Snow Surrounds the Great Salt Lake (MODIS).jpg | Public domain | 1765x1322
-- File:Great Salt Lake, Utah (MODIS 2017-08-25).jpg | Public domain | 1892x1415
-- File:Rapidly Shrinking Great Salt Lake (MODIS 2022-06-16).jpg | Public domain | 1413x1136
+## Ottawa Parliament Hill  (19)
+- File:William-Lyon-Mackenzie-King-statue-Parliament-Hill-Ottawa-May-2024.jpg | CC BY 4.0 | 6000x8000
+- File:Pro-Palestinian Demonstration, Parliament Hill, Ottawa.jpg | CC BY 4.0 | 5323x3328
+- File:Parliament Hill monument Ottawa Canada.jpg | CC0 | 2048x1536
+- File:Parliament Hill cats directional sign, Ottawa (June 2010).jpg | CC0 | 1988x1491
+- File:Parliament Hill 5 (Ottawa, ON, 12-17-24).jpg | CC0 | 3024x4032
+- File:Parliament Hill (Ottawa, ON, 12-17-24).jpg | CC0 | 3024x4032
+- File:Parliament Hill Queen Vic Statue Sunset 3676.jpg | CC BY 4.0 | 3412x2578
+- File:Parliament Hill 4 (Ottawa, ON, 12-17-24).jpg | CC0 | 4032x3024
+- File:Parliament Hill 2 (Ottawa, ON, 12-17-24).jpg | CC0 | 4032x3024
+- File:Parliament Hill 3 (Ottawa, ON, 12-17-24).jpg | CC0 | 4032x3024
+- File:Parliament Hill, Wellington St, Ottawa (491793) (9447548729).jpg | CC BY 2.0 | 3898x2190
+- File:Parliament Hill, Wellington St, Ottawa (491745) (9447488117).jpg | CC BY 2.0 | 3000x4000
 
-## Spiral Jetty  (10)
-- File:Robert Smithson, Spiral Jetty, 1970 (21424280525).jpg | CC BY 2.0 | 4896x3672
-- File:Robert Smithson, Spiral Jetty, 1970 (20801602334).jpg | CC BY 2.0 | 4896x3672
-- File:Robert Smithson, Spiral Jetty, 1970 (21237412439).jpg | CC BY 2.0 | 4896x3672
-- File:Robert Smithson, Spiral Jetty, 1970 (21237417919).jpg | CC BY 2.0 | 4896x3672
-- File:Robert Smithson, Spiral Jetty, 1970 (21432708091).jpg | CC BY 2.0 | 4912x1080
-- File:The Spiral Jetty.jpg | Public domain | 5184x2648
-- File:Spiral Jetty, United States (Unsplash).jpg | CC0 | 5616x3744
-- File:Broken Circle - Spiral Hill, Robert Smithson - Q2867150 - 6.jpg | CC BY 4.0 | 4032x3024
-- File:Stairs (33611805).jpeg | CC BY 3.0 | 1833x1832
-- File:Nash House's New Place - Stratford Upon Avon.jpg | CC BY 2.0 | 2112x2816
+## Rideau Canal Ottawa  (26)
+- File:Government Conference Centre from Rideau Canal, Ottawa 2010.jpg | CC0 | 2048x1536
+- File:Rideau Canal sign, Ottawa Canada.jpg | CC0 | 2048x1536
+- File:The Rideau Canal and Ottawa Locks Canada.jpg | CC0 | 2048x1536
+- File:Rideau Canal Ottawa Canada.jpg | CC0 | 2048x1536
+- File:Rideau Canal Locks, Ottawa (480387) (9447366667).jpg | CC BY 2.0 | 3820x2146
+- File:Rideau Canal, Ottawa (491993) (9450509280).jpg | CC BY 2.0 | 3912x2198
+- File:Rideau Canal Locks, Rideau St, Ottawa (491980) (9447710895).jpg | CC BY 2.0 | 2976x3968
+- File:Rideau Canal at sunset in Ottawa.jpg | CC BY 4.0 | 4032x3024
+- File:Rideau Canal, Ottawa (492005) (9447737329).jpg | CC BY 2.0 | 4000x2248
+- File:Parks Canada Rideau Canal World Heritage Site sign 2010-06-25.jpg | CC0 | 1970x1478
+- File:Rideau Canal, Ottawa (492003) (9447734437).jpg | CC BY 2.0 | 4000x2248
+- File:Mallard at Rideau Canal Ottawa Canada.jpg | CC0 | 2048x1536
 
-## Bonneville Salt Flats  (34)
-- File:Bonneville Salt Flats aerial photo Don Ramey Logan.jpg | CC BY 4.0 | 3968x2232
-- File:Sunrise at the Bonneville Salt Flats 4.jpg | CC0 | 4096x3072
-- File:Sunrise at the Bonneville Salt Flats 2.jpg | CC0 | 4096x3072
-- File:Sunrise at the Bonneville Salt Flats 3.jpg | CC0 | 4096x3072
-- File:Sunrise at the Bonneville Salt Flats 1.jpg | CC0 | 4096x3072
-- File:Bonneville Salt Flats (28237020403).jpg | Public domain | 7199x4690
-- File:Bonneville Salt Flats (28776008921).jpg | Public domain | 7198x4707
-- File:Bonneville Salt Flats (28776016261).jpg | Public domain | 7198x4414
-- File:Bonneville Salt Flats (28747047362).jpg | Public domain | 7198x4701
-- File:Bonneville Salt Flats (28776058721).jpg | Public domain | 3872x2592
-- File:Motorcycle Racing on Bonneville Salt Flats (53109478064).jpg | Public domain | 4800x3200
-- File:Motorcycle Racing on Bonneville Salt Flats (53109478574).jpg | Public domain | 4800x3200
+## Ottawa River aerial  (12)
+- File:Ottawa River Parkway interchange.jpg | CC BY 2.0 | 2288x1712
+- File:Flying over the Rideau River (27522609781).jpg | CC BY 2.0 | 4608x3456
+- File:Ottawa Victoria Island.jpg | CC BY 2.5 | 1476x1120
+- File:Ottawa Chaudiere Falls.jpg | CC BY 2.0 | 2288x1712
+- File:RCAF STATION OTTAWA 1936.jpg | Public domain | 1524x1199
+- File:Hot Air Balloon ride Ottawa II.jpg | CC BY 2.0 | 1712x2288
+- File:Hot Air Balloon ride Ottawa I.jpg | CC BY 2.0 | 2288x1712
+- File:The Gatineau District in the distance.jpg | CC BY 2.0 | 4288x2848
+- File:Aerial image of Canadian War Museum.jpg | CC BY 2.0 | 1378x1003
+- File:Locks on the Niagara River (27819421671).jpg | CC BY 2.0 | 4928x3264
+- File:Aeroplane View of South-Eastern Manitoba (1914).jpg | Public domain | 8069x1694
+- File:Color image map - (ports of entry, United States-Canadian border) LOC 79692845-21.jpg | Public domain | 5771x6658
