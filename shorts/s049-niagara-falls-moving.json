@@ -1,0 +1,167 @@
+{
+ "number": 49,
+ "publish": "2027-01-10 12:00",
+ "kicker": "MOVING FALLS",
+ "title": "Niagara Falls",
+ "subtitle": "Why is it moving backward?",
+ "yt_title": "Why Is Niagara Falls Slowly Moving Backward? 🇺🇸🇨🇦🤯 #shorts",
+ "yt_title_es": "¿Por qué las cataratas del Niágara se mueven hacia atrás? 🇺🇸🇨🇦🤯 #shorts",
+ "description": "Niagara Falls has moved about 11 km (7 miles) upstream in roughly 12,500 years, eating through the rock beneath it. Today the US and Canada divert much of the river for hydropower and have slowed the erosion to about 10 cm a year.\n#NiagaraFalls #Canada #USA #Ontario #NewYork #Geology #EarthDecoded #shorts",
+ "description_es": "Las cataratas del Niágara han retrocedido unos 11 km en unos 12,500 años, desgastando la roca bajo ellas. Hoy EE. UU. y Canadá desvían gran parte del río para generar electricidad y la erosión bajó a unos 10 cm al año.\n#CataratasDelNiagara #Canadá #shorts",
+ "tags": [
+  "niagara falls",
+  "horseshoe falls",
+  "niagara gorge",
+  "erosion",
+  "canada",
+  "new york",
+  "ontario",
+  "geology",
+  "geography facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Niagara Falls Ontario Canada aerial view.jpg",
+   "Horseshoe-Falls-Zoom.jpg"
+  ],
+  "commons": [
+   "Niagara Falls aerial"
+  ],
+  "query": "Niagara Falls",
+  "white": "NIAGARA IS",
+  "accent": "MOVING BACKWARD",
+  "badge": "7 MILES SO FAR",
+  "arrow_up": true,
+  "arrow_at": [
+   0.75,
+   0.45
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why is Niagara Falls slowly moving backward?",
+   "es": "¿Por qué las cataratas del Niágara se mueven lentamente hacia atrás?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Horseshoe-Falls-Zoom.jpg"
+    ],
+    "wiki": [
+     "Niagara Falls"
+    ],
+    "query": "Niagara Falls"
+   }
+  },
+  {
+   "text": "Niagara Falls sits right on the border between New York and Ontario, Canada.",
+   "es": "Las cataratas del Niágara están justo en la frontera entre Nueva York y Ontario, Canadá.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -84,
+     -72,
+     40,
+     47
+    ],
+    "highlight": [
+     "Canada"
+    ],
+    "marker": [
+     -79.07,
+     43.08
+    ],
+    "label": "Niagara Falls"
+   },
+   "headline": "ON THE BORDER"
+  },
+  {
+   "text": "The water falls over a hard cap of dolomite rock. But underneath is soft shale. The water scours out the soft rock, the hard ledge breaks off, and the falls jump backward.",
+   "es": "El agua cae sobre una capa dura de roca dolomita. Pero debajo hay lutita blanda. El agua desgasta la roca blanda, el borde duro se rompe y la cascada retrocede.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Horseshoe Falls, Niagara, Ontario, Canada.jpg",
+     "Horseshoe falls upclose.jpg"
+    ],
+    "commons": [
+     "Horseshoe Falls"
+    ],
+    "query": "Horseshoe Falls"
+   },
+   "headline": "HARD ROCK, SOFT ROCK"
+  },
+  {
+   "text": "After the Ice Age, about twelve thousand five hundred years ago, the falls were near Lewiston and Queenston. Since then, they have moved about eleven kilometers, or seven miles, upstream.",
+   "es": "Después de la Era de Hielo, hace unos doce mil quinientos años, la cascada estaba cerca de Lewiston y Queenston. Desde entonces se ha movido unos once kilómetros río arriba.",
+   "visual": {
+    "type": "card",
+    "big": "7 MILES",
+    "label": "moved upstream",
+    "sub": "in about 12,500 years"
+   }
+  },
+  {
+   "text": "That's how the Niagara Gorge was carved: the falls left it behind as they moved.",
+   "es": "Así se talló el cañón del Niágara: la cascada lo fue dejando atrás al moverse.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Niagara Gorge (2016).jpg",
+     "Niagara Gorge Trail.jpg"
+    ],
+    "wiki": [
+     "Niagara Gorge"
+    ],
+    "query": "Niagara Gorge"
+   },
+   "headline": "THE TRAIL IT LEFT"
+  },
+  {
+   "text": "For most of history, they moved about one meter a year. Today it's about ten centimeters, because the US and Canada divert a large share of the river into hydropower plants.",
+   "es": "Durante casi toda su historia retrocedió cerca de un metro al año. Hoy son unos diez centímetros, porque EE. UU. y Canadá desvían gran parte del río a plantas hidroeléctricas.",
+   "visual": {
+    "type": "card",
+    "big": "10 cm",
+    "label": "per year today",
+    "sub": "once about 1 meter a year"
+   }
+  },
+  {
+   "text": "In about fifty thousand years, the falls could reach Lake Erie and disappear.",
+   "es": "En unos cincuenta mil años, la cascada podría llegar al lago Erie y desaparecer.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Niagara Falls- another aerial view (27617814850).jpg",
+     "Niagara falls aerial view 002.png"
+    ],
+    "commons": [
+     "Niagara Falls aerial"
+    ],
+    "query": "Niagara Falls"
+   },
+   "headline": "BYE, NIAGARA?"
+  },
+  {
+   "text": "Have you seen Niagara Falls from the US or Canada side? Tell me in the comments.",
+   "es": "¿Has visto las cataratas del Niágara desde EE. UU. o desde Canadá? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Horseshoe Falls in winter.jpg"
+    ],
+    "commons": [
+     "Niagara Falls winter"
+    ],
+    "query": "Niagara Falls",
+    "big": "US OR CANADA?"
+   }
+  }
+ ]
+}

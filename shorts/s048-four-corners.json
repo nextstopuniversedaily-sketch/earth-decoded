@@ -1,0 +1,178 @@
+{
+ "number": 48,
+ "publish": "2027-01-09 12:00",
+ "kicker": "STRANGE BORDERS",
+ "title": "Four Corners",
+ "subtitle": "The only spot where 4 US states touch",
+ "yt_title": "Why Do 4 US States Meet at One Single Point? 🇺🇸📍🤯 #shorts",
+ "yt_title_es": "¿Por qué 4 estados de EE. UU. se juntan en un solo punto? 🇺🇸📍🤯 #shorts",
+ "description": "Four Corners is the only place in the United States where four states meet: Utah, Colorado, Arizona and New Mexico. The point was marked by surveyor Chandler Robbins in 1875, and it sits on Navajo Nation and Ute Mountain Ute land. Was the marker in the wrong place? Not legally.\n#FourCorners #Utah #Colorado #Arizona #NewMexico #USStates #Geography #EarthDecoded #shorts",
+ "description_es": "Four Corners es el único lugar de Estados Unidos donde se juntan cuatro estados: Utah, Colorado, Arizona y Nuevo México. El punto se marcó en 1875 y está en tierras de la Nación Navajo y de los ute de Ute Mountain.\n#FourCorners #EstadosUnidos #Geografía #shorts",
+ "tags": [
+  "four corners",
+  "four corners monument",
+  "us states",
+  "utah",
+  "colorado",
+  "arizona",
+  "new mexico",
+  "strange borders",
+  "geography facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Four Corners Monument marker 01.jpg",
+   "Four Corners Monument - panoramio.jpg"
+  ],
+  "commons": [
+   "Four Corners Monument"
+  ],
+  "query": "Four Corners Monument",
+  "white": "4 STATES",
+  "accent": "1 TINY SPOT",
+  "badge": "ONLY ONE IN THE US",
+  "circle": [
+   0.5,
+   0.55,
+   0.18
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why do four US states meet at one single point?",
+   "es": "¿Por qué cuatro estados de EE. UU. se juntan en un solo punto?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Four Corners Monument - panoramio.jpg"
+    ],
+    "wiki": [
+     "Four Corners Monument"
+    ],
+    "query": "Four Corners Monument"
+   }
+  },
+  {
+   "text": "This is Four Corners, where Utah, Colorado, Arizona and New Mexico touch. It's the only place in the United States where four states meet.",
+   "es": "Este es Four Corners, donde se tocan Utah, Colorado, Arizona y Nuevo México. Es el único lugar de Estados Unidos donde se juntan cuatro estados.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -118,
+     -100,
+     30,
+     44
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -109.045,
+     36.999
+    ],
+    "label": "Four Corners",
+    "line": [
+     [
+      -109.045,
+      31.3
+     ],
+     [
+      -109.045,
+      41
+     ]
+    ],
+    "line_label": "109°W"
+   },
+   "headline": "ONLY ONE IN THE US"
+  },
+  {
+   "text": "You can literally stand in four states at once. Two hands, two feet, four states.",
+   "es": "Puedes estar literalmente en cuatro estados a la vez. Dos manos, dos pies, cuatro estados.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Four Corners Monument marker 01.jpg",
+     "Four Corners Monument Up Close (140451025).jpg"
+    ],
+    "commons": [
+     "Four Corners Monument marker"
+    ],
+    "query": "Four Corners Monument"
+   },
+   "headline": "4 STATES AT ONCE"
+  },
+  {
+   "text": "Why so neat? Congress drew these territories in Washington, with a ruler, along lines of latitude and longitude. Almost nobody had surveyed the land itself.",
+   "es": "¿Por qué tan perfecto? El Congreso trazó estos territorios desde Washington, con regla, siguiendo líneas de latitud y longitud. Casi nadie había medido el terreno.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Monument Valley Landsat 8.jpg"
+    ],
+    "commons": [
+     "Monument Valley Landsat"
+    ],
+    "query": "Monument Valley"
+   },
+   "headline": "DRAWN WITH A RULER"
+  },
+  {
+   "text": "In 1875, a surveyor named Chandler Robbins finally hiked out and marked the exact spot.",
+   "es": "En 1875, un agrimensor llamado Chandler Robbins por fin fue a pie y marcó el punto exacto.",
+   "visual": {
+    "type": "card",
+    "big": "1875",
+    "label": "year the corner was marked",
+    "sub": "by surveyor Chandler Robbins"
+   }
+  },
+  {
+   "text": "Modern GPS shows his mark may be up to eighteen hundred feet off the line Congress wanted. But it doesn't matter. Once a border marker is accepted, the marker IS the border.",
+   "es": "El GPS moderno muestra que su marca puede estar hasta unos 550 metros desviada de la línea que quería el Congreso. Pero no importa. Una vez aceptada, la marca ES la frontera.",
+   "visual": {
+    "type": "card",
+    "big": "1,800 ft",
+    "label": "possible survey error",
+    "sub": "the marker still wins"
+   }
+  },
+  {
+   "text": "Today it sits on Navajo Nation land, and the Colorado side belongs to the Ute Mountain Ute Tribe.",
+   "es": "Hoy está en tierras de la Nación Navajo, y el lado de Colorado pertenece a la tribu ute de Ute Mountain.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Shiprock - Flickr - aspidoscelis (2).jpg",
+     "Shiprock.snodgrass3.jpg"
+    ],
+    "wiki": [
+     "Shiprock"
+    ],
+    "query": "Shiprock"
+   },
+   "headline": "NAVAJO NATION"
+  },
+  {
+   "text": "Would you stand in four states at once? Tell me in the comments.",
+   "es": "¿Te pararías en cuatro estados a la vez? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Monument Valley Arizona Panoramic.jpg",
+     "Oljato-Monument Valley, United States (Unsplash R9S19dOFlcs).jpg"
+    ],
+    "commons": [
+     "Monument Valley"
+    ],
+    "query": "Monument Valley",
+    "big": "4 STATES?"
+   }
+  }
+ ]
+}

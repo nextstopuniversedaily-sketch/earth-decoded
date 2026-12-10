@@ -1,0 +1,145 @@
+{
+ "number": 51,
+ "publish": "2027-01-12 12:00",
+ "kicker": "MEXICO FACTS",
+ "title": "Paricutín",
+ "subtitle": "The volcano born in a farmer's cornfield",
+ "yt_title": "How Did a Volcano Grow Out of a Mexican Cornfield? 🇲🇽🌋🤯 #shorts",
+ "yt_title_es": "¿Cómo nació un volcán en una milpa de México? 🇲🇽🌋🤯 #shorts",
+ "description": "On February 20, 1943, the ground opened in Dionisio Pulido's cornfield in Michoacán, Mexico. Paricutín grew about 50 meters in its first day and erupted until 1952, reaching 424 meters and burying two towns. Only a church tower still pokes out of the lava.\n#Paricutin #Mexico #Michoacan #Volcano #Geology #EarthDecoded #shorts",
+ "description_es": "El 20 de febrero de 1943, la tierra se abrió en la milpa de Dionisio Pulido, en Michoacán. El Paricutín creció unos 50 metros en su primer día, hizo erupción hasta 1952, llegó a 424 metros y sepultó dos pueblos.\n#Paricutín #Michoacán #Volcán #shorts",
+ "tags": [
+  "paricutin",
+  "paricutin volcano",
+  "michoacan",
+  "mexico",
+  "volcano",
+  "cornfield volcano",
+  "san juan parangaricutiro",
+  "geology",
+  "geography facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Paricutin.jpg",
+   "Paracutin and the surrounding cooled lava fields - panoramio.jpg"
+  ],
+  "commons": [
+   "Paricutin"
+  ],
+  "query": "Paricutin",
+  "white": "A VOLCANO",
+  "accent": "FROM A CORNFIELD",
+  "badge": "BORN IN 1943",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "How did a volcano grow out of a farmer's cornfield in Mexico?",
+   "es": "¿Cómo nació un volcán en la milpa de un campesino en México?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Paricutin.jpg"
+    ],
+    "wiki": [
+     "Parícutin"
+    ],
+    "query": "Paricutin volcano"
+   }
+  },
+  {
+   "text": "February 20, 1943. Michoacán, Mexico. Farmer Dionisio Pulido was working his field when the ground cracked open, and smoke and ash began to pour out.",
+   "es": "20 de febrero de 1943. Michoacán, México. El campesino Dionisio Pulido trabajaba su parcela cuando la tierra se abrió y empezó a salir humo y ceniza.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -110,
+     -92,
+     14,
+     26
+    ],
+    "highlight": [
+     "Mexico"
+    ],
+    "marker": [
+     -102.25,
+     19.49
+    ],
+    "label": "Paricutín"
+   },
+   "headline": "MICHOACÁN, 1943"
+  },
+  {
+   "text": "Within one day, a cone about fifty meters tall stood where his corn had been. A week later, it was about a hundred meters tall.",
+   "es": "En un solo día, un cono de unos cincuenta metros se levantaba donde había estado su maíz. Una semana después, medía unos cien metros.",
+   "visual": {
+    "type": "card",
+    "big": "50 m",
+    "label": "tall after one day",
+    "sub": "about 160 feet"
+   }
+  },
+  {
+   "text": "It became the first volcano scientists could watch from birth to death. It kept erupting for nine years, until 1952, and grew to four hundred twenty-four meters above the old field.",
+   "es": "Fue el primer volcán que los científicos pudieron ver desde su nacimiento hasta su fin. Hizo erupción durante nueve años, hasta 1952, y creció cuatrocientos veinticuatro metros sobre la antigua parcela.",
+   "visual": {
+    "type": "card",
+    "big": "424 m",
+    "label": "final height",
+    "sub": "erupted from 1943 to 1952"
+   }
+  },
+  {
+   "text": "Lava and ash slowly buried two whole towns, Paricutín and San Juan Parangaricutiro. The lava moved so slowly that the villagers had time to leave.",
+   "es": "La lava y la ceniza sepultaron poco a poco dos pueblos enteros, Paricutín y San Juan Parangaricutiro. La lava avanzaba tan lento que la gente tuvo tiempo de irse.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Paracutin and the surrounding cooled lava fields - panoramio.jpg",
+     "Volcán Paricutín (vista).jpg"
+    ],
+    "commons": [
+     "Paricutin lava field"
+    ],
+    "query": "Paricutin lava"
+   },
+   "headline": "TWO TOWNS BURIED"
+  },
+  {
+   "text": "Today, the church tower of San Juan still sticks out of a sea of black rock, and you can walk right up to it. Locals guide visitors there on horseback.",
+   "es": "Hoy, la torre de la iglesia de San Juan todavía sobresale de un mar de roca negra, y puedes caminar hasta ella. Los lugareños guían a los visitantes a caballo.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "San Juan Parangaricutiro y Paricutín.jpg"
+    ],
+    "wiki": [
+     "San Juan Parangaricutiro"
+    ],
+    "query": "San Juan Parangaricutiro church"
+   },
+   "headline": "A CHURCH IN THE LAVA"
+  },
+  {
+   "text": "Would you climb the volcano that grew out of a cornfield? Tell me in the comments.",
+   "es": "¿Subirías al volcán que nació en una milpa? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Cráter del Paricutín.jpg"
+    ],
+    "commons": [
+     "Paricutin crater"
+    ],
+    "query": "Paricutin",
+    "big": "WOULD YOU?"
+   }
+  }
+ ]
+}

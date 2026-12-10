@@ -1,0 +1,161 @@
+{
+ "number": 53,
+ "publish": "2027-01-14 12:00",
+ "kicker": "WEIRD PLACES",
+ "title": "Hudson Bay",
+ "subtitle": "Why is Canada's giant bay rising?",
+ "yt_title": "Why Is the Land Around Hudson Bay Rising and Gravity Weaker? 🇨🇦🤯 #shorts",
+ "yt_title_es": "¿Por qué la tierra alrededor de la bahía de Hudson sube y hay menos gravedad? 🇨🇦🤯 #shorts",
+ "description": "During the last Ice Age, an ice sheet more than 3 km thick sat on Hudson Bay and pushed the land down. The ice melted, and the land is still springing back, about a centimeter a year. That missing rock is one reason gravity there is slightly weaker than average.\n#HudsonBay #Canada #IceAge #Gravity #Geology #Geography #EarthDecoded #shorts",
+ "description_es": "En la última Era de Hielo, una capa de hielo de más de 3 km de grosor aplastó la bahía de Hudson. El hielo se derritió y la tierra sigue subiendo, cerca de un centímetro al año. Por eso la gravedad ahí es un poquito más débil.\n#BahíaDeHudson #Canadá #shorts",
+ "tags": [
+  "hudson bay",
+  "canada",
+  "gravity anomaly",
+  "post-glacial rebound",
+  "ice age",
+  "laurentide ice sheet",
+  "weird places",
+  "geology",
+  "geography facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Hudson Bay Thawing (MODIS 2021-04-18).jpg",
+   "Ice on Hudson Bay (MODIS 2026-06-28).jpg"
+  ],
+  "commons": [
+   "Hudson Bay MODIS"
+  ],
+  "query": "Hudson Bay",
+  "white": "CANADA IS",
+  "accent": "MISSING GRAVITY",
+  "badge": "RISING 1 CM A YEAR",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why is the land around Canada's Hudson Bay rising, and gravity there weaker?",
+   "es": "¿Por qué la tierra alrededor de la bahía de Hudson sube, y por qué ahí la gravedad es más débil?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Spring Thaw at Hudson Bay (MODIS).jpg"
+    ],
+    "wiki": [
+     "Hudson Bay"
+    ],
+    "query": "Hudson Bay"
+   }
+  },
+  {
+   "text": "Hudson Bay is a giant inland sea in the middle of Canada. It covers more than one point two million square kilometers, so big you can see it clearly from space.",
+   "es": "La bahía de Hudson es un mar interior gigante en el centro de Canadá. Cubre más de un millón doscientos mil kilómetros cuadrados; es tan grande que se ve claramente desde el espacio.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -110,
+     -55,
+     42,
+     70
+    ],
+    "highlight": [
+     "Canada"
+    ],
+    "marker": [
+     -85,
+     60
+    ],
+    "label": "Hudson Bay"
+   },
+   "headline": "CANADA'S INLAND SEA"
+  },
+  {
+   "text": "About twenty thousand years ago, it sat under the Laurentide Ice Sheet, which in places was more than three kilometers thick.",
+   "es": "Hace unos veinte mil años, estaba bajo la capa de hielo Laurentida, que en algunos lugares tenía más de tres kilómetros de grosor.",
+   "visual": {
+    "type": "card",
+    "big": "3 KM",
+    "label": "of ice on top",
+    "sub": "almost 2 miles thick"
+   }
+  },
+  {
+   "text": "All that weight pushed the Earth's crust down, like a thumb pressing into a mattress.",
+   "es": "Todo ese peso hundió la corteza terrestre, como un dedo presionando un colchón.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Sea ice on Hudson Bay near Cape Churchill.JPG",
+     "Hudson Bay fast ice breaking.JPG"
+    ],
+    "commons": [
+     "Hudson Bay ice"
+    ],
+    "query": "Hudson Bay ice"
+   },
+   "headline": "PUSHED DOWN"
+  },
+  {
+   "text": "The ice melted, but the land is still slowly springing back up, about one centimeter a year. Old beaches now sit far above the water.",
+   "es": "El hielo se derritió, pero la tierra sigue subiendo poco a poco, cerca de un centímetro al año. Antiguas playas ahora están muy por encima del agua.",
+   "visual": {
+    "type": "card",
+    "big": "1 CM",
+    "label": "land rising each year",
+    "sub": "still bouncing back"
+   }
+  },
+  {
+   "text": "And because rock is still missing underneath, gravity here is slightly weaker than average. You'd weigh a few grams less.",
+   "es": "Y como todavía falta roca debajo, la gravedad aquí es un poco más débil que el promedio. Pesarías unos gramos menos.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hudson Bay (MODIS 2020-05-20).jpg",
+     "Ice on Hudson Bay (MODIS 2026-05-06).jpg"
+    ],
+    "commons": [
+     "Hudson Bay MODIS"
+    ],
+    "query": "Hudson Bay"
+   },
+   "headline": "WEAKER GRAVITY"
+  },
+  {
+   "text": "Polar bears don't mind. Each fall they wait on the shore near Churchill, Manitoba, for the bay to freeze.",
+   "es": "A los osos polares no les importa. Cada otoño esperan en la orilla cerca de Churchill, Manitoba, a que la bahía se congele.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Polar Bear in Hudson Bay - Churchill, Manitoba (27426282558).jpg"
+    ],
+    "commons": [
+     "Polar bear Churchill"
+    ],
+    "query": "polar bear Churchill"
+   },
+   "headline": "WAITING FOR ICE"
+  },
+  {
+   "text": "Would you visit the place with less gravity? Tell me in the comments.",
+   "es": "¿Visitarías el lugar con menos gravedad? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Hudson Bay from Churchill, MB.jpg"
+    ],
+    "commons": [
+     "Hudson Bay Churchill"
+    ],
+    "query": "Hudson Bay",
+    "big": "LESS GRAVITY?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "number": 52,
+ "publish": "2027-01-13 12:00",
+ "kicker": "LAND DEAL",
+ "title": "Texas",
+ "subtitle": "The US state that was its own country",
+ "yt_title": "Why Was Texas Its Own Country for Almost 10 Years? 🇺🇸🇲🇽🤯 #shorts",
+ "yt_title_es": "¿Por qué Texas fue un país independiente casi 10 años? 🇺🇸🇲🇽🤯 #shorts",
+ "description": "Texas declared independence from Mexico on March 2, 1836, won at San Jacinto on April 21, and was its own country until it joined the US as the 28th state on December 29, 1845. It had its own presidents, money and diplomats.\n#Texas #RepublicOfTexas #Alamo #Mexico #USHistory #History #EarthDecoded #shorts",
+ "description_es": "Texas declaró su independencia de México el 2 de marzo de 1836, ganó en San Jacinto el 21 de abril y fue un país hasta que se unió a EE. UU. como el estado 28 el 29 de diciembre de 1845.\n#Texas #RepúblicaDeTexas #México #shorts",
+ "tags": [
+  "republic of texas",
+  "texas",
+  "texas history",
+  "alamo",
+  "san jacinto",
+  "mexico",
+  "texas annexation",
+  "history of borders",
+  "us history",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "The Alamo, San Antonio, Texas (50296783172).jpg",
+   "TexasStateCapitol-2010-01.JPG"
+  ],
+  "commons": [
+   "Alamo Mission San Antonio"
+  ],
+  "query": "Alamo",
+  "white": "TEXAS WAS",
+  "accent": "ITS OWN COUNTRY",
+  "badge": "1836–1845",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why was Texas its own country for almost ten years?",
+   "es": "¿Por qué Texas fue su propio país durante casi diez años?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "The Alamo, San Antonio, Texas (50296783352).jpg"
+    ],
+    "wiki": [
+     "Alamo Mission in San Antonio"
+    ],
+    "query": "Alamo"
+   }
+  },
+  {
+   "text": "In the 1820s, Texas was part of Mexico. Mexico invited American settlers to move in, and tens of thousands came.",
+   "es": "En la década de 1820, Texas era parte de México. México invitó a colonos estadounidenses a mudarse ahí, y llegaron decenas de miles.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -112,
+     -88,
+     22,
+     40
+    ],
+    "highlight": [
+     "Mexico"
+    ],
+    "marker": [
+     -98.5,
+     31
+    ],
+    "label": "Texas"
+   },
+   "headline": "TEXAS WAS MEXICO"
+  },
+  {
+   "text": "Tensions with Mexico's government grew. On March 2, 1836, Texans declared independence. Days later, the Alamo fell.",
+   "es": "Crecieron las tensiones con el gobierno de México. El 2 de marzo de 1836, los texanos declararon su independencia. Días después cayó El Álamo.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Alamo, San Antonio, Texas (50296781522).jpg",
+     "San Antonio, the Alamo fountain.jpg"
+    ],
+    "commons": [
+     "Alamo San Antonio"
+    ],
+    "query": "Alamo"
+   },
+   "headline": "MARCH 2, 1836"
+  },
+  {
+   "text": "Then, at San Jacinto on April 21, Sam Houston's army defeated Santa Anna in about eighteen minutes.",
+   "es": "Luego, en San Jacinto, el 21 de abril, el ejército de Sam Houston derrotó a Santa Anna en unos dieciocho minutos.",
+   "visual": {
+    "type": "card",
+    "big": "18 MIN",
+    "label": "Battle of San Jacinto",
+    "sub": "April 21, 1836"
+   }
+  },
+  {
+   "text": "The Republic of Texas had its own presidents, its own money, its own navy, and diplomats in Washington, London and Paris. It even claimed land that is now part of New Mexico, Colorado, Oklahoma, Kansas and Wyoming.",
+   "es": "La República de Texas tenía sus propios presidentes, su propia moneda, su propia marina y diplomáticos en Washington, Londres y París. Incluso reclamaba tierras que hoy son parte de Nuevo México, Colorado, Oklahoma, Kansas y Wyoming.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Doctor's Texas Republic \"Remember the Alamo\" flag (1897).png"
+    ],
+    "wiki": [
+     "Flag of Texas"
+    ],
+    "query": "Texas flag"
+   },
+   "headline": "A REAL COUNTRY"
+  },
+  {
+   "text": "But it was deep in debt, and Mexico never accepted it. So on December 29, 1845, Texas joined the United States as the twenty-eighth state.",
+   "es": "Pero estaba muy endeudada y México nunca la reconoció. Así que el 29 de diciembre de 1845, Texas se unió a Estados Unidos como el estado número veintiocho.",
+   "visual": {
+    "type": "card",
+    "big": "1845",
+    "label": "Texas becomes a US state",
+    "sub": "the 28th state"
+   }
+  },
+  {
+   "text": "Within months, the US and Mexico were at war over the border.",
+   "es": "En cuestión de meses, EE. UU. y México estaban en guerra por la frontera.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Texas capitol day.jpg",
+     "TexasStateCapitol-2010-01.JPG"
+    ],
+    "commons": [
+     "Texas State Capitol"
+    ],
+    "query": "Texas State Capitol"
+   },
+   "headline": "THEN CAME WAR"
+  },
+  {
+   "text": "Did you know Texas was once a country? Tell me in the comments.",
+   "es": "¿Sabías que Texas fue un país? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Texas Capitol night.jpg"
+    ],
+    "commons": [
+     "Texas State Capitol night"
+    ],
+    "query": "Texas Capitol",
+    "big": "DID YOU KNOW?"
+   }
+  }
+ ]
+}

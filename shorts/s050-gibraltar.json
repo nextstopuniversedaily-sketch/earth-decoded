@@ -1,0 +1,162 @@
+{
+ "number": 50,
+ "publish": "2027-01-11 12:00",
+ "kicker": "STRANGE BORDERS",
+ "title": "Gibraltar",
+ "subtitle": "Why does Britain own a piece of Spain?",
+ "yt_title": "Why Does Britain Own This Tiny Piece of Spain? 🇬🇧🇪🇸🤯 #shorts",
+ "yt_title_es": "¿Por qué Reino Unido tiene este pedacito de España? 🇬🇧🇪🇸🤯 #shorts",
+ "description": "Gibraltar is a British territory of about 6.7 km² glued to the south of Spain. Britain captured it in 1704 and Spain handed it over 'in perpetuity' in the Treaty of Utrecht in 1713. In 2002, about 98% of Gibraltarians rejected sharing sovereignty with Spain.\n#Gibraltar #UK #Spain #Borders #History #Geography #EarthDecoded #shorts",
+ "description_es": "Gibraltar es un territorio británico de unos 6.7 km² pegado al sur de España. Reino Unido lo tomó en 1704 y España lo cedió 'para siempre' en el Tratado de Utrecht de 1713.\n#Gibraltar #España #ReinoUnido #shorts",
+ "tags": [
+  "gibraltar",
+  "rock of gibraltar",
+  "treaty of utrecht",
+  "uk",
+  "spain",
+  "british overseas territory",
+  "strange borders",
+  "history of borders",
+  "geography facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Aerial-view-Gibraltar-2011.jpg",
+   "Rock-of-Gibraltar-2011.jpg"
+  ],
+  "commons": [
+   "Rock of Gibraltar"
+  ],
+  "query": "Gibraltar",
+  "white": "BRITISH ROCK",
+  "accent": "IN SPAIN?!",
+  "badge": "SINCE 1713",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why does Britain own a tiny piece of Spain?",
+   "es": "¿Por qué Reino Unido es dueño de un pedacito de España?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Rock-of-Gibraltar-2011.jpg"
+    ],
+    "wiki": [
+     "Rock of Gibraltar"
+    ],
+    "query": "Rock of Gibraltar"
+   }
+  },
+  {
+   "text": "This is Gibraltar, a huge rock at the southern tip of Spain, right where the Mediterranean meets the Atlantic.",
+   "es": "Esto es Gibraltar, una enorme roca en la punta sur de España, justo donde el Mediterráneo se une con el Atlántico.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -12,
+     6,
+     33,
+     45
+    ],
+    "highlight": [
+     "Spain"
+    ],
+    "marker": [
+     -5.35,
+     36.14
+    ],
+    "label": "Gibraltar"
+   },
+   "headline": "THE GATE OF THE SEA"
+  },
+  {
+   "text": "It's only about six point seven square kilometers, two and a half square miles. And yet it's a British territory, with British police, pubs and red phone booths.",
+   "es": "Mide apenas unos seis punto siete kilómetros cuadrados. Y aun así es territorio británico, con policía británica, pubs y cabinas telefónicas rojas.",
+   "visual": {
+    "type": "card",
+    "big": "2.6 sq mi",
+    "label": "total land area",
+    "sub": "about 6.7 km²"
+   }
+  },
+  {
+   "text": "In 1704, during a war over who would be king of Spain, an English and Dutch fleet captured the rock. In 1713, Spain signed it over to Britain in the Treaty of Utrecht, in perpetuity.",
+   "es": "En 1704, durante una guerra por quién sería rey de España, una flota inglesa y holandesa tomó la roca. En 1713, España se la cedió a Gran Bretaña en el Tratado de Utrecht, para siempre.",
+   "visual": {
+    "type": "card",
+    "big": "1713",
+    "label": "Treaty of Utrecht",
+    "sub": "handed over \"in perpetuity\""
+   }
+  },
+  {
+   "text": "Spain has wanted it back ever since. But in 2002, about ninety-eight percent of Gibraltar's voters rejected sharing it with Spain.",
+   "es": "España la ha querido recuperar desde entonces. Pero en 2002, cerca del noventa y ocho por ciento de los votantes de Gibraltar rechazó compartirla con España.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Aerial view of Gibraltar with light aircraft Cessna 172.jpg",
+     "Aerial-view-Gibraltar-2011.jpg"
+    ],
+    "commons": [
+     "Gibraltar aerial"
+    ],
+    "query": "Gibraltar"
+   },
+   "headline": "98% SAID NO"
+  },
+  {
+   "text": "The place is so small that its main road used to cross the airport runway. Cars waited while planes landed.",
+   "es": "Es tan pequeño que su carretera principal cruzaba la pista del aeropuerto. Los autos esperaban mientras aterrizaban los aviones.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Gibraltar Airport main runway with 4-lane road crossing.jpg",
+     "Gibraltar Airport runway crossing.jpg"
+    ],
+    "commons": [
+     "Gibraltar Airport runway"
+    ],
+    "query": "Gibraltar Airport"
+   },
+   "headline": "ROAD MEETS RUNWAY"
+  },
+  {
+   "text": "And it's home to around three hundred Barbary macaques, the only wild monkeys in Europe.",
+   "es": "Y ahí viven unos trescientos macacos de Berbería, los únicos monos salvajes de Europa.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Barbary-macaque-Gibraltar-2011.jpg",
+     "Barbary Macaques Gibraltar 14.jpg"
+    ],
+    "commons": [
+     "Barbary macaque Gibraltar"
+    ],
+    "query": "Barbary macaque"
+   },
+   "headline": "EUROPE'S ONLY WILD MONKEYS"
+  },
+  {
+   "text": "Should Gibraltar stay British or go back to Spain? Tell me in the comments.",
+   "es": "¿Gibraltar debería seguir siendo británico o volver a España? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Rock of Gibraltar in the clouds.jpg"
+    ],
+    "commons": [
+     "Rock of Gibraltar"
+    ],
+    "query": "Rock of Gibraltar",
+    "big": "UK OR SPAIN?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "number": 54,
+ "publish": "2027-01-15 12:00",
+ "kicker": "CAPITAL CITIES",
+ "title": "Ottawa",
+ "subtitle": "Why isn't Toronto Canada's capital?",
+ "yt_title": "Why Is Ottawa Canada's Capital and Not Toronto? 🇨🇦🤯 #shorts",
+ "yt_title_es": "¿Por qué la capital de Canadá es Ottawa y no Toronto? 🇨🇦🤯 #shorts",
+ "description": "Before Ottawa, Canada's capital kept moving between Kingston, Montreal, Toronto and Quebec City. At the end of 1857, Queen Victoria chose a small lumber town once called Bytown: it sat between English and French Canada and was farther from the US border.\n#Ottawa #Canada #Toronto #Montreal #QueenVictoria #History #EarthDecoded #shorts",
+ "description_es": "Antes de Ottawa, la capital de Canadá se movía entre Kingston, Montreal, Toronto y Quebec. A finales de 1857, la reina Victoria eligió un pequeño pueblo maderero llamado Bytown: estaba entre la Canadá inglesa y la francesa y más lejos de la frontera con EE. UU.\n#Ottawa #Canadá #shorts",
+ "tags": [
+  "ottawa",
+  "canada capital",
+  "toronto",
+  "montreal",
+  "queen victoria",
+  "bytown",
+  "parliament hill",
+  "capital cities",
+  "canadian history",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Parliament Hill Queen Vic Statue Sunset 3676.jpg",
+   "Government Conference Centre from Rideau Canal, Ottawa 2010.jpg"
+  ],
+  "commons": [
+   "Parliament Hill Ottawa"
+  ],
+  "query": "Parliament Hill Ottawa",
+  "white": "NOT TORONTO?",
+  "accent": "THE QUEEN PICKED",
+  "badge": "OTTAWA, 1857",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why is Ottawa Canada's capital and not Toronto or Montreal?",
+   "es": "¿Por qué la capital de Canadá es Ottawa y no Toronto o Montreal?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Parliament Hill 4 (Ottawa, ON, 12-17-24).jpg"
+    ],
+    "wiki": [
+     "Parliament Hill"
+    ],
+    "query": "Parliament Hill Ottawa"
+   }
+  },
+  {
+   "text": "In the 1840s and 1850s, the capital of the Province of Canada kept moving: Kingston, Montreal, Toronto, Quebec City. Every city fought for the title.",
+   "es": "En las décadas de 1840 y 1850, la capital de la Provincia de Canadá no dejaba de moverse: Kingston, Montreal, Toronto, Quebec. Cada ciudad peleaba por el título.",
+   "visual": {
+    "type": "card",
+    "big": "4 CITIES",
+    "label": "fought to be capital",
+    "sub": "Kingston, Montreal, Toronto, Quebec"
+   }
+  },
+  {
+   "text": "So the politicians gave up and asked Queen Victoria to choose. At the end of 1857, she picked a small lumber town that had been called Bytown.",
+   "es": "Así que los políticos se rindieron y le pidieron a la reina Victoria que eligiera. A finales de 1857, escogió un pequeño pueblo maderero que se había llamado Bytown.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Parliament Hill Queen Vic Statue Sunset 3676.jpg"
+    ],
+    "wiki": [
+     "Queen Victoria"
+    ],
+    "query": "Queen Victoria statue Ottawa"
+   },
+   "headline": "THE QUEEN DECIDED"
+  },
+  {
+   "text": "Ottawa sits right on the river between Ontario, which was mostly English-speaking, and Quebec, which was mostly French-speaking. Choosing it favored neither side.",
+   "es": "Ottawa está justo en el río entre Ontario, que era mayormente de habla inglesa, y Quebec, mayormente de habla francesa. Elegirla no favorecía a ningún lado.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -84,
+     -68,
+     40,
+     50
+    ],
+    "highlight": [
+     "Canada"
+    ],
+    "marker": [
+     -75.7,
+     45.42
+    ],
+    "label": "Ottawa"
+   },
+   "headline": "BETWEEN ENGLISH & FRENCH"
+  },
+  {
+   "text": "It was also farther from the American border than Toronto or Montreal, and harder for an invading army to reach. Many still remembered the War of 1812.",
+   "es": "También estaba más lejos de la frontera con Estados Unidos que Toronto o Montreal, y era más difícil de alcanzar para un ejército invasor. Muchos aún recordaban la guerra de 1812.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Rideau Canal and Ottawa Locks Canada.jpg",
+     "Rideau Canal Ottawa Canada.jpg"
+    ],
+    "wiki": [
+     "Rideau Canal"
+    ],
+    "query": "Rideau Canal Ottawa"
+   },
+   "headline": "SAFER FROM THE US"
+  },
+  {
+   "text": "Critics laughed at the choice of a rough lumber town in the woods. But Parliament moved in, and when Canada became a country in 1867, Ottawa stayed the capital. Today Toronto is far bigger, but Ottawa keeps the crown.",
+   "es": "Los críticos se burlaron de elegir un tosco pueblo maderero en el bosque. Pero el Parlamento se mudó ahí, y cuando Canadá se convirtió en país en 1867, Ottawa siguió siendo la capital. Hoy Toronto es mucho más grande, pero Ottawa conserva la corona.",
+   "visual": {
+    "type": "card",
+    "big": "1867",
+    "label": "Canada is born",
+    "sub": "Ottawa stays the capital"
+   }
+  },
+  {
+   "text": "Was Ottawa the right choice? Tell me in the comments.",
+   "es": "¿Ottawa fue la mejor opción? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Rideau Canal at sunset in Ottawa.jpg"
+    ],
+    "commons": [
+     "Ottawa Parliament sunset"
+    ],
+    "query": "Ottawa",
+    "big": "RIGHT CHOICE?"
+   }
+  }
+ ]
+}
