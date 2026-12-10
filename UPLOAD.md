@@ -1782,7 +1782,68 @@ El Sahara es el desierto cálido más grande de la Tierra, del tamaño de Estado
 ```
 </details>
 
-## 55. Sat Jan 16, 11:00 AM · Long video
+## 55. Sat Jan 9, 12:00 PM · Short
+**Why Do 4 US States Meet at One Single Point? 🇺🇸📍🤯 #shorts**
+
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s048.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s048.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s048.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s048.es.srt)
+
+**Title** (copy):
+```text
+Why Do 4 US States Meet at One Single Point? 🇺🇸📍🤯 #shorts
+```
+**Description** (copy):
+```text
+Four Corners is the only place in the United States where four states meet: Utah, Colorado, Arizona and New Mexico. The point was marked by surveyor Chandler Robbins in 1875, and it sits on Navajo Nation and Ute Mountain Ute land. Was the marker in the wrong place? Not legally.
+#FourCorners #Utah #Colorado #Arizona #NewMexico #USStates #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+four corners, four corners monument, us states, utah, colorado, arizona, new mexico, strange borders, geography facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué 4 estados de EE. UU. se juntan en un solo punto? 🇺🇸📍🤯 #shorts
+```
+```text
+Four Corners es el único lugar de Estados Unidos donde se juntan cuatro estados: Utah, Colorado, Arizona y Nuevo México. El punto se marcó en 1875 y está en tierras de la Nación Navajo y de los ute de Ute Mountain.
+#FourCorners #EstadosUnidos #Geografía #shorts
+```
+</details>
+
+## 56. Sun Jan 10, 12:00 PM · Short
+**Why Is Niagara Falls Slowly Moving Backward? 🇺🇸🇨🇦🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 57. Mon Jan 11, 12:00 PM · Short
+**Why Does Britain Own This Tiny Piece of Spain? 🇬🇧🇪🇸🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 58. Tue Jan 12, 12:00 PM · Short
+**How Did a Volcano Grow Out of a Mexican Cornfield? 🇲🇽🌋🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 59. Wed Jan 13, 12:00 PM · Short
+**Why Was Texas Its Own Country for Almost 10 Years? 🇺🇸🇲🇽🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 60. Thu Jan 14, 12:00 PM · Short
+**Why Is the Land Around Hudson Bay Rising and Gravity Weaker? 🇨🇦🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 61. Fri Jan 15, 12:00 PM · Short
+**Why Is Ottawa Canada's Capital and Not Toronto? 🇨🇦🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 62. Sat Jan 16, 11:00 AM · Long video
 **Why You'd Never Survive Mount Everest's Death Zone**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-everest-death-zone.mp4)
@@ -1824,7 +1885,7 @@ Por encima de los 8,000 metros en el Everest está la zona de la muerte, donde h
 ```
 </details>
 
-## 56. Sat Jan 23, 11:00 AM · Long video
+## 63. Sat Jan 23, 11:00 AM · Long video
 **Why You'd Never Survive Oymyakon, the Coldest Town on Earth (-67°C)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-oymyakon.mp4)
@@ -1867,7 +1928,7 @@ En Oymyakón, Siberia, la temperatura en invierno baja seguido de -50°C y una v
 ```
 </details>
 
-## 57. Sat Jan 30, 11:00 AM · Long video
+## 64. Sat Jan 30, 11:00 AM · Long video
 **Why You'd Never Survive the Atacama, the Driest Desert on Earth**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-atacama.mp4)
@@ -1910,7 +1971,7 @@ El desierto de Atacama, en Chile, es el lugar no polar más seco de la Tierra. A
 ```
 </details>
 
-## 58. Sat Feb 6, 11:00 AM · Long video
+## 65. Sat Feb 6, 11:00 AM · Long video
 **Why You'd Never Survive Snake Island (Brazil's Forbidden Island)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-snake-island.mp4)
@@ -1952,7 +2013,7 @@ Frente a la costa de São Paulo está la Ilha da Queimada Grande, conocida como 
 ```
 </details>
 
-## 59. Sat Feb 13, 11:00 AM · Long video
+## 66. Sat Feb 13, 11:00 AM · Long video
 **Why You'd Never Survive Being Lost in the Amazon Rainforest**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-amazon-rainforest.mp4)
@@ -1997,7 +2058,7 @@ El Amazonas es la selva tropical más grande de la Tierra, con unos 390 mil mill
 ```
 </details>
 
-## 60. Sat Feb 20, 11:00 AM · Long video
+## 67. Sat Feb 20, 11:00 AM · Long video
 **Why You'd Never Survive Inside Chernobyl's Reactor 4**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-chernobyl.mp4)
@@ -2041,7 +2102,7 @@ El 26 de abril de 1986, el reactor 4 de la planta nuclear de Chernóbil explotó
 ```
 </details>
 
-## 61. Sat Feb 27, 11:00 AM · Long video
+## 68. Sat Feb 27, 11:00 AM · Long video
 **What If All the Ice on Earth Melted? (70 Meters of Sea Level Rise)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/what-if-all-ice-melted.mp4)
