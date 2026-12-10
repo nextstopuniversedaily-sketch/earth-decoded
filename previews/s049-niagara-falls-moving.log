@@ -1,0 +1,26 @@
+[0;93m2026-12-10 22:27:43.741567202 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 49: Niagara Falls
+  audio 63.6s
+  WIKI File:Niagara Falls Ontario Canada aerial view.jpg (CC0)
+  segment 1/8 [title] 3.2s
+  segment 2/8 [map] 5.4s
+  - skip File:Maid of the Mist VII approaching the Horseshoe Falls, West view 20170418 1.jpg: license 'CC BY-SA 4.0'
+  - skip File:Horseshoe falls fw.jpg: license 'CC BY-SA 3.0'
+  WIKI File:Niagara-Falls-Horseshoe-Falls-view.jpg (CC BY 2.0)
+  segment 3/8 [image] 12.4s
+  segment 4/8 [card] 13.3s
+  - skip File:Niagara_Whirlpool_2.JPG: license 'CC BY-SA 3.0'
+  ! no usable NASA image for 'Niagara Gorge'
+  segment 5/8 [image] 5.6s
+  segment 6/8 [card] 12.3s
+  - skip File:Niagara Falls Horseshoe Falls 03.jpg: license 'CC BY-SA 4.0'
+  - skip File:Niagara Falls Horseshoe Falls 02.jpg: license 'CC BY-SA 4.0'
+  - skip File:Niagara Falls aerial view.jpg: license 'CC BY-SA 3.0'
+  - skip File:Niagara Falls Aerial Photo.jpg: license 'CC BY-SA 4.0'
+  WIKI File:Niagara falls aerial view 002.png (CC BY 3.0)
+  segment 7/8 [image] 5.2s
+  - skip File:Niagara falls - Winter - Prospect point view at night.jpg: license 'CC BY-SA 3.0'
+  - skip File:American and Bridal Veil Falls winter.jpg: license 'CC BY-SA 2.5 ca'
+  WIKI File:Jasper Francis Cropsey - Niagara Falls in Winter - 1967.181 - Art Institute of Chicago.jpg (Public domain)
+  segment 8/8 [end] 6.3s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s049.mp4 (11.4 MB)

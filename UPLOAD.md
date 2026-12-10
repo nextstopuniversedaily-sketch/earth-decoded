@@ -1816,7 +1816,33 @@ Four Corners es el único lugar de Estados Unidos donde se juntan cuatro estados
 ## 56. Sun Jan 10, 12:00 PM · Short
 **Why Is Niagara Falls Slowly Moving Backward? 🇺🇸🇨🇦🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s049.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s049.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s049.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s049.es.srt)
+
+**Title** (copy):
+```text
+Why Is Niagara Falls Slowly Moving Backward? 🇺🇸🇨🇦🤯 #shorts
+```
+**Description** (copy):
+```text
+Niagara Falls has moved about 11 km (7 miles) upstream in roughly 12,500 years, eating through the rock beneath it. Today the US and Canada divert much of the river for hydropower and have slowed the erosion to about 10 cm a year.
+#NiagaraFalls #Canada #USA #Ontario #NewYork #Geology #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+niagara falls, horseshoe falls, niagara gorge, erosion, canada, new york, ontario, geology, geography facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué las cataratas del Niágara se mueven hacia atrás? 🇺🇸🇨🇦🤯 #shorts
+```
+```text
+Las cataratas del Niágara han retrocedido unos 11 km en unos 12,500 años, desgastando la roca bajo ellas. Hoy EE. UU. y Canadá desvían gran parte del río para generar electricidad y la erosión bajó a unos 10 cm al año.
+#CataratasDelNiagara #Canadá #shorts
+```
+</details>
 
 ## 57. Mon Jan 11, 12:00 PM · Short
 **Why Does Britain Own This Tiny Piece of Spain? 🇬🇧🇪🇸🤯 #shorts**
