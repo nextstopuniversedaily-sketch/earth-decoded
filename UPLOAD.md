@@ -2137,7 +2137,33 @@ En 1906, una compañía de riego de Texas abrió un atajo ilegal para el río Br
 ## 66. Tue Jan 19, 12:00 PM · Short
 **Why Does Oklahoma Have This Weird Panhandle? 🇺🇸🍳🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s058.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s058.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s058.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s058.es.srt)
+
+**Title** (copy):
+```text
+Why Does Oklahoma Have This Weird Panhandle? 🇺🇸🍳🤯 #shorts
+```
+**Description** (copy):
+```text
+Texas gave it up, Kansas stopped short of it, and for 40 years no state or territory owned it. This is how No Man's Land became the Oklahoma Panhandle in 1890.
+#Oklahoma #Texas #Kansas #NoMansLand #USHistory #StateShapes #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+oklahoma panhandle, no man's land, oklahoma, texas, kansas, state shapes, us history, compromise of 1850, geography facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué Oklahoma tiene este mango tan raro? 🇺🇸🍳🤯 #shorts
+```
+```text
+Texas renunció a ella, Kansas no llegó hasta ahí y durante 40 años ningún estado ni territorio fue su dueño. Así fue como la Tierra de Nadie se convirtió en el mango de Oklahoma en 1890.
+#Oklahoma #Texas #Historia #shorts
+```
+</details>
 
 ## 67. Wed Jan 20, 12:00 PM · Short
 **Why Is This Part of Canada 30 Minutes Off From Everyone Else? 🇨🇦🕐🤯 #shorts**
