@@ -1,0 +1,25 @@
+[0;93m2026-12-17 22:35:36.488569821 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 61: Salton Sea
+  audio 70.7s
+  WIKI File:Salton Sea, California (ASTER).jpg (Public domain)
+  segment 1/8 [title] 4.0s
+  segment 2/8 [map] 8.8s
+  WIKI File:Alamo Canal Hanlon Heading.jpg (CC BY 3.0)
+  segment 3/8 [image] 9.8s
+  segment 4/8 [card] 11.0s
+  - skip File:2018 North Shore Beach and Yacht Club 02.jpg: license 'CC BY-SA 4.0'
+  - skip File:2018 North Shore Beach and Yacht Club 03.jpg: license 'CC BY-SA 4.0'
+  - skip File:2018 North Shore Beach and Yacht Club 01.jpg: license 'CC BY-SA 4.0'
+  - skip File:2018 North Shore Beach and Yacht Club 04.jpg: license 'CC BY-SA 4.0'
+  WIKI File:North Shore Yacht Club 2.jpg (CC BY 2.0)
+  segment 5/8 [image] 15.6s
+  ! commons search failed Death on the Salton Shore - panoramio 'query'
+  WIKI File:Sultan Sea (GeoDIL number - 2885).jpg (CC0)
+  segment 6/8 [image] 10.2s
+  ! commons search failed Bombay boat (52606365075) 'query'
+  WIKI File:BombayBeach2008.jpg (CC BY 3.0)
+  segment 7/8 [image] 6.2s
+  ! commons search failed Bombay Beach at Sunset - Flickr - RuggyBearLA 'query'
+  WIKI File:Salton Sea Reflection.jpg (Public domain)
+  segment 8/8 [end] 5.2s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s061.mp4 (14.5 MB)

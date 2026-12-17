@@ -2230,7 +2230,33 @@ La isla Sable es una delgada media luna de arena en el Atlántico, a 290 km de H
 ## 69. Fri Jan 22, 12:00 PM · Short
 **Why Was California's Biggest Lake Created by Accident? 🇺🇸🌊🤯 Salton Sea #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s061.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s061.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s061.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s061.es.srt)
+
+**Title** (copy):
+```text
+Why Was California's Biggest Lake Created by Accident? 🇺🇸🌊🤯 Salton Sea #shorts
+```
+**Description** (copy):
+```text
+In 1905 the Colorado River broke through an irrigation canal and poured into the California desert for about two years. The result: the Salton Sea, the state's biggest lake, now about twice as salty as the ocean.
+#SaltonSea #California #ColoradoRiver #Desert #Lakes #USA #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+salton sea, california, colorado river, accidental lake, bombay beach, imperial valley, desert, lakes, us geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué el lago más grande de California nació por accidente? 🇺🇸🌊🤯 #shorts
+```
+```text
+En 1905, el río Colorado rompió un canal de riego y se derramó sobre el desierto de California durante unos dos años. El resultado: el Salton Sea, el lago más grande del estado, hoy casi el doble de salado que el mar.
+#SaltonSea #California #RíoColorado #shorts
+```
+</details>
 
 ## 70. Sat Jan 23, 11:00 AM · Long video
 **Why You'd Never Survive Oymyakon, the Coldest Town on Earth (-67°C)**
