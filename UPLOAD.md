@@ -2106,7 +2106,33 @@ La biblioteca y ópera Haskell está en Derby Line, Vermont, Y en Stanstead, Que
 ## 65. Mon Jan 18, 12:00 PM · Short
 **Why Did the US Give This Town to Mexico? 🇺🇸🇲🇽🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s057.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s057.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s057.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s057.es.srt)
+
+**Title** (copy):
+```text
+Why Did the US Give This Town to Mexico? 🇺🇸🇲🇽🤯 #shorts
+```
+**Description** (copy):
+```text
+In 1906 a Texas irrigation company dug an illegal shortcut for the Rio Grande, and a piece of the US ended up on the Mexican side. People in Río Rico, Tamaulipas lived on American soil for decades without knowing it.
+#RioRico #Texas #Mexico #Tamaulipas #RioGrande #Borders #History #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+rio rico, tamaulipas, texas, rio grande, us mexico border, horcon tract, border history, mexico, strange borders, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué Estados Unidos le dio este pueblo a México? 🇺🇸🇲🇽🤯 #shorts
+```
+```text
+En 1906, una compañía de riego de Texas abrió un atajo ilegal para el río Bravo, y un pedazo de Estados Unidos quedó del lado mexicano. La gente de Río Rico, Tamaulipas, vivió décadas en suelo estadounidense sin saberlo.
+#RíoRico #Tamaulipas #México #Texas #RíoBravo #shorts
+```
+</details>
 
 ## 66. Tue Jan 19, 12:00 PM · Short
 **Why Does Oklahoma Have This Weird Panhandle? 🇺🇸🍳🤯 #shorts**

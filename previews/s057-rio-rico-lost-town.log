@@ -1,0 +1,17 @@
+[0;93m2026-12-17 22:31:26.002416396 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 57: Río Rico
+  audio 70.4s
+  segment 1/7 [title] 5.1s
+  segment 2/7 [map] 8.9s
+  segment 3/7 [card] 9.7s
+  WIKI File:South Texas McAllen Aerial Rio Grande Valley River Area (11934433664).jpg (Public domain)
+  segment 4/7 [image] 13.0s
+  ! commons search failed Spakeasy-Minniapolis-1920 'query'
+  ! commons search failed Prohibition bar 'query'
+  ! no usable NASA image for 'Prohibition bar'
+  segment 5/7 [image] 11.9s
+  segment 6/7 [card] 11.4s
+  ! commons search failed Aerial photographs of the Rio Grande Valley on December 17 and 18, 2025 - 9 'query'
+  WIKI File:Aerial photographs of the Rio Grande Valley on December 17 and 18, 2025 - 7.jpg (Public domain)
+  segment 7/7 [end] 10.4s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s057.mp4 (15.4 MB)
