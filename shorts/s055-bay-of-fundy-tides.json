@@ -1,0 +1,155 @@
+{
+ "number": 55,
+ "publish": "2027-01-16 12:00",
+ "kicker": "EXTREME TIDES",
+ "title": "Bay of Fundy",
+ "subtitle": "Why does the ocean rise 5 stories here?",
+ "yt_title": "Why Does the Ocean Rise 5 Stories in This Canadian Bay? 🇨🇦🌊🤯 #shorts",
+ "yt_title_es": "¿Por qué el mar sube 5 pisos en esta bahía de Canadá? 🇨🇦🌊🤯 #shorts",
+ "description": "Twice a day, the Bay of Fundy between Nova Scotia and New Brunswick sees the highest tides on Earth: up to 16 meters (53 feet). The secret is the bay's funnel shape and a natural rhythm that matches the tide.\n#BayOfFundy #Canada #NovaScotia #NewBrunswick #Tides #HopewellRocks #Geography #EarthDecoded #shorts",
+ "description_es": "Dos veces al día, la bahía de Fundy, entre Nueva Escocia y Nuevo Brunswick, vive las mareas más altas de la Tierra: hasta 16 metros. El secreto es su forma de embudo y un ritmo natural que coincide con la marea.\n#BahíaDeFundy #Canadá #Mareas #shorts",
+ "tags": [
+  "bay of fundy",
+  "highest tides",
+  "canada",
+  "nova scotia",
+  "new brunswick",
+  "hopewell rocks",
+  "tides",
+  "tidal bore",
+  "geography facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg",
+   "Hopewell Rocks (7617803908).jpg"
+  ],
+  "commons": [
+   "Hopewell Rocks"
+  ],
+  "query": "Hopewell Rocks",
+  "white": "THE OCEAN",
+  "accent": "DISAPPEARS",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "badge": "53 FEET, TWICE A DAY"
+ },
+ "segments": [
+  {
+   "text": "Why does the ocean rise five stories in this one Canadian bay, twice a day?",
+   "es": "¿Por qué el mar sube cinco pisos en esta bahía de Canadá, dos veces al día?",
+   "visual": {
+    "type": "title",
+    "commons": [
+     "Hopewell Rocks (7617803908)",
+     "Hopewell Rocks (4338765335)",
+     "Hopewell Rocks"
+    ],
+    "query": "Hopewell Rocks"
+   }
+  },
+  {
+   "text": "This is the Bay of Fundy, between Nova Scotia and New Brunswick. It has the highest tides on Earth.",
+   "es": "Esta es la bahía de Fundy, entre Nueva Escocia y Nuevo Brunswick. Tiene las mareas más altas de la Tierra.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -71,
+     -59,
+     41.5,
+     49
+    ],
+    "highlight": [
+     "Canada"
+    ],
+    "marker": [
+     -65.6,
+     45.0
+    ],
+    "label": "Bay of Fundy"
+   },
+   "headline": "HIGHEST TIDES ON EARTH"
+  },
+  {
+   "text": "In most of the world's oceans, the tide moves about three feet. Here, the difference between low and high tide can reach fifty-three feet.",
+   "es": "En la mayoría de los océanos, la marea se mueve alrededor de un metro. Aquí, la diferencia entre la marea baja y la alta puede llegar a 16 metros.",
+   "visual": {
+    "type": "card",
+    "big": "53 FEET",
+    "label": "between low and high tide",
+    "sub": "16 m. The ocean average: 1 m"
+   }
+  },
+  {
+   "text": "At low tide, fishing boats sit on the mud and you can walk on the ocean floor. About six hours later, that same spot is deep underwater.",
+   "es": "Con la marea baja, los barcos pesqueros quedan sobre el lodo y puedes caminar por el fondo del mar. Unas seis horas después, ese mismo lugar está bajo el agua.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Halls Harbour low tide",
+     "Halls Harbour low tide view",
+     "Halls Harbour fishing boat",
+     "Halls Harbour"
+    ],
+    "query": "Halls Harbour"
+   },
+   "headline": "BOATS ON THE MUD"
+  },
+  {
+   "text": "So why here? First, the bay is a giant funnel. It gets narrower and shallower, so the water has nowhere to go but up.",
+   "es": "¿Y por qué aquí? Primero, la bahía es un embudo gigante. Se hace más angosta y menos profunda, así que el agua solo puede subir.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Bay of Fundy (MODIS 2025-10-12)",
+     "Bay of Fundy, Canada (ASTER)",
+     "Bay of Fundy MODIS"
+    ],
+    "query": "Bay of Fundy MODIS"
+   },
+   "headline": "A GIANT FUNNEL"
+  },
+  {
+   "text": "Second, water sloshes back and forth in the bay about every twelve to thirteen hours, almost the same rhythm as the tide. It's like pushing a kid on a swing at the perfect moment. Every push goes higher.",
+   "es": "Segundo, el agua se mece de un lado a otro de la bahía cada 12 o 13 horas, casi el mismo ritmo que la marea. Es como empujar a un niño en un columpio en el momento perfecto. Cada empujón llega más alto.",
+   "visual": {
+    "type": "card",
+    "big": "12-13 HRS",
+    "label": "the bay's natural rhythm",
+    "sub": "almost the same as the tide"
+   }
+  },
+  {
+   "text": "The tide is so strong that it sends a wave up the rivers, against the current. People even surf it.",
+   "es": "La marea es tan fuerte que manda una ola río arriba, contra la corriente. Hay gente que hasta la surfea.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Surfing the Tidal Bore",
+     "Tidal Bore, Petitcodiac River, Moncton, NB (33359531162)",
+     "tidal bore Moncton"
+    ],
+    "query": "tidal bore Moncton"
+   },
+   "headline": "A WAVE GOING UPRIVER"
+  },
+  {
+   "text": "Would you walk on the ocean floor before the water comes back? Tell me in the comments.",
+   "es": "¿Caminarías por el fondo del mar antes de que regrese el agua? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "commons": [
+     "Hopewell Rocks (7617785390)",
+     "Hopewell Rocks (4340798921)",
+     "Hopewell Rocks New Brunswick"
+    ],
+    "query": "Hopewell Rocks New Brunswick",
+    "big": "WOULD YOU WALK?"
+   }
+  }
+ ]
+}

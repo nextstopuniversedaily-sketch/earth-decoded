@@ -1,0 +1,152 @@
+{
+ "number": 57,
+ "publish": "2027-01-18 12:00",
+ "kicker": "LAND DEALS",
+ "title": "Río Rico",
+ "subtitle": "The US town that became Mexico",
+ "yt_title": "Why Did the US Give This Town to Mexico? 🇺🇸🇲🇽🤯 #shorts",
+ "yt_title_es": "¿Por qué Estados Unidos le dio este pueblo a México? 🇺🇸🇲🇽🤯 #shorts",
+ "description": "In 1906 a Texas irrigation company dug an illegal shortcut for the Rio Grande, and a piece of the US ended up on the Mexican side. People in Río Rico, Tamaulipas lived on American soil for decades without knowing it.\n#RioRico #Texas #Mexico #Tamaulipas #RioGrande #Borders #History #EarthDecoded #shorts",
+ "description_es": "En 1906, una compañía de riego de Texas abrió un atajo ilegal para el río Bravo, y un pedazo de Estados Unidos quedó del lado mexicano. La gente de Río Rico, Tamaulipas, vivió décadas en suelo estadounidense sin saberlo.\n#RíoRico #Tamaulipas #México #Texas #RíoBravo #shorts",
+ "tags": [
+  "rio rico",
+  "tamaulipas",
+  "texas",
+  "rio grande",
+  "us mexico border",
+  "horcon tract",
+  "border history",
+  "mexico",
+  "strange borders",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "map": {
+   "type": "map",
+   "extent": [
+    -103,
+    -92,
+    21.5,
+    32
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "marker": [
+    -97.89,
+    26.06
+   ],
+   "label": "Río Rico"
+  },
+  "white": "USA LOST",
+  "accent": "THIS TOWN",
+  "badge": "BY MOVING A RIVER",
+  "badge_at": [
+   0.5,
+   0.8
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "How did an American town end up in Mexico without anyone noticing?",
+   "es": "¿Cómo terminó un pueblo estadounidense en México sin que nadie se diera cuenta?",
+   "visual": {
+    "type": "title",
+    "commons": [
+     "South Texas Aerial Rio Grande River Border Area (11934193223)",
+     "South Texas Aerial Rio Grande River Border Area (11934664034)",
+     "South Texas Aerial Rio Grande"
+    ],
+    "query": "South Texas Aerial Rio Grande"
+   }
+  },
+  {
+   "text": "In Texas, the border with Mexico is a river, the Rio Grande. And near the town of Mercedes, the river once made a big loop.",
+   "es": "En Texas, la frontera con México es un río, el Bravo. Y cerca del pueblo de Mercedes, el río hacía una gran curva.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -102,
+     -94,
+     23,
+     31
+    ],
+    "highlight": [
+     "Mexico"
+    ],
+    "marker": [
+     -97.89,
+     26.06
+    ],
+    "label": "Río Rico"
+   },
+   "headline": "THE BORDER IS A RIVER"
+  },
+  {
+   "text": "In 1906, an American irrigation company dug a shortcut across that loop, without permission. The river jumped into the new channel.",
+   "es": "En 1906, una compañía de riego estadounidense abrió un atajo en esa curva, sin permiso. El río saltó al nuevo canal.",
+   "visual": {
+    "type": "card",
+    "big": "1906",
+    "label": "a company moves the river",
+    "sub": "without permission"
+   }
+  },
+  {
+   "text": "Suddenly, more than 400 acres of Texas were on the Mexican side. The company was fined, but the river stayed. And because humans had moved it, the land was still legally American.",
+   "es": "De pronto, más de 160 hectáreas de Texas quedaron del lado mexicano. Multaron a la compañía, pero el río se quedó ahí. Y como lo habían movido humanos, la tierra seguía siendo legalmente de Estados Unidos.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "South Texas McAllen Aerial Rio Grande Valley River Area (11934433664)",
+     "South Texas Aerial Rio Grande River Border Area (11934664034)",
+     "Rio Grande Valley aerial"
+    ],
+    "query": "Rio Grande Valley aerial"
+   },
+   "headline": "TEXAS, SOUTH OF THE RIVER"
+  },
+  {
+   "text": "During Prohibition, Americans crossed over to drink and gamble there. A Mexican town, Río Rico, grew onto the land, and everyone forgot it was the United States.",
+   "es": "Durante la Ley Seca, los estadounidenses cruzaban para beber y apostar ahí. Un pueblo mexicano, Río Rico, creció sobre esa tierra, y todos olvidaron que era Estados Unidos.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Spakeasy-Minniapolis-1920",
+     "Prohibition bar"
+    ],
+    "query": "Prohibition bar"
+   },
+   "headline": "A PROHIBITION ESCAPE"
+  },
+  {
+   "text": "In 1967, a geography professor studying old maps found the mistake. A treaty signed in 1970 gave the land to Mexico.",
+   "es": "En 1967, un profesor de geografía que estudiaba mapas viejos encontró el error. Un tratado firmado en 1970 le dio la tierra a México.",
+   "visual": {
+    "type": "card",
+    "big": "1970",
+    "label": "a treaty gives it to Mexico",
+    "sub": "after more than 60 years"
+   }
+  },
+  {
+   "text": "But people born there before that had been born on American soil. Many could claim US citizenship. Should they have kept it? Tell me in the comments.",
+   "es": "Pero quienes nacieron ahí antes habían nacido en suelo estadounidense. Muchos pudieron reclamar la ciudadanía. ¿Debían conservarla? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "commons": [
+     "Aerial photographs of the Rio Grande Valley on December 17 and 18, 2025 - 9",
+     "Aerial photographs of the Rio Grande Valley on December 17 and 18, 2025 - 7",
+     "Rio Grande Valley"
+    ],
+    "query": "Rio Grande Valley",
+    "big": "US CITIZENS?"
+   }
+  }
+ ]
+}

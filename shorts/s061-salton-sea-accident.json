@@ -1,0 +1,158 @@
+{
+ "number": 61,
+ "publish": "2027-01-22 12:00",
+ "kicker": "LAKES BY ACCIDENT",
+ "title": "Salton Sea",
+ "subtitle": "California's biggest lake was a mistake",
+ "yt_title": "Why Was California's Biggest Lake Created by Accident? 🇺🇸🌊🤯 Salton Sea #shorts",
+ "yt_title_es": "¿Por qué el lago más grande de California nació por accidente? 🇺🇸🌊🤯 #shorts",
+ "description": "In 1905 the Colorado River broke through an irrigation canal and poured into the California desert for about two years. The result: the Salton Sea, the state's biggest lake, now about twice as salty as the ocean.\n#SaltonSea #California #ColoradoRiver #Desert #Lakes #USA #Geography #EarthDecoded #shorts",
+ "description_es": "En 1905, el río Colorado rompió un canal de riego y se derramó sobre el desierto de California durante unos dos años. El resultado: el Salton Sea, el lago más grande del estado, hoy casi el doble de salado que el mar.\n#SaltonSea #California #RíoColorado #shorts",
+ "tags": [
+  "salton sea",
+  "california",
+  "colorado river",
+  "accidental lake",
+  "bombay beach",
+  "imperial valley",
+  "desert",
+  "lakes",
+  "us geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Salton Sea, California (ASTER).jpg",
+   "ISS-40 Salton Sea.jpg"
+  ],
+  "commons": [
+   "Salton Sea ASTER"
+  ],
+  "query": "Salton Sea ASTER",
+  "white": "CALIFORNIA'S",
+  "accent": "BIG MISTAKE",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "badge": "A LAKE BY ACCIDENT"
+ },
+ "segments": [
+  {
+   "text": "Why was California's biggest lake created by accident?",
+   "es": "¿Por qué el lago más grande de California nació por accidente?",
+   "visual": {
+    "type": "title",
+    "commons": [
+     "ISS-40 California's Salton Sea",
+     "ISS-40 Salton Sea",
+     "Salton Sea ISS"
+    ],
+    "query": "Salton Sea ISS"
+   }
+  },
+  {
+   "text": "This is the Salton Sea, in the desert near the Mexican border. Its surface is more than 230 feet below sea level.",
+   "es": "Este es el Salton Sea, en el desierto cerca de la frontera con México. Su superficie está a más de 70 metros por debajo del nivel del mar.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -121,
+     -111,
+     29,
+     38
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -115.85,
+     33.3
+    ],
+    "label": "Salton Sea"
+   },
+   "headline": "BELOW SEA LEVEL"
+  },
+  {
+   "text": "In the early 1900s, this was a dry, salty basin. Farmers wanted water, so a company dug canals from the Colorado River.",
+   "es": "A principios del siglo XX, esto era una cuenca seca y salada. Los agricultores querían agua, así que una compañía abrió canales desde el río Colorado.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Alamo Canal Hanlon Heading",
+     "IRRIGATION CANAL IN THE IMPERIAL VALLEY-AREA OF HOLTVILLE - NARA - 549032",
+     "Imperial Valley canal"
+    ],
+    "query": "Imperial Valley canal"
+   },
+   "headline": "CANALS IN THE DESERT"
+  },
+  {
+   "text": "Then, in 1905, floods broke through the canal intake. The Colorado River left its normal path and poured into the desert for about two years.",
+   "es": "Entonces, en 1905, las crecidas rompieron la entrada del canal. El río Colorado dejó su cauce normal y se derramó sobre el desierto durante unos dos años.",
+   "visual": {
+    "type": "card",
+    "big": "2 YEARS",
+    "label": "of river pouring in",
+    "sub": "1905 to 1907"
+   }
+  },
+  {
+   "text": "When workers finally closed the gap in 1907, California had a brand new inland sea. By the 1950s it was a vacation hot spot, with beaches, yacht clubs and over a million visitors a year.",
+   "es": "Cuando por fin cerraron la brecha en 1907, California tenía un mar interior nuevo. Para los años 50 era un destino de moda, con playas, clubes de yates y más de un millón de visitantes al año.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "North Shore Yacht Club",
+     "North Shore Yacht Club 1",
+     "North Shore Yacht Club"
+    ],
+    "query": "North Shore Yacht Club"
+   },
+   "headline": "THE DESERT RIVIERA"
+  },
+  {
+   "text": "But no river flows out of it. Water evaporates, and the salt stays. Today it's about twice as salty as the ocean, and most of its fish are gone.",
+   "es": "Pero ningún río sale de él. El agua se evapora y la sal se queda. Hoy es casi el doble de salado que el océano, y la mayoría de sus peces ha desaparecido.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Death on the Salton Shore - panoramio",
+     "Sultan Sea (GeoDIL number - 2885)",
+     "Salton Sea shore"
+    ],
+    "query": "Salton Sea shore"
+   },
+   "headline": "2X SALTIER THAN THE SEA"
+  },
+  {
+   "text": "And as the lake shrinks, the dry lake bed turns to dust that blows into nearby towns.",
+   "es": "Y mientras el lago se encoge, el lecho seco se vuelve polvo que el viento lleva a los pueblos cercanos.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Bombay boat (52606365075)",
+     "BombayBeach2008",
+     "Bombay Beach California"
+    ],
+    "query": "Bombay Beach California"
+   },
+   "headline": "A SHRINKING LAKE"
+  },
+  {
+   "text": "Should California save it, or let it disappear? Tell me in the comments.",
+   "es": "¿California debería salvarlo o dejarlo desaparecer? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "commons": [
+     "Bombay Beach at Sunset - Flickr - RuggyBearLA",
+     "Salton Sea Reflection",
+     "Salton Sea sunset"
+    ],
+    "query": "Salton Sea sunset",
+    "big": "SAVE IT?"
+   }
+  }
+ ]
+}

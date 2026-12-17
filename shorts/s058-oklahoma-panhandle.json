@@ -1,0 +1,193 @@
+{
+ "number": 58,
+ "publish": "2027-01-19 12:00",
+ "kicker": "STATE SHAPES",
+ "title": "Oklahoma",
+ "subtitle": "Why does it have a panhandle?",
+ "yt_title": "Why Does Oklahoma Have This Weird Panhandle? 🇺🇸🍳🤯 #shorts",
+ "yt_title_es": "¿Por qué Oklahoma tiene este mango tan raro? 🇺🇸🍳🤯 #shorts",
+ "description": "Texas gave it up, Kansas stopped short of it, and for 40 years no state or territory owned it. This is how No Man's Land became the Oklahoma Panhandle in 1890.\n#Oklahoma #Texas #Kansas #NoMansLand #USHistory #StateShapes #Geography #EarthDecoded #shorts",
+ "description_es": "Texas renunció a ella, Kansas no llegó hasta ahí y durante 40 años ningún estado ni territorio fue su dueño. Así fue como la Tierra de Nadie se convirtió en el mango de Oklahoma en 1890.\n#Oklahoma #Texas #Historia #shorts",
+ "tags": [
+  "oklahoma panhandle",
+  "no man's land",
+  "oklahoma",
+  "texas",
+  "kansas",
+  "state shapes",
+  "us history",
+  "compromise of 1850",
+  "geography facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "map": {
+   "type": "map",
+   "extent": [
+    -107.5,
+    -95,
+    31.5,
+    42
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "highlight_box": [
+    -103,
+    -100,
+    36.5,
+    37
+   ]
+  },
+  "white": "NOBODY",
+  "accent": "WANTED THIS",
+  "badge": "NO STATE FOR 40 YEARS",
+  "badge_at": [
+   0.5,
+   0.74
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why does Oklahoma have this long, skinny panhandle?",
+   "es": "¿Por qué Oklahoma tiene este mango largo y delgado?",
+   "visual": {
+    "type": "title",
+    "commons": [
+     "Oklahoma Panhandle Road",
+     "Driving the Oklahoma panhandle",
+     "Oklahoma panhandle"
+    ],
+    "query": "Oklahoma panhandle"
+   }
+  },
+  {
+   "text": "It's a strip of land about 166 miles long but only 34 miles wide. And for forty years, it belonged to no state at all.",
+   "es": "Es una franja de unos 267 kilómetros de largo y solo 55 de ancho. Y durante cuarenta años, no perteneció a ningún estado.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -106,
+     -97,
+     33,
+     41
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "highlight_box": [
+     -103,
+     -100,
+     36.5,
+     37
+    ],
+    "marker": [
+     -101.5,
+     36.75
+    ],
+    "label": "The Panhandle"
+   },
+   "headline": "34 MILES WIDE"
+  },
+  {
+   "text": "This land used to be part of Texas. But Texas was a slave state, and federal law banned slavery north of this line, at 36 degrees, 30 minutes.",
+   "es": "Esta tierra era parte de Texas. Pero Texas era un estado esclavista, y la ley federal prohibía la esclavitud al norte de esta línea, a 36 grados 30 minutos.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -106,
+     -95,
+     32,
+     41
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "highlight_box": [
+     -103,
+     -100,
+     36.5,
+     37
+    ],
+    "line": [
+     [
+      -106,
+      36.5
+     ],
+     [
+      -95,
+      36.5
+     ]
+    ],
+    "line_label": "36°30′ N"
+   },
+   "headline": "THE SLAVERY LINE"
+  },
+  {
+   "text": "So in 1850, Texas gave up everything above it. Then Kansas was created, but its border was drawn at the 37th parallel, half a degree too far north.",
+   "es": "Así que en 1850, Texas renunció a todo lo que estaba arriba. Luego se creó Kansas, pero su frontera se trazó en el paralelo 37, medio grado más al norte.",
+   "visual": {
+    "type": "card",
+    "big": "1850",
+    "label": "Texas gives it up",
+    "sub": "Kansas starts half a degree north"
+   }
+  },
+  {
+   "text": "That left a gap nobody owned. No state, no territory, no courts. People called it No Man's Land.",
+   "es": "Así quedó un hueco sin dueño. Sin estado, sin territorio, sin tribunales. La gente lo llamó la Tierra de Nadie.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "High Plains in Oklahoma west of Guymon",
+     "Highway 412 In The Oklahoma Panhandle",
+     "High Plains Oklahoma"
+    ],
+    "query": "High Plains Oklahoma"
+   },
+   "headline": "NO MAN'S LAND"
+  },
+  {
+   "text": "Thousands of settlers came anyway, but no one could legally own their farm. They even tried to create their own territory, called Cimarron. Congress never approved it.",
+   "es": "Miles de colonos llegaron de todos modos, pero nadie podía ser dueño legal de su granja. Hasta intentaron crear su propio territorio, llamado Cimarron. El Congreso nunca lo aprobó.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Black Mesa, Oklahoma high point",
+     "Kenton Oklahoma whole town",
+     "Black Mesa Oklahoma"
+    ],
+    "query": "Black Mesa Oklahoma"
+   },
+   "headline": "THEY TRIED TO BE CIMARRON"
+  },
+  {
+   "text": "Finally, in 1890, Congress attached the strip to the new Oklahoma Territory. And that's how Oklahoma got its handle.",
+   "es": "Por fin, en 1890, el Congreso unió la franja al nuevo Territorio de Oklahoma. Y así fue como Oklahoma consiguió su mango.",
+   "visual": {
+    "type": "card",
+    "big": "1890",
+    "label": "it joins Oklahoma",
+    "sub": "after 40 years without a state"
+   }
+  },
+  {
+   "text": "Which state has the weirdest shape? Tell me in the comments.",
+   "es": "¿Qué estado tiene la forma más rara? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "commons": [
+     "Oklahoma sunset",
+     "Oklahoma sunset"
+    ],
+    "query": "Oklahoma sunset",
+    "big": "WEIRDEST STATE?"
+   }
+  }
+ ]
+}

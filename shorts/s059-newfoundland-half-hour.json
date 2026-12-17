@@ -1,0 +1,160 @@
+{
+ "number": 59,
+ "publish": "2027-01-20 12:00",
+ "kicker": "TIME ZONES",
+ "title": "Newfoundland",
+ "subtitle": "Why is its clock 30 minutes off?",
+ "yt_title": "Why Is This Part of Canada 30 Minutes Off From Everyone Else? 🇨🇦🕐🤯 #shorts",
+ "yt_title_es": "¿Por qué esta parte de Canadá tiene 30 minutos de diferencia? 🇨🇦🕐🤯 #shorts",
+ "description": "When it's noon in New York and Toronto, it's 1:30 in St. John's. Newfoundland set its own clock in 1935, when it was not yet part of Canada, and people refused to change it.\n#Newfoundland #Canada #StJohns #TimeZones #Geography #History #EarthDecoded #shorts",
+ "description_es": "Cuando es mediodía en Nueva York y Toronto, en St. John's es la 1:30. Terranova fijó su propio reloj en 1935, cuando todavía no era parte de Canadá, y la gente se negó a cambiarlo.\n#Terranova #Canadá #ZonasHorarias #shorts",
+ "tags": [
+  "newfoundland",
+  "time zones",
+  "canada",
+  "st john's",
+  "half hour time zone",
+  "signal hill",
+  "cape spear",
+  "canadian history",
+  "geography facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Quidi Vidi (14261344715).jpg",
+   "Quidi Vidi 4.jpg"
+  ],
+  "commons": [
+   "Quidi Vidi Newfoundland"
+  ],
+  "query": "Quidi Vidi Newfoundland",
+  "white": "30 MINUTES",
+  "accent": "OFF CANADA",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "badge": "NOON = 1:30"
+ },
+ "segments": [
+  {
+   "text": "Why is this part of Canada thirty minutes off from everyone around it?",
+   "es": "¿Por qué esta parte de Canadá tiene treinta minutos de diferencia con todos sus vecinos?",
+   "visual": {
+    "type": "title",
+    "commons": [
+     "Signal Hill St John Harbour Newfoundland (41364647891)",
+     "St. Johns view from Signal Hill",
+     "Signal Hill St John Harbour"
+    ],
+    "query": "Signal Hill St John Harbour"
+   }
+  },
+  {
+   "text": "This is the island of Newfoundland, on the far eastern edge of North America.",
+   "es": "Esta es la isla de Terranova, en el extremo oriental de América del Norte.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -68,
+     -48,
+     42,
+     55
+    ],
+    "highlight": [
+     "Canada"
+    ],
+    "highlight_box": [
+     -59.6,
+     -52.4,
+     46.5,
+     51.65
+    ],
+    "marker": [
+     -52.71,
+     47.56
+    ],
+    "label": "St. John's"
+   },
+   "headline": "NORTH AMERICA'S EDGE"
+  },
+  {
+   "text": "When it's noon in New York and Toronto, it's one o'clock in Halifax. But in Newfoundland, it's one thirty.",
+   "es": "Cuando es mediodía en Nueva York y Toronto, es la una en Halifax. Pero en Terranova, es la una y media.",
+   "visual": {
+    "type": "card",
+    "big": "1:30",
+    "label": "when it's noon in New York",
+    "sub": "and 1:00 in Halifax"
+   }
+  },
+  {
+   "text": "The reason is the sun. The capital, St. John's, is so far east that its natural solar time is almost exactly three and a half hours behind Greenwich, England.",
+   "es": "La razón es el sol. La capital, St. John's, está tan al este que su hora solar natural va casi exactamente tres horas y media detrás de Greenwich, Inglaterra.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "CapeSpearNewfoundlandAndLabrador",
+     "Newer Lighthouse at Cape Spear June 10, 2026",
+     "Cape Spear lighthouse"
+    ],
+    "query": "Cape Spear lighthouse"
+   },
+   "headline": "SET BY THE SUN"
+  },
+  {
+   "text": "And when the law was written in 1935, Newfoundland wasn't part of Canada. It was separate, with its own government. So it picked the time that fit its own sky.",
+   "es": "Y cuando se escribió la ley en 1935, Terranova no era parte de Canadá. Era independiente de ella, con su propio gobierno. Así que eligió la hora que coincidía con su propio cielo.",
+   "visual": {
+    "type": "card",
+    "big": "1935",
+    "label": "Newfoundland sets its own clock",
+    "sub": "it joined Canada in 1949"
+   }
+  },
+  {
+   "text": "In 1963, politicians tried to switch to Atlantic time, like the rest of eastern Canada. People were furious, and the government backed down.",
+   "es": "En 1963, los políticos intentaron cambiar a la hora del Atlántico, como el resto del este de Canadá. La gente se enfureció y el gobierno dio marcha atrás.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Quidi Vidi (14074743619)",
+     "Quidi Vidi 1",
+     "Quidi Vidi"
+    ],
+    "query": "Quidi Vidi"
+   },
+   "headline": "THE PEOPLE SAID NO"
+  },
+  {
+   "text": "So today, Newfoundland is still the only place in North America with a half-hour time zone.",
+   "es": "Por eso hoy Terranova sigue siendo el único lugar de América del Norte con una zona horaria de media hora.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Newfoundland (MODIS 2016-06-06)",
+     "Newfoundland NASA",
+     "Newfoundland MODIS"
+    ],
+    "query": "Newfoundland MODIS"
+   },
+   "headline": "ONE OF A KIND"
+  },
+  {
+   "text": "Should they keep their half hour, or change it? Tell me in the comments.",
+   "es": "¿Deberían conservar su media hora o cambiarla? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "commons": [
+     "Quidi Vidi from Cuckhold's Cove Head",
+     "St. John's Signal hill",
+     "St John Newfoundland"
+    ],
+    "query": "St John Newfoundland",
+    "big": "KEEP IT?"
+   }
+  }
+ ]
+}

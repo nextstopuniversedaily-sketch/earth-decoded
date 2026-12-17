@@ -1,0 +1,140 @@
+{
+ "number": 56,
+ "publish": "2027-01-17 12:00",
+ "kicker": "STRANGE BORDERS",
+ "title": "The Border Library",
+ "subtitle": "One building, two countries",
+ "yt_title": "Why Does the US-Canada Border Run Through This Library? 🇺🇸🇨🇦📚🤯 #shorts",
+ "yt_title_es": "¿Por qué la frontera EE. UU.-Canadá atraviesa esta biblioteca? 🇺🇸🇨🇦📚🤯 #shorts",
+ "description": "The Haskell Free Library and Opera House stands in Derby Line, Vermont AND Stanstead, Quebec. A line on the floor marks the US-Canada border. It opened in 1904, and in 2025 the rules for walking in changed.\n#Haskell #Vermont #Quebec #USCanadaBorder #Borders #Canada #USA #EarthDecoded #shorts",
+ "description_es": "La biblioteca y ópera Haskell está en Derby Line, Vermont, Y en Stanstead, Quebec. Una línea en el piso marca la frontera entre Estados Unidos y Canadá. Abrió en 1904, y en 2025 cambiaron las reglas para entrar.\n#Frontera #Canadá #EstadosUnidos #shorts",
+ "tags": [
+  "haskell free library",
+  "us canada border",
+  "derby line vermont",
+  "stanstead quebec",
+  "strange borders",
+  "opera house",
+  "canada",
+  "vermont",
+  "border facts",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "HaskellFreeLibraryandOperaHouse.JPG",
+   "Haskell Free Library and Opera House - panoramio.jpg"
+  ],
+  "commons": [
+   "Haskell Free Library"
+  ],
+  "query": "Haskell Free Library",
+  "white": "HALF USA",
+  "accent": "HALF CANADA",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "badge": "ONE BUILDING"
+ },
+ "segments": [
+  {
+   "text": "Why does the border between the United States and Canada run right through this library?",
+   "es": "¿Por qué la frontera entre Estados Unidos y Canadá atraviesa esta biblioteca?",
+   "visual": {
+    "type": "title",
+    "commons": [
+     "Haskell Free Library and Opera House - panoramio",
+     "HaskellFreeLibraryandOperaHouse",
+     "Haskell Free Library"
+    ],
+    "query": "Haskell Free Library"
+   }
+  },
+  {
+   "text": "This is the Haskell Free Library and Opera House. One side is in Derby Line, Vermont. The other side is in Stanstead, Quebec.",
+   "es": "Esta es la biblioteca y ópera Haskell. Un lado está en Derby Line, Vermont. El otro está en Stanstead, Quebec.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -78,
+     -67,
+     41,
+     49
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -72.1,
+     45.0
+    ],
+    "label": "Derby Line / Stanstead"
+   },
+   "headline": "VERMONT MEETS QUEBEC"
+  },
+  {
+   "text": "It was no accident. Martha Haskell, a Canadian who had married an American, built it on the line as a gift to both towns. It opened in 1904.",
+   "es": "No fue un accidente. Martha Haskell, una canadiense casada con un estadounidense, la construyó sobre la línea como un regalo para los dos pueblos. Abrió en 1904.",
+   "visual": {
+    "type": "card",
+    "big": "1904",
+    "label": "the opera house opens",
+    "sub": "a gift to both countries"
+   }
+  },
+  {
+   "text": "Inside, a line across the floor marks the border. Step over it, and you change countries between the bookshelves.",
+   "es": "Adentro, una línea en el piso marca la frontera. Das un paso y cambias de país entre los libreros.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Haskell Free Library On US-Canadian Border",
+     "Outside View",
+     "Haskell Opera House"
+    ],
+    "query": "Haskell Opera House"
+   },
+   "headline": "A LINE ON THE FLOOR"
+  },
+  {
+   "text": "Upstairs it gets stranger. The stage is in Canada, but the border runs under the seats. So part of the audience watches a Canadian show from the United States.",
+   "es": "Arriba es todavía más raro. El escenario está en Canadá, pero la frontera pasa bajo los asientos. Así que parte del público ve un show canadiense desde Estados Unidos.",
+   "visual": {
+    "type": "card",
+    "big": "2 COUNTRIES",
+    "label": "one theater",
+    "sub": "stage in Canada, seats in both"
+   }
+  },
+  {
+   "text": "For over a century, Canadians simply walked around to the front door, which is in Vermont. In 2025, the US ended that. So the library made its own Canadian entrance.",
+   "es": "Durante más de un siglo, los canadienses simplemente caminaban hasta la puerta principal, que está en Vermont. En 2025, Estados Unidos terminó con eso. Así que la biblioteca hizo su propia entrada canadiense.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Stanstead Quebec ViewAcrossBorder",
+     "US-Canada Border - panoramio",
+     "Vermont Quebec border"
+    ],
+    "query": "Vermont Quebec border"
+   },
+   "headline": "THE RULES CHANGED"
+  },
+  {
+   "text": "Would you read a book with one foot in each country? Tell me in the comments.",
+   "es": "¿Leerías un libro con un pie en cada país? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "commons": [
+     "Derby Line VT 11-01-25",
+     "Outside View",
+     "Derby Line Vermont"
+    ],
+    "query": "Derby Line Vermont",
+    "big": "USA OR CANADA?"
+   }
+  }
+ ]
+}
