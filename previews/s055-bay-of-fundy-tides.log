@@ -1,9 +1,7 @@
+[0;93m2026-12-17 22:53:59.845550533 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 55: Bay of Fundy
   audio 65.9s
-  ! commons download failed File:Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg [Errno 2] No such file or directory: '/tmp/ed-cache/wm_Flowerpot_sea_stacks_and_the_Bay_of_Fundy_at_low_tide__Hopewell_Rocks__Hopewell_Cape__New_Brunswick.jpg.jpg'
-  ! commons download failed File:Hopewell Rocks (7617803908).jpg [Errno 2] No such file or directory: '/tmp/ed-cache/wm_Hopewell_Rocks__7617803908_.jpg.jpg'
-  ! commons search failed Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks 'query'
-  ! commons search failed Hopewell Rocks (7617803908) 'query'
+  ! commons download failed File:Hopewell Rocks (7617777878).jpg [Errno 2] No such file or directory: '/tmp/ed-cache/wm_Hopewell_Rocks__7617777878_.jpg.jpg'
   WIKI File:Hopewell Rocks (7617777878).jpg (CC BY 2.0)
   segment 1/8 [title] 5.4s
   segment 2/8 [map] 6.8s
@@ -11,14 +9,15 @@
   - skip File:Halls Harbour low tide view.JPG: looks like a chart/blank
   WIKI File:Halls Harbour low tide.JPG (Public domain)
   segment 4/8 [image] 9.6s
-  ! commons search failed Sediment-stained Bay of Fundy (MODIS 2024-06-18) 'query'
-  ! commons search failed Bay of Fundy (MODIS 2025-10-12) 'query'
-  ! no usable NASA image for 'Bay of Fundy MODIS'
+  WIKI File:Bay of Fundy (MODIS 2025-10-12).jpg (Public domain)
   segment 5/8 [image] 8.1s
   segment 6/8 [card] 13.8s
   - skip File:Tidal bore wave having just passed - geograph.org.uk - 1735611.jpg: license 'CC BY-SA 2.0'
   WIKI File:Surfing the Tidal Bore.jpg (CC BY 2.0)
   segment 7/8 [image] 6.6s
-  WIKI File:Hopewell Rocks (7617785390).jpg (CC BY 2.0)
+  ! commons search failed Hopewell Rocks (7617785390) 'query'
+  - skip File:Hopewell Rocks (4340798921).jpg: looks like a chart/blank
+  ! commons search failed Hopewell Rocks New Brunswick 'query'
+  ! no usable NASA image for 'Hopewell Rocks New Brunswick'
   segment 8/8 [end] 5.8s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s055.mp4 (20.4 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s055.mp4 (19.4 MB)
