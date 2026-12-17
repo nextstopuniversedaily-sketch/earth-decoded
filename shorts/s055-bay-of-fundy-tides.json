@@ -23,14 +23,14 @@
  ],
  "thumbnail": {
   "files": [
-   "Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg",
-   "Hopewell Rocks (7617803908).jpg"
+   "Hopewell Rocks (7617777878).jpg"
   ],
   "commons": [
-   "Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks",
-   "Hopewell Rocks (7617803908)",
    "Hopewell Rocks (7617777878)",
-   "Hopewell Rocks New Brunswick"
+   "Hopewell Rocks (7617803908)",
+   "Hopewell Rocks (4338765335)",
+   "Hopewell Rocks New Brunswick",
+   "Hopewell Rocks"
   ],
   "query": "Hopewell Rocks",
   "white": "THE OCEAN",
@@ -108,8 +108,12 @@
    "visual": {
     "type": "image",
     "commons": [
-     "Sediment-stained Bay of Fundy (MODIS 2024-06-18)",
-     "Bay of Fundy (MODIS 2025-10-12)"
+     "Bay of Fundy (MODIS 2025-10-12)",
+     "Bay of Fundy MODIS",
+     "Bay of Fundy Canada ASTER",
+     "ISS047-E-53943 Bay of Fundy",
+     "Cape Split Provincial Park Nova Scotia",
+     "Minas Basin"
     ],
     "query": "Bay of Fundy MODIS"
    },

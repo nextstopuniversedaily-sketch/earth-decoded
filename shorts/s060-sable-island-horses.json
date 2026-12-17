@@ -23,17 +23,18 @@
  ],
  "thumbnail": {
   "files": [
-   "NAAMES Sable Island (36031998560).jpg"
+   "SableHorses.jpg"
   ],
   "commons": [
-   "NAAMES Sable Island"
+   "SableHorses",
+   "Sable Island Horses"
   ],
   "query": "Sable Island",
   "white": "NO TOWN",
   "accent": "500 HORSES",
   "badge": "350+ SHIPWRECKS",
   "focus": [
-   0.5,
+   0.35,
    0.5
   ]
  },
@@ -89,8 +90,8 @@
    "visual": {
     "type": "image",
     "commons": [
-     "Sable Island Horses",
-     "Sable Island Ponies after being unloaded from Steamer"
+     "Sable Island Ponies after being unloaded from Steamer",
+     "Sable Island Horses"
     ],
     "query": "Sable Island ponies Halifax"
    },
@@ -140,8 +141,9 @@
    "visual": {
     "type": "end",
     "commons": [
-     "Sable Island Sentinel-2",
-     "Sable-NASA Geocover 2000"
+     "NAAMES Sable Island (36031998560)",
+     "NAAMES Sable Island",
+     "Sable Island"
     ],
     "query": "Sable Island",
     "big": "ONE NIGHT HERE?"
