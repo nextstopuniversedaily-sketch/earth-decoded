@@ -1,0 +1,17 @@
+[0;93m2026-12-17 22:30:26.028546902 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 56: The Border Library
+  audio 64.4s
+  WIKI File:HaskellFreeLibraryandOperaHouse.JPG (CC0)
+  segment 1/7 [title] 5.8s
+  segment 2/7 [map] 9.3s
+  segment 3/7 [card] 11.6s
+  - skip File:Haskell Free Library On US-Canadian Border.JPG: looks like a chart/blank
+  - skip File:The Haskell Free Library and Opera House in Derby Line, Vermont and Stanstead, Quebec.jpg: license 'CC BY-SA 4.0'
+  WIKI File:USBP Operations Swanton Sector (54774263784).jpg (Public domain)
+  segment 4/7 [image] 7.5s
+  segment 5/7 [card] 11.3s
+  WIKI File:Stanstead Quebec ViewAcrossBorder.JPG (CC0)
+  segment 6/7 [image] 13.6s
+  WIKI File:Derby Line VT 11-01-25.jpg (CC BY 4.0)
+  segment 7/7 [end] 5.2s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s056.mp4 (20.1 MB)

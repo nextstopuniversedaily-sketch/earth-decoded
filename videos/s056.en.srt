@@ -1,0 +1,108 @@
+1
+00:00:00,000 --> 00:00:02,413
+Why does the border between the United
+
+2
+00:00:02,413 --> 00:00:04,953
+States and Canada run right through this
+
+3
+00:00:04,953 --> 00:00:05,461
+library?
+
+4
+00:00:05,811 --> 00:00:08,449
+This is the Haskell Free Library and
+
+5
+00:00:08,449 --> 00:00:10,867
+Opera House. One side is in Derby
+
+6
+00:00:10,867 --> 00:00:13,431
+Line, Vermont. The other side is in
+
+7
+00:00:13,431 --> 00:00:14,750
+Stanstead, Quebec.
+
+8
+00:00:15,100 --> 00:00:18,142
+It was no accident. Martha Haskell, a
+
+9
+00:00:18,142 --> 00:00:21,678
+Canadian who had married an American, built
+
+10
+00:00:21,678 --> 00:00:23,651
+it on the line as a gift
+
+11
+00:00:23,651 --> 00:00:26,364
+to both towns. It opened in 1904.
+
+12
+00:00:26,714 --> 00:00:29,110
+Inside, a line across the floor marks
+
+13
+00:00:29,110 --> 00:00:31,248
+the border. Step over it, and you
+
+14
+00:00:31,248 --> 00:00:33,903
+change countries between the bookshelves.
+
+15
+00:00:34,253 --> 00:00:37,007
+Upstairs it gets stranger. The stage is
+
+16
+00:00:37,007 --> 00:00:39,549
+in Canada, but the border runs under
+
+17
+00:00:39,549 --> 00:00:41,949
+the seats. So part of the audience
+
+18
+00:00:41,949 --> 00:00:44,703
+watches a Canadian show from the United
+
+19
+00:00:44,703 --> 00:00:45,197
+States.
+
+20
+00:00:45,547 --> 00:00:49,091
+For over a century, Canadians simply walked
+
+21
+00:00:49,091 --> 00:00:51,894
+around to the front door, which is
+
+22
+00:00:51,894 --> 00:00:54,613
+in Vermont. In 2025, the US ended
+
+23
+00:00:54,613 --> 00:00:57,333
+that. So the library made its own
+
+24
+00:00:57,333 --> 00:00:58,817
+Canadian entrance.
+
+25
+00:00:59,167 --> 00:01:00,882
+Would you read a book with one
+
+26
+00:01:00,882 --> 00:01:02,711
+foot in each country? Tell me in
+
+27
+00:01:02,711 --> 00:01:03,455
+the comments.
+

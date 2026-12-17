@@ -2075,7 +2075,33 @@ Dos veces al día, la bahía de Fundy, entre Nueva Escocia y Nuevo Brunswick, vi
 ## 64. Sun Jan 17, 12:00 PM · Short
 **Why Does the US-Canada Border Run Through This Library? 🇺🇸🇨🇦📚🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s056.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s056.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s056.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s056.es.srt)
+
+**Title** (copy):
+```text
+Why Does the US-Canada Border Run Through This Library? 🇺🇸🇨🇦📚🤯 #shorts
+```
+**Description** (copy):
+```text
+The Haskell Free Library and Opera House stands in Derby Line, Vermont AND Stanstead, Quebec. A line on the floor marks the US-Canada border. It opened in 1904, and in 2025 the rules for walking in changed.
+#Haskell #Vermont #Quebec #USCanadaBorder #Borders #Canada #USA #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+haskell free library, us canada border, derby line vermont, stanstead quebec, strange borders, opera house, canada, vermont, border facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué la frontera EE. UU.-Canadá atraviesa esta biblioteca? 🇺🇸🇨🇦📚🤯 #shorts
+```
+```text
+La biblioteca y ópera Haskell está en Derby Line, Vermont, Y en Stanstead, Quebec. Una línea en el piso marca la frontera entre Estados Unidos y Canadá. Abrió en 1904, y en 2025 cambiaron las reglas para entrar.
+#Frontera #Canadá #EstadosUnidos #shorts
+```
+</details>
 
 ## 65. Mon Jan 18, 12:00 PM · Short
 **Why Did the US Give This Town to Mexico? 🇺🇸🇲🇽🤯 #shorts**

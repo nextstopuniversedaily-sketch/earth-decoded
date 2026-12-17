@@ -1,0 +1,96 @@
+1
+00:00:00,000 --> 00:00:02,946
+¿Por qué la frontera entre Estados Unidos
+
+2
+00:00:02,946 --> 00:00:05,461
+y Canadá atraviesa esta biblioteca?
+
+3
+00:00:05,811 --> 00:00:08,956
+Esta es la biblioteca y ópera Haskell.
+
+4
+00:00:08,956 --> 00:00:11,936
+Un lado está en Derby Line, Vermont.
+
+5
+00:00:11,936 --> 00:00:14,750
+El otro está en Stanstead, Quebec.
+
+6
+00:00:15,100 --> 00:00:17,952
+No fue un accidente. Martha Haskell, una
+
+7
+00:00:17,952 --> 00:00:21,730
+canadiense casada con un estadounidense, la construyó
+
+8
+00:00:21,730 --> 00:00:24,154
+sobre la línea como un regalo para
+
+9
+00:00:24,154 --> 00:00:26,364
+los dos pueblos. Abrió en 1904.
+
+10
+00:00:26,714 --> 00:00:29,335
+Adentro, una línea en el piso marca
+
+11
+00:00:29,335 --> 00:00:31,881
+la frontera. Das un paso y cambias
+
+12
+00:00:31,881 --> 00:00:33,903
+de país entre los libreros.
+
+13
+00:00:34,253 --> 00:00:36,939
+Arriba es todavía más raro. El escenario
+
+14
+00:00:36,939 --> 00:00:39,423
+está en Canadá, pero la frontera pasa
+
+15
+00:00:39,423 --> 00:00:41,840
+bajo los asientos. Así que parte del
+
+16
+00:00:41,840 --> 00:00:44,727
+público ve un show canadiense desde Estados
+
+17
+00:00:44,727 --> 00:00:45,197
+Unidos.
+
+18
+00:00:45,547 --> 00:00:48,149
+Durante más de un siglo, los canadienses
+
+19
+00:00:48,149 --> 00:00:51,532
+simplemente caminaban hasta la puerta principal, que
+
+20
+00:00:51,532 --> 00:00:54,133
+está en Vermont. En 2025, Estados Unidos
+
+21
+00:00:54,133 --> 00:00:56,605
+terminó con eso. Así que la biblioteca
+
+22
+00:00:56,605 --> 00:00:58,817
+hizo su propia entrada canadiense.
+
+23
+00:00:59,167 --> 00:01:01,121
+¿Leerías un libro con un pie en
+
+24
+00:01:01,121 --> 00:01:03,455
+cada país? Dímelo en los comentarios.
+
