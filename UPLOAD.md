@@ -2041,7 +2041,68 @@ Por encima de los 8,000 metros en el Everest está la zona de la muerte, donde h
 ```
 </details>
 
-## 63. Sat Jan 23, 11:00 AM · Long video
+## 63. Sat Jan 16, 12:00 PM · Short
+**Why Does the Ocean Rise 5 Stories in This Canadian Bay? 🇨🇦🌊🤯 #shorts**
+
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s055.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s055.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s055.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s055.es.srt)
+
+**Title** (copy):
+```text
+Why Does the Ocean Rise 5 Stories in This Canadian Bay? 🇨🇦🌊🤯 #shorts
+```
+**Description** (copy):
+```text
+Twice a day, the Bay of Fundy between Nova Scotia and New Brunswick sees the highest tides on Earth: up to 16 meters (53 feet). The secret is the bay's funnel shape and a natural rhythm that matches the tide.
+#BayOfFundy #Canada #NovaScotia #NewBrunswick #Tides #HopewellRocks #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+bay of fundy, highest tides, canada, nova scotia, new brunswick, hopewell rocks, tides, tidal bore, geography facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué el mar sube 5 pisos en esta bahía de Canadá? 🇨🇦🌊🤯 #shorts
+```
+```text
+Dos veces al día, la bahía de Fundy, entre Nueva Escocia y Nuevo Brunswick, vive las mareas más altas de la Tierra: hasta 16 metros. El secreto es su forma de embudo y un ritmo natural que coincide con la marea.
+#BahíaDeFundy #Canadá #Mareas #shorts
+```
+</details>
+
+## 64. Sun Jan 17, 12:00 PM · Short
+**Why Does the US-Canada Border Run Through This Library? 🇺🇸🇨🇦📚🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 65. Mon Jan 18, 12:00 PM · Short
+**Why Did the US Give This Town to Mexico? 🇺🇸🇲🇽🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 66. Tue Jan 19, 12:00 PM · Short
+**Why Does Oklahoma Have This Weird Panhandle? 🇺🇸🍳🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 67. Wed Jan 20, 12:00 PM · Short
+**Why Is This Part of Canada 30 Minutes Off From Everyone Else? 🇨🇦🕐🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 68. Thu Jan 21, 12:00 PM · Short
+**Why Is This Canadian Sandbar Full of Wild Horses? 🇨🇦🐎🤯 Sable Island #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 69. Fri Jan 22, 12:00 PM · Short
+**Why Was California's Biggest Lake Created by Accident? 🇺🇸🌊🤯 Salton Sea #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 70. Sat Jan 23, 11:00 AM · Long video
 **Why You'd Never Survive Oymyakon, the Coldest Town on Earth (-67°C)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-oymyakon.mp4)
@@ -2084,7 +2145,7 @@ En Oymyakón, Siberia, la temperatura en invierno baja seguido de -50°C y una v
 ```
 </details>
 
-## 64. Sat Jan 30, 11:00 AM · Long video
+## 71. Sat Jan 30, 11:00 AM · Long video
 **Why You'd Never Survive the Atacama, the Driest Desert on Earth**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-atacama.mp4)
@@ -2127,7 +2188,7 @@ El desierto de Atacama, en Chile, es el lugar no polar más seco de la Tierra. A
 ```
 </details>
 
-## 65. Sat Feb 6, 11:00 AM · Long video
+## 72. Sat Feb 6, 11:00 AM · Long video
 **Why You'd Never Survive Snake Island (Brazil's Forbidden Island)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-snake-island.mp4)
@@ -2169,7 +2230,7 @@ Frente a la costa de São Paulo está la Ilha da Queimada Grande, conocida como 
 ```
 </details>
 
-## 66. Sat Feb 13, 11:00 AM · Long video
+## 73. Sat Feb 13, 11:00 AM · Long video
 **Why You'd Never Survive Being Lost in the Amazon Rainforest**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-amazon-rainforest.mp4)
@@ -2214,7 +2275,7 @@ El Amazonas es la selva tropical más grande de la Tierra, con unos 390 mil mill
 ```
 </details>
 
-## 67. Sat Feb 20, 11:00 AM · Long video
+## 74. Sat Feb 20, 11:00 AM · Long video
 **Why You'd Never Survive Inside Chernobyl's Reactor 4**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-chernobyl.mp4)
@@ -2258,7 +2319,7 @@ El 26 de abril de 1986, el reactor 4 de la planta nuclear de Chernóbil explotó
 ```
 </details>
 
-## 68. Sat Feb 27, 11:00 AM · Long video
+## 75. Sat Feb 27, 11:00 AM · Long video
 **What If All the Ice on Earth Melted? (70 Meters of Sea Level Rise)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/what-if-all-ice-melted.mp4)
