@@ -2199,7 +2199,33 @@ Cuando es mediodía en Nueva York y Toronto, en St. John's es la 1:30. Terranova
 ## 68. Thu Jan 21, 12:00 PM · Short
 **Why Is This Canadian Sandbar Full of Wild Horses? 🇨🇦🐎🤯 Sable Island #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s060.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s060.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s060.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s060.es.srt)
+
+**Title** (copy):
+```text
+Why Is This Canadian Sandbar Full of Wild Horses? 🇨🇦🐎🤯 Sable Island #shorts
+```
+**Description** (copy):
+```text
+Sable Island is a thin crescent of sand in the Atlantic, 290 km from Halifax. It has no permanent town, around 500 wild horses, and more than 350 recorded shipwrecks.
+#SableIsland #Canada #NovaScotia #WildHorses #Shipwrecks #Atlantic #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+sable island, wild horses, nova scotia, canada, shipwrecks, graveyard of the atlantic, atlantic ocean, parks canada, strange islands, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué este banco de arena está lleno de caballos salvajes? 🇨🇦🐎🤯 #shorts
+```
+```text
+La isla Sable es una delgada media luna de arena en el Atlántico, a 290 km de Halifax. No tiene pueblos, pero sí unos 500 caballos salvajes y más de 350 naufragios registrados.
+#IslaSable #Canadá #CaballosSalvajes #shorts
+```
+</details>
 
 ## 69. Fri Jan 22, 12:00 PM · Short
 **Why Was California's Biggest Lake Created by Accident? 🇺🇸🌊🤯 Salton Sea #shorts**

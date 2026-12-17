@@ -1,0 +1,17 @@
+[0;93m2026-12-17 22:34:29.707330798 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 60: Sable Island
+  audio 68.4s
+  WIKI File:Sable Island Horses.jpg (CC BY 2.0)
+  segment 1/8 [title] 5.1s
+  segment 2/8 [map] 6.3s
+  segment 3/8 [card] 9.8s
+  WIKI File:Sable Island Ponies after being unloaded from Steamer, to be sold at Auction, Halifax, Nova Scotia, Canada, ca. 1902.jpg (Public domain)
+  segment 4/8 [image] 12.4s
+  WIKI File:The Wreck of the Atlantic, lithograph, Currier and Ives, 1873.jpg (Public domain)
+  segment 5/8 [image] 10.0s
+  segment 6/8 [card] 10.6s
+  WIKI File:Phoques gris (Halichoerus grypus) (Ifremer 00791-90313 - 51059).jpg (CC BY 4.0)
+  segment 7/8 [image] 9.9s
+  WIKI File:NAAMES Sable Island (36031998560).jpg (Public domain)
+  segment 8/8 [end] 4.3s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s060.mp4 (21.4 MB)
