@@ -2168,7 +2168,33 @@ Texas renunció a ella, Kansas no llegó hasta ahí y durante 40 años ningún e
 ## 67. Wed Jan 20, 12:00 PM · Short
 **Why Is This Part of Canada 30 Minutes Off From Everyone Else? 🇨🇦🕐🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s059.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s059.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s059.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s059.es.srt)
+
+**Title** (copy):
+```text
+Why Is This Part of Canada 30 Minutes Off From Everyone Else? 🇨🇦🕐🤯 #shorts
+```
+**Description** (copy):
+```text
+When it's noon in New York and Toronto, it's 1:30 in St. John's. Newfoundland set its own clock in 1935, when it was not yet part of Canada, and people refused to change it.
+#Newfoundland #Canada #StJohns #TimeZones #Geography #History #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+newfoundland, time zones, canada, st john's, half hour time zone, signal hill, cape spear, canadian history, geography facts, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué esta parte de Canadá tiene 30 minutos de diferencia? 🇨🇦🕐🤯 #shorts
+```
+```text
+Cuando es mediodía en Nueva York y Toronto, en St. John's es la 1:30. Terranova fijó su propio reloj en 1935, cuando todavía no era parte de Canadá, y la gente se negó a cambiarlo.
+#Terranova #Canadá #ZonasHorarias #shorts
+```
+</details>
 
 ## 68. Thu Jan 21, 12:00 PM · Short
 **Why Is This Canadian Sandbar Full of Wild Horses? 🇨🇦🐎🤯 Sable Island #shorts**

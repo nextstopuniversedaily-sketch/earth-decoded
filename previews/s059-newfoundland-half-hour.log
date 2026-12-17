@@ -1,0 +1,17 @@
+[0;93m2026-12-17 22:33:31.113799147 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 59: Newfoundland
+  audio 63.4s
+  WIKI File:Quidi Vidi (14261344715).jpg (CC BY 2.0)
+  segment 1/8 [title] 4.5s
+  segment 2/8 [map] 5.4s
+  segment 3/8 [card] 7.4s
+  WIKI File:CapeSpearNewfoundlandAndLabrador.JPG (CC BY 3.0)
+  segment 4/8 [image] 11.6s
+  segment 5/8 [card] 11.7s
+  WIKI File:Quidi Vidi (14074743619).jpg (CC BY 2.0)
+  segment 6/8 [image] 11.3s
+  WIKI File:Newfoundland (MODIS 2016-06-06).jpg (Public domain)
+  segment 7/8 [image] 6.6s
+  WIKI File:Quidi Vidi from Cuckhold's Cove Head.JPG (CC BY 3.0)
+  segment 8/8 [end] 4.8s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s059.mp4 (18.1 MB)
