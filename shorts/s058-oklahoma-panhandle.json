@@ -22,31 +22,18 @@
   "shorts"
  ],
  "thumbnail": {
-  "map": {
-   "type": "map",
-   "extent": [
-    -107.5,
-    -95,
-    31.5,
-    42
-   ],
-   "highlight": [
-    "United States of America"
-   ],
-   "highlight_box": [
-    -103,
-    -100,
-    36.5,
-    37
-   ]
-  },
-  "white": "NOBODY",
-  "accent": "WANTED THIS",
-  "badge": "NO STATE FOR 40 YEARS",
-  "badge_at": [
-   0.5,
-   0.74
+  "files": [
+   "Oklahoma Panhandle Road.jpg",
+   "Driving the Oklahoma panhandle.jpg"
   ],
+  "commons": [
+   "Oklahoma Panhandle Road",
+   "Highway 412 In The Oklahoma Panhandle"
+  ],
+  "query": "Oklahoma panhandle",
+  "white": "NO STATE",
+  "accent": "WANTED THIS",
+  "badge": "40 YEARS, NO OWNER",
   "focus": [
    0.5,
    0.5
@@ -72,10 +59,10 @@
    "visual": {
     "type": "map",
     "extent": [
-     -106,
-     -97,
-     33,
-     41
+     -113,
+     -89,
+     21,
+     50
     ],
     "highlight": [
      "United States of America"
@@ -182,8 +169,9 @@
    "visual": {
     "type": "end",
     "commons": [
-     "Oklahoma sunset",
-     "Oklahoma sunset"
+     "Highway 412 In The Oklahoma Panhandle",
+     "Driving the Oklahoma panhandle",
+     "Oklahoma panhandle"
     ],
     "query": "Oklahoma sunset",
     "big": "WEIRDEST STATE?"

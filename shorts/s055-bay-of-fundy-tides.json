@@ -27,7 +27,10 @@
    "Hopewell Rocks (7617803908).jpg"
   ],
   "commons": [
-   "Hopewell Rocks"
+   "Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks",
+   "Hopewell Rocks (7617803908)",
+   "Hopewell Rocks (7617777878)",
+   "Hopewell Rocks New Brunswick"
   ],
   "query": "Hopewell Rocks",
   "white": "THE OCEAN",
@@ -105,9 +108,8 @@
    "visual": {
     "type": "image",
     "commons": [
-     "Bay of Fundy (MODIS 2025-10-12)",
-     "Bay of Fundy, Canada (ASTER)",
-     "Bay of Fundy MODIS"
+     "Sediment-stained Bay of Fundy (MODIS 2024-06-18)",
+     "Bay of Fundy (MODIS 2025-10-12)"
     ],
     "query": "Bay of Fundy MODIS"
    },

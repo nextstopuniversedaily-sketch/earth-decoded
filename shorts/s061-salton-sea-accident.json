@@ -23,11 +23,11 @@
  ],
  "thumbnail": {
   "files": [
-   "Salton Sea, California (ASTER).jpg",
-   "ISS-40 Salton Sea.jpg"
+   "BombayBeach2008.jpg"
   ],
   "commons": [
-   "Salton Sea ASTER"
+   "BombayBeach2008",
+   "Bombay Beach California"
   ],
   "query": "Salton Sea ASTER",
   "white": "CALIFORNIA'S",
@@ -132,9 +132,9 @@
    "visual": {
     "type": "image",
     "commons": [
-     "Bombay boat (52606365075)",
-     "BombayBeach2008",
-     "Bombay Beach California"
+     "Salton Sea S2A 432 crop 10 (32588379932)",
+     "Salton Sea California ASTER",
+     "ISS-40 Salton Sea"
     ],
     "query": "Bombay Beach California"
    },
