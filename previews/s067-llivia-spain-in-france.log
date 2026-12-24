@@ -1,3 +1,4 @@
+[0;93m2026-12-24 23:33:36.013248109 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 67: Llívia
   audio 66.8s
   WIKI File:Panoramica de Llívia (1).jpg (CC BY 3.0)
@@ -8,21 +9,16 @@
   WIKI File:Panoramica de Llívia (2).jpg (CC BY 3.0)
   segment 4/8 [image] 7.3s
   segment 5/8 [card] 7.6s
-  ! commons search failed Llívia - Puigcerdà 'query'
-  ! commons search failed Llívia - Puigcerdà 'query'
-  ! commons search failed Llívia - Puigcerdà 'query'
-  - skip File:Terrassa sobre Cereja (Llívia).jpg: looks like a chart/blank
-  ! no usable NASA image for 'Llívia road'
-  segment 6/8 [image] 8.9s
-  ! commons search failed Farmacia Esteva (2) 'query'
-  ! commons search failed Farmacia Esteva (2) 'query'
-  ! commons search failed Farmaciaantigallivia 'query'
-  ! commons search failed Farmacia Esteva (4) 'query'
-  ! no usable NASA image for 'Llívia pharmacy'
-  segment 7/8 [image] 11.8s
-  ! commons search failed Terrassa sobre Cereja (Llívia) 'query'
-  - skip File:Terrassa sobre Cereja (Llívia).jpg: looks like a chart/blank
-  ! commons search failed Terrassa sobre Cereja (Llívia) 'query'
   WIKI File:Llívia - Puigcerdà.jpg (CC0)
+  segment 6/8 [image] 8.9s
+  WIKI File:Farmacia Esteva (2).jpg (CC BY 3.0)
+  segment 7/8 [image] 11.8s
+  - skip File:Terrassa sobre Cereja (Llívia).jpg: looks like a chart/blank
+  - skip File:Terrassa sobre Cereja (Llívia).jpg: looks like a chart/blank
+  ! commons search failed Terrassa sobre Cereja (Llívia) 'query'
+  - skip File:Terrassa sobre Cereja (Llívia).jpg: looks like a chart/blank
+  ! commons search failed Terrassa sobre Cereja (Llívia) 'query'
+  ! commons search failed Pont de Llívia - 1911 'query'
+  WIKI File:Pont de Llívia - 1911.jpg (Public domain)
   segment 8/8 [end] 5.0s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s067.mp4 (27.8 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s067.mp4 (26.6 MB)
