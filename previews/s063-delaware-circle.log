@@ -1,4 +1,3 @@
-[0;93m2026-12-24 22:56:04.430613806 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 63: Delaware
   audio 79.4s
   WIKI File:Del_Mem_Br.jpg (Public domain)
@@ -8,15 +7,18 @@
   segment 3/9 [image] 13.5s
   segment 4/9 [card] 11.3s
   ! commons search failed Delaware Bay Vinckeboons 14 'query'
-  ! commons search failed Delaware Bay Vinckeboons 'query'
-  NASA 'Delaware Bay' -> PIA02609: MISR Views Delaware Bay, Chesapeake Bay, and the Appalachian Mountains
+  WIKI File:Delaware Bay Vinckeboons 14.jpg (Public domain)
   segment 5/9 [image] 11.4s
-  WIKI File:Delaware Memorial Bridge & Delaware River, September 14th 2025.png (CC BY 4.0)
+  ! commons search failed Delaware Memorial Bridge & Delaware River, September 14th 2025 'query'
+  ! commons search failed Delaware River (2019) 'query'
+  ! commons search failed Pennsauken Creek New Jersey 2020 'query'
+  ! no usable NASA image for 'Delaware River'
   segment 6/9 [image] 10.6s
   segment 7/9 [card] 10.0s
   ! commons search failed Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851 'query'
-  WIKI File:Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851.jpg (Public domain)
+  ! commons search failed Washington Crossing the Delaware by Emanuel Leutze 'query'
+  ! no usable NASA image for 'Delaware River'
   segment 8/9 [image] 5.3s
   WIKI File:Wilmington,_Delaware,_USA.jpg (CC BY 4.0)
   segment 9/9 [end] 5.0s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s063.mp4 (24.6 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s063.mp4 (46.2 MB)
