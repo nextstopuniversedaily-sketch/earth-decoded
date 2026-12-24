@@ -25,18 +25,23 @@
  "thumbnail": {
   "map": {
    "extent": [
-    -75,
-    20,
-    -12,
-    56
+    -64,
+    -44,
+    -6,
+    10
    ],
    "highlight": [
     "France"
-   ]
+   ],
+   "marker": [
+    -53.1,
+    3.9
+   ],
+   "label": "FRANCE"
   },
-  "white": "THIS IS",
-  "accent": "ALL FRANCE?!",
-  "badge": "450-MILE BORDER WITH BRAZIL"
+  "white": "FRANCE",
+  "accent": "IN THE AMAZON?!",
+  "badge": "BORDERS BRAZIL"
  },
  "segments": [
   {
