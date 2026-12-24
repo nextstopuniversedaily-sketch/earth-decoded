@@ -1,0 +1,24 @@
+[0;93m2026-12-24 22:31:47.125647045 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 62: Detroit & Windsor
+  audio 65.4s
+  - skip File:Ambassador_Bridge_2025a.jpg: license 'CC BY-SA 4.0'
+  WIKI File:Detroit River looking upstream from near Fort Wayne, 2011.jpg (Public domain)
+  segment 1/8 [title] 2.5s
+  segment 2/8 [map] 10.0s
+  WIKI File:Windsor,_Ontario_(aerial_view).jpg (CC0)
+  segment 3/8 [image] 11.8s
+  - skip File:Ambassador_Bridge_2025a.jpg: license 'CC BY-SA 4.0'
+  - skip File:Ambassador Bridge from the Detroit River, Windsor, Ontario, 2025-07-27 03.jpg: license 'CC BY-SA 4.0'
+  - skip File:Ambassador Bridge from the Detroit River, Windsor, Ontario, 2025-07-27 05.jpg: license 'CC BY-SA 4.0'
+  - skip File:Detroit December 2025 14 (Ambassador Bridge).jpg: license 'CC BY-SA 4.0'
+  WIKI File:Belle Isle Bridge and Ambassador Bridge, against Detroit's Skyline, Detroit, Mich (72685).jpg (Public domain)
+  segment 4/8 [image] 11.1s
+  segment 5/8 [card] 6.0s
+  - skip File:Middle_Island_ONT_CA_2006.jpg: license 'CC BY-SA 3.0'
+  WIKI File:Boardwalk_in_Pelee.JPG (Public domain)
+  segment 6/8 [image] 7.1s
+  segment 7/8 [card] 10.9s
+  ! commons search failed Detroit River aerial 'query'
+  ! no usable NASA image for 'Detroit skyline night'
+  segment 8/8 [end] 5.9s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s062.mp4 (16.8 MB)

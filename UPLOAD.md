@@ -2301,7 +2301,68 @@ En Oymyakón, Siberia, la temperatura en invierno baja seguido de -50°C y una v
 ```
 </details>
 
-## 71. Sat Jan 30, 11:00 AM · Long video
+## 71. Sat Jan 23, 12:00 PM · Short
+**Why Is Canada SOUTH of Detroit? 🇺🇸🇨🇦🤯 #shorts**
+
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s062.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s062.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s062.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s062.es.srt)
+
+**Title** (copy):
+```text
+Why Is Canada SOUTH of Detroit? 🇺🇸🇨🇦🤯 #shorts
+```
+**Description** (copy):
+```text
+Stand in downtown Detroit, look south across the river... and you're looking at Canada. The Detroit River bends, putting Windsor, Ontario directly south of the Motor City. And Canada's southernmost point, Middle Island in Lake Erie, lies south of California's northern border.
+#Detroit #Windsor #Canada #USA #Michigan #Ontario #Borders #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+detroit, windsor ontario, canada south of detroit, detroit river, ambassador bridge, middle island, lake erie, us canada border, michigan, ontario, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué Canadá está al SUR de Detroit? 🇺🇸🇨🇦🤯 #shorts
+```
+```text
+Párate en el centro de Detroit, mira al sur del río... y verás Canadá. El río Detroit hace una curva que deja a Windsor, Ontario, justo al sur de la ciudad. Y el punto más al sur de Canadá, la isla Middle en el lago Erie, está más al sur que la frontera norte de California.
+#Detroit #Windsor #Canadá #Fronteras #shorts
+```
+</details>
+
+## 72. Sun Jan 24, 12:00 PM · Short
+**Why Does Delaware Have a ROUND Border? 🇺🇸⭕🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 73. Mon Jan 25, 12:00 PM · Short
+**Why Is France's Longest Border With BRAZIL? 🇫🇷🇧🇷🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 74. Tue Jan 26, 12:00 PM · Short
+**Why Does This Freshwater Lake Have SHARKS? 🇳🇮🦈🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 75. Wed Jan 27, 12:00 PM · Short
+**What's the Difference Between England, Great Britain and the UK? 🇬🇧🏴🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 76. Thu Jan 28, 12:00 PM · Short
+**Why Is This Spanish Town Completely Surrounded by France? 🇪🇸🇫🇷🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 77. Fri Jan 29, 12:00 PM · Short
+**Why Does Russia Own Land Between Poland and Lithuania? 🇷🇺🇵🇱🇱🇹🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 78. Sat Jan 30, 11:00 AM · Long video
 **Why You'd Never Survive the Atacama, the Driest Desert on Earth**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-atacama.mp4)
@@ -2344,7 +2405,7 @@ El desierto de Atacama, en Chile, es el lugar no polar más seco de la Tierra. A
 ```
 </details>
 
-## 72. Sat Feb 6, 11:00 AM · Long video
+## 79. Sat Feb 6, 11:00 AM · Long video
 **Why You'd Never Survive Snake Island (Brazil's Forbidden Island)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-snake-island.mp4)
@@ -2386,7 +2447,7 @@ Frente a la costa de São Paulo está la Ilha da Queimada Grande, conocida como 
 ```
 </details>
 
-## 73. Sat Feb 13, 11:00 AM · Long video
+## 80. Sat Feb 13, 11:00 AM · Long video
 **Why You'd Never Survive Being Lost in the Amazon Rainforest**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-amazon-rainforest.mp4)
@@ -2431,7 +2492,7 @@ El Amazonas es la selva tropical más grande de la Tierra, con unos 390 mil mill
 ```
 </details>
 
-## 74. Sat Feb 20, 11:00 AM · Long video
+## 81. Sat Feb 20, 11:00 AM · Long video
 **Why You'd Never Survive Inside Chernobyl's Reactor 4**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-chernobyl.mp4)
@@ -2475,7 +2536,7 @@ El 26 de abril de 1986, el reactor 4 de la planta nuclear de Chernóbil explotó
 ```
 </details>
 
-## 75. Sat Feb 27, 11:00 AM · Long video
+## 82. Sat Feb 27, 11:00 AM · Long video
 **What If All the Ice on Earth Melted? (70 Meters of Sea Level Rise)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/what-if-all-ice-melted.mp4)
