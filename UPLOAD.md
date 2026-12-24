@@ -2459,7 +2459,33 @@ Inglaterra es un país. Gran Bretaña es una isla con tres países: Inglaterra, 
 ## 76. Thu Jan 28, 12:00 PM · Short
 **Why Is This Spanish Town Completely Surrounded by France? 🇪🇸🇫🇷🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s067.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s067.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s067.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s067.es.srt)
+
+**Title** (copy):
+```text
+Why Is This Spanish Town Completely Surrounded by France? 🇪🇸🇫🇷🤯 #shorts
+```
+**Description** (copy):
+```text
+Llívia is part of Spain, but it's completely surrounded by France. In the 1659 Treaty of the Pyrenees, Spain gave France the villages of this valley. Llívia was a town, not a village, so it stayed Spanish. One word made an enclave that still exists.
+#Llivia #Spain #France #Pyrenees #Enclave #Borders #Europe #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+llivia, spain, france, enclave, treaty of the pyrenees, pyrenees, cerdanya, strange borders, europe, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué este pueblo español está rodeado por Francia? 🇪🇸🇫🇷🤯 #shorts
+```
+```text
+Llívia es parte de España, pero está rodeada por Francia. En el Tratado de los Pirineos de 1659, España le dio a Francia los pueblos de este valle. Llívia era una villa, no un pueblo, así que siguió siendo española. Una sola palabra creó un enclave que sigue existiendo.
+#Llívia #España #Francia #Pirineos #shorts
+```
+</details>
 
 ## 77. Fri Jan 29, 12:00 PM · Short
 **Why Does Russia Own Land Between Poland and Lithuania? 🇷🇺🇵🇱🇱🇹🤯 #shorts**
