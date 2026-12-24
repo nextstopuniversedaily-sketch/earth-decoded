@@ -81,13 +81,20 @@
    "es": "En 1707, Escocia se unió a Inglaterra, que ya incluía a Gales, y juntos se convirtieron en el Reino de Gran Bretaña.",
    "visual": {
     "type": "image",
+    "wiki": [
+     "Edinburgh Castle",
+     "Holyrood Palace",
+     "Stirling Castle"
+    ],
     "commons": [
      "Edinburgh Castle from Grass Market",
      "Edinburgh Castle from Grass Market",
      "Edinburgh Castle from Grass Market",
+     "Edinburgh Castle from Grass Market",
+     "EdinburghFromCastle",
      "EdinburghFromCastle"
     ],
-    "query": "British Isles"
+    "query": "Great Britain"
    },
    "headline": "1707: GREAT BRITAIN"
   },

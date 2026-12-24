@@ -83,10 +83,18 @@
    "es": "Hasta 1945, esto era Königsberg, una ciudad alemana de Prusia Oriental y el hogar del filósofo Immanuel Kant.",
    "visual": {
     "type": "image",
+    "wiki": [
+     "Königsberg",
+     "Königsberg Cathedral",
+     "Königsberg Castle"
+    ],
     "commons": [
      "Old cathedral of Kaliningrad in Russia",
+     "Old cathedral of Kaliningrad in Russia",
+     "Old cathedral of Kaliningrad in Russia",
      "Kaliningrad Königsberg Cathedral 2021-08 034",
-     "Kaliningrad cathedral.JPG"
+     "Kaliningrad Königsberg Cathedral 2021-08 034",
+     "Kaliningrad Königsberg Cathedral 2021-08 034"
     ],
     "query": "Kaliningrad"
    },
@@ -131,13 +139,18 @@
    "es": "¿Y por qué conservarlo? Tiene un puerto en el Báltico que no se congela en invierno, y es una base de la Flota del Báltico de Rusia.",
    "visual": {
     "type": "image",
+    "wiki": [
+     "Baltic Fleet",
+     "Vistula Lagoon"
+    ],
     "commons": [
      "Kaliningrad - Cathedral view from water",
      "Kaliningrad - Cathedral view from water",
      "Kaliningrad - Cathedral view from water",
-     "Curonian Spit - View from Muller Height"
+     "Kaliningrad - Cathedral view from water",
+     "Kaliningrad - Cathedral view from water"
     ],
-    "query": "Baltic Sea"
+    "query": "Kaliningrad"
    },
    "headline": "ICE-FREE PORT"
   },
@@ -146,12 +159,20 @@
    "es": "Y un dato extra: la región tiene cerca del 90 por ciento del ámbar del mundo.",
    "visual": {
     "type": "image",
+    "wiki": [
+     "Baltic amber",
+     "Kaliningrad Amber Museum",
+     "Yantarny"
+    ],
     "commons": [
      "Baltic beach sand containing amber",
+     "Baltic beach sand containing amber",
+     "Baltic beach sand containing amber",
+     "Baltic beach sand containing amber",
      "Baltic-amber-colours",
-     "Amber Baltic Międzyzdroje"
+     "Baltic-amber-colours"
     ],
-    "query": "Baltic Sea"
+    "query": "Kaliningrad"
    },
    "headline": "90% OF THE WORLD'S AMBER"
   },
