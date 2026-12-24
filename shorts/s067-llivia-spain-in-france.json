@@ -93,10 +93,10 @@
    "visual": {
     "type": "image",
     "commons": [
-     "Carrer amb església de Llívia al fons",
-     "Panoramica de Llívia (2)"
+     "Panoramica de Llívia (2)",
+     "Panoramica de Llívia"
     ],
-    "query": "Llívia church"
+    "query": "Pyrenees"
    },
    "headline": "A TOWN, NOT A VILLAGE"
   },
@@ -142,10 +142,11 @@
    "visual": {
     "type": "end",
     "commons": [
-     "Panoramica de Llívia (2)",
-     "Llívia granite"
+     "Terrassa sobre Cereja (Llívia)",
+     "Pont de Llívia - 1911",
+     "Carrer amb església de Llívia al fons"
     ],
-    "query": "Pyrenees Cerdanya",
+    "query": "Pyrenees",
     "big": "SPAIN OR FRANCE?"
    }
   }

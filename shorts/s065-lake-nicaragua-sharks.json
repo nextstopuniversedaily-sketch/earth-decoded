@@ -110,11 +110,11 @@
    "es": "¿Pero cómo llegaron ahí? En los años 60, unos investigadores los marcaron y encontraron la respuesta: el río San Juan, que une el lago con el mar Caribe.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "San Juan River (Nicaragua)",
-     "El Castillo, Nicaragua"
+    "commons": [
+     "ISS066-E-103300 - View of Nicaragua",
+     "ISS006-E-33030 - View of Nicaragua"
     ],
-    "query": "San Juan River Nicaragua"
+    "query": "Nicaragua"
    },
    "headline": "THE SECRET ROUTE"
   },
@@ -133,11 +133,12 @@
    "es": "La pesca intensa los ha vuelto raros hoy. Pero el lago sigue siendo salvaje, con más de 400 islas, entre ellas Ometepe, una isla formada por dos volcanes.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Ometepe",
-     "Concepción (volcano)"
+    "commons": [
+     "Ometepe from shore",
+     "Ometepe 02",
+     "Ometepe.jpg"
     ],
-    "query": "Ometepe volcano"
+    "query": "Ometepe"
    },
    "headline": "400+ ISLANDS"
   },
@@ -146,10 +147,12 @@
    "es": "¿Tú nadarías en el lago de Nicaragua? Dímelo en los comentarios.",
    "visual": {
     "type": "end",
-    "wiki": [
-     "Granada, Nicaragua"
+    "commons": [
+     "Lake Nicaragua (29049307641)",
+     "Ship (Rivas, Nicaragua) (29128272405)",
+     "Nicaraguasee09"
     ],
-    "query": "Lake Nicaragua sunset",
+    "query": "Lake Nicaragua",
     "big": "WOULD YOU SWIM?"
    }
   }

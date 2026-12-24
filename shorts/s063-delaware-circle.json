@@ -56,10 +56,10 @@
    "visual": {
     "type": "map",
     "extent": [
-     -76.6,
-     -74.6,
-     38.5,
-     40.3
+     -80.5,
+     -71.5,
+     36.5,
+     42.5
     ],
     "highlight": [
      "United States of America"
@@ -99,23 +99,23 @@
    "es": "En 1750 fijaron el centro exacto: la cúpula del viejo juzgado de New Castle. Esa pequeña torre todavía sostiene la frontera hoy.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "New Castle Court House Museum"
-    ],
     "commons": [
-     "New Castle Court House"
+     "Delaware Bay Vinckeboons 14",
+     "Delaware Bay Vinckeboons"
     ],
-    "query": "New Castle Delaware"
+    "query": "Delaware Bay"
    },
-   "headline": "THE CENTER POINT"
+   "headline": "FIXED IN 1750"
   },
   {
    "text": "And the circle reaches into the Delaware River. So Delaware owns the river almost all the way to New Jersey, right up to the low tide line on the other shore.",
    "es": "Y el círculo entra en el río Delaware. Así que Delaware es dueño del río casi hasta Nueva Jersey, justo hasta la línea de marea baja de la otra orilla.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Delaware River"
+    "commons": [
+     "Delaware Memorial Bridge & Delaware River, September 14th 2025",
+     "Delaware River (2019)",
+     "Pennsauken Creek New Jersey 2020"
     ],
     "query": "Delaware River"
    },
@@ -136,13 +136,11 @@
    "es": "Todo por un pueblo y un círculo trazado hace más de 300 años.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "New Castle, Delaware"
-    ],
     "commons": [
-     "New Castle Delaware historic district"
+     "Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851",
+     "Washington Crossing the Delaware by Emanuel Leutze"
     ],
-    "query": "New Castle Delaware"
+    "query": "Delaware River"
    },
    "headline": "300+ YEARS OLD"
   },

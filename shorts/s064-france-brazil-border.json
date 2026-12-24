@@ -77,13 +77,11 @@
    "es": "Esta es la Guayana Francesa. No es una colonia ni un país aparte. Es parte de Francia, como Normandía, así que está en la Unión Europea y paga con euros.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Cayenne"
-    ],
     "commons": [
-     "Cayenne French Guiana"
+     "Maroni boat island",
+     "Albina, dorp aan de Marowijne rivier, Bestanddeelnr 935-1324"
     ],
-    "query": "Cayenne"
+    "query": "French Guiana"
    },
    "headline": "PART OF FRANCE"
   },
@@ -146,9 +144,10 @@
    "visual": {
     "type": "end",
     "commons": [
-     "Kourou river mouth"
+     "Kourou river mouth",
+     "Kourou river"
     ],
-    "query": "French Guiana rainforest",
+    "query": "French Guiana",
     "big": "KNEW THIS?"
    }
   }

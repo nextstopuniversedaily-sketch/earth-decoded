@@ -84,10 +84,11 @@
    "visual": {
     "type": "image",
     "commons": [
+     "Old cathedral of Kaliningrad in Russia",
      "Kaliningrad Königsberg Cathedral 2021-08 034",
-     "Kaliningrad - Cathedral view from water"
+     "Kaliningrad cathedral.JPG"
     ],
-    "query": "Kaliningrad cathedral"
+    "query": "Kaliningrad"
    },
    "headline": "ONCE GERMAN"
   },
@@ -130,10 +131,11 @@
    "es": "¿Y por qué conservarlo? Tiene un puerto en el Báltico que no se congela en invierno, y es una base de la Flota del Báltico de Rusia.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Baltiysk"
+    "commons": [
+     "Kaliningrad - Cathedral view from water",
+     "Curonian Spit - View from Muller Height"
     ],
-    "query": "Baltiysk port"
+    "query": "Baltic Sea"
    },
    "headline": "ICE-FREE PORT"
   },
@@ -142,10 +144,12 @@
    "es": "Y un dato extra: la región tiene cerca del 90 por ciento del ámbar del mundo.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Amber"
+    "commons": [
+     "Baltic beach sand containing amber",
+     "Baltic-amber-colours",
+     "Amber Baltic Międzyzdroje"
     ],
-    "query": "amber"
+    "query": "Baltic Sea"
    },
    "headline": "90% OF THE WORLD'S AMBER"
   },
@@ -156,7 +160,7 @@
     "type": "end",
     "commons": [
      "Kaliningrad - Cathedral and Kant tomb",
-     "Old cathedral of Kaliningrad in Russia"
+     "Kaliningrad - Cathedral and cobblestones"
     ],
     "query": "Kaliningrad",
     "big": "SURPRISED?"

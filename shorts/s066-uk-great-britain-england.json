@@ -67,10 +67,11 @@
    "es": "Inglaterra es solo uno de ellos, el más grande. Su capital, Londres, también es la capital de todo el país.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Tower Bridge"
+    "commons": [
+     "Palace of Westminster London 2023 01",
+     "Palace of Westminster London 2023"
     ],
-    "query": "London Tower Bridge"
+    "query": "London"
    },
    "headline": "ENGLAND IS JUST ONE"
   },
@@ -79,10 +80,11 @@
    "es": "En 1707, Escocia se unió a Inglaterra, que ya incluía a Gales, y juntos se convirtieron en el Reino de Gran Bretaña.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Edinburgh Castle"
+    "commons": [
+     "Edinburgh Castle from Grass Market",
+     "EdinburghFromCastle"
     ],
-    "query": "Edinburgh Castle"
+    "query": "Edinburgh"
    },
    "headline": "1707: GREAT BRITAIN"
   },
@@ -123,10 +125,11 @@
    "es": "Entonces: Inglaterra es un país. Gran Bretaña es una isla. Y el Reino Unido es todo el reino: cuatro países bajo una sola bandera. Por eso Inglaterra y Escocia pueden mandar selecciones distintas al Mundial de futbol.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Giant's Causeway"
+    "commons": [
+     "Cardiff (19773637566)",
+     "Skyline of Quartermile, Edinburgh, in June 2024"
     ],
-    "query": "Giant's Causeway"
+    "query": "Cardiff"
    },
    "headline": "COUNTRY, ISLAND, KINGDOM"
   },
@@ -135,10 +138,11 @@
    "es": "¿Ya sabías la diferencia? Dímelo en los comentarios.",
    "visual": {
     "type": "end",
-    "wiki": [
-     "Conwy Castle"
+    "commons": [
+     "UK - London - Westminster - 06",
+     "Westminster Town Hall"
     ],
-    "query": "Wales castle",
+    "query": "London",
     "big": "KNEW IT?"
    }
   }
