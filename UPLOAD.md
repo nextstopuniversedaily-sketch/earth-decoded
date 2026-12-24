@@ -2397,7 +2397,33 @@ Ni España ni Alemania: la frontera terrestre más larga de Francia es con Brasi
 ## 74. Tue Jan 26, 12:00 PM · Short
 **Why Does This Freshwater Lake Have SHARKS? 🇳🇮🦈🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s065.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s065.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s065.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s065.es.srt)
+
+**Title** (copy):
+```text
+Why Does This Freshwater Lake Have SHARKS? 🇳🇮🦈🤯 #shorts
+```
+**Description** (copy):
+```text
+Lake Nicaragua, Central America's biggest freshwater lake, has sharks. Scientists once thought they were a unique trapped species. In 1961 they were identified as bull sharks, and tagging later showed they swim up the San Juan River from the Caribbean, jumping the rapids almost like salmon.
+#LakeNicaragua #Nicaragua #BullShark #Sharks #Lakes #CentralAmerica #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+lake nicaragua, bull shark, freshwater sharks, nicaragua, san juan river, ometepe, sharks in a lake, central america, weird lakes, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué este lago de agua dulce tiene TIBURONES? 🇳🇮🦈🤯 #shorts
+```
+```text
+El lago de Nicaragua, el lago de agua dulce más grande de Centroamérica, tiene tiburones. Se creía que eran una especie única atrapada. En 1961 se identificaron como tiburones toro, y luego se descubrió que suben por el río San Juan desde el Caribe, saltando los rápidos casi como salmones.
+#LagoDeNicaragua #Nicaragua #TiburónToro #shorts
+```
+</details>
 
 ## 75. Wed Jan 27, 12:00 PM · Short
 **What's the Difference Between England, Great Britain and the UK? 🇬🇧🏴🤯 #shorts**
