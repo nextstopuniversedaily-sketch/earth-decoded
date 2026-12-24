@@ -2490,7 +2490,33 @@ Llívia es parte de España, pero está rodeada por Francia. En el Tratado de lo
 ## 77. Fri Jan 29, 12:00 PM · Short
 **Why Does Russia Own Land Between Poland and Lithuania? 🇷🇺🇵🇱🇱🇹🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s068.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s068.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s068.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s068.es.srt)
+
+**Title** (copy):
+```text
+Why Does Russia Own Land Between Poland and Lithuania? 🇷🇺🇵🇱🇱🇹🤯 #shorts
+```
+**Description** (copy):
+```text
+Kaliningrad is part of Russia, but it doesn't touch the rest of Russia. Until 1945 it was Königsberg, a German city. The Potsdam Agreement gave it to the Soviet Union, and when the USSR broke up in 1991, it was left cut off on the Baltic Sea, with an ice-free port and about 90% of the world's amber.
+#Kaliningrad #Russia #Konigsberg #Poland #Lithuania #Baltic #Borders #History #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+kaliningrad, russia, exclave, konigsberg, poland, lithuania, baltic sea, potsdam, strange borders, history, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué Rusia tiene un territorio entre Polonia y Lituania? 🇷🇺🇵🇱🇱🇹🤯 #shorts
+```
+```text
+Kaliningrado es parte de Rusia, pero no toca el resto de Rusia. Hasta 1945 fue Königsberg, una ciudad alemana. El Acuerdo de Potsdam la entregó a la Unión Soviética, y cuando la URSS se desintegró en 1991, quedó aislada junto al mar Báltico, con un puerto libre de hielo y cerca del 90% del ámbar del mundo.
+#Kaliningrado #Rusia #Fronteras #shorts
+```
+</details>
 
 ## 78. Sat Jan 30, 11:00 AM · Long video
 **Why You'd Never Survive the Atacama, the Driest Desert on Earth**

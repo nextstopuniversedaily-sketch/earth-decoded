@@ -1,0 +1,23 @@
+[0;93m2026-12-24 22:42:01.904624877 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 68: Kaliningrad
+  audio 73.8s
+  segment 1/9 [title] 5.2s
+  segment 2/9 [map] 10.1s
+  ! commons search failed Kaliningrad Königsberg Cathedral 2021-08 034 'query'
+  ! commons search failed Kaliningrad - Cathedral view from water 'query'
+  ! no usable NASA image for 'Kaliningrad cathedral'
+  segment 3/9 [image] 9.4s
+  WIKI File:Attlee,_Truman_and_Stalin_at_Potsdam.jpg (Public domain)
+  segment 4/9 [image] 12.3s
+  WIKI File:Mirties_slėnis_nuo_Parnidžio_kopos.JPG (Public domain)
+  segment 5/9 [image] 12.5s
+  segment 6/9 [card] 7.2s
+  - skip File:BaltiyskPillau_05-2017_img07_aerial_photo.jpg: license 'FAL'
+  ! no usable NASA image for 'Baltiysk port'
+  segment 7/9 [image] 7.7s
+  - skip File:Amber2.jpg: license 'CC BY-SA 4.0'
+  NASA 'amber' -> NHQ202303270004: NASA Leadership Meets with Delegation from Israel
+  segment 8/9 [image] 4.8s
+  WIKI File:Kaliningrad - Cathedral and Kant tomb.jpg (CC BY 3.0)
+  segment 9/9 [end] 4.6s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s068.mp4 (20.4 MB)
