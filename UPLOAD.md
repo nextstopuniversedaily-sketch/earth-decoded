@@ -2428,7 +2428,33 @@ El lago de Nicaragua, el lago de agua dulce más grande de Centroamérica, tiene
 ## 75. Wed Jan 27, 12:00 PM · Short
 **What's the Difference Between England, Great Britain and the UK? 🇬🇧🏴🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s066.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s066.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s066.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s066.es.srt)
+
+**Title** (copy):
+```text
+What's the Difference Between England, Great Britain and the UK? 🇬🇧🏴🤯 #shorts
+```
+**Description** (copy):
+```text
+England is a country. Great Britain is an island with three countries on it: England, Scotland and Wales. And the United Kingdom is the whole kingdom: those three plus Northern Ireland. Here's how 1707, 1801 and 1922 built the map.
+#UK #GreatBritain #England #Scotland #Wales #NorthernIreland #Geography #History #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+uk vs great britain, england, great britain, united kingdom, scotland, wales, northern ireland, british isles, difference between, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Cuál es la diferencia entre Inglaterra, Gran Bretaña y el Reino Unido? 🇬🇧🤯 #shorts
+```
+```text
+Inglaterra es un país. Gran Bretaña es una isla con tres países: Inglaterra, Escocia y Gales. Y el Reino Unido es todo el reino: esos tres más Irlanda del Norte. Así se formó el mapa en 1707, 1801 y 1922.
+#ReinoUnido #GranBretaña #Inglaterra #shorts
+```
+</details>
 
 ## 76. Thu Jan 28, 12:00 PM · Short
 **Why Is This Spanish Town Completely Surrounded by France? 🇪🇸🇫🇷🤯 #shorts**
