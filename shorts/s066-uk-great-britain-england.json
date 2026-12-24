@@ -67,12 +67,20 @@
    "es": "Inglaterra es solo uno de ellos, el más grande. Su capital, Londres, también es la capital de todo el país.",
    "visual": {
     "type": "image",
+    "wiki": [
+     "Big Ben",
+     "Palace of Westminster",
+     "Buckingham Palace"
+    ],
     "commons": [
      "Palace of Westminster London 2023 01",
      "Palace of Westminster London 2023 01",
-     "Palace of Westminster London 2023"
+     "Palace of Westminster London 2023 01",
+     "Palace of Westminster London 2023 01",
+     "Palace of Westminster London 2023 01",
+     "Palace of Westminster London 2023 01"
     ],
-    "query": "British Isles"
+    "query": "Palace of Westminster"
    },
    "headline": "ENGLAND IS JUST ONE"
   },
@@ -140,7 +148,7 @@
      "Cardiff (19773637566)",
      "Cardiff (19773637566)"
     ],
-    "query": "British Isles"
+    "query": "Palace of Westminster"
    },
    "headline": "COUNTRY, ISLAND, KINGDOM"
   },
@@ -155,7 +163,7 @@
      "UK - London - Westminster - 06",
      "Skyline of Quartermile, Edinburgh, in June 2024"
     ],
-    "query": "British Isles",
+    "query": "Palace of Westminster",
     "big": "KNEW IT?"
    }
   }
