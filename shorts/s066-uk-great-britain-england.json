@@ -1,0 +1,146 @@
+{
+ "number": 66,
+ "publish": "2027-01-27 12:00",
+ "kicker": "THE DIFFERENCE",
+ "title": "UK vs Great Britain",
+ "subtitle": "Are they the same thing?",
+ "yt_title": "What's the Difference Between England, Great Britain and the UK? 🇬🇧🏴🤯 #shorts",
+ "yt_title_es": "¿Cuál es la diferencia entre Inglaterra, Gran Bretaña y el Reino Unido? 🇬🇧🤯 #shorts",
+ "description": "England is a country. Great Britain is an island with three countries on it: England, Scotland and Wales. And the United Kingdom is the whole kingdom: those three plus Northern Ireland. Here's how 1707, 1801 and 1922 built the map.\n#UK #GreatBritain #England #Scotland #Wales #NorthernIreland #Geography #History #EarthDecoded #shorts",
+ "description_es": "Inglaterra es un país. Gran Bretaña es una isla con tres países: Inglaterra, Escocia y Gales. Y el Reino Unido es todo el reino: esos tres más Irlanda del Norte. Así se formó el mapa en 1707, 1801 y 1922.\n#ReinoUnido #GranBretaña #Inglaterra #shorts",
+ "tags": [
+  "uk vs great britain",
+  "england",
+  "great britain",
+  "united kingdom",
+  "scotland",
+  "wales",
+  "northern ireland",
+  "british isles",
+  "difference between",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "map": {
+   "extent": [
+    -11,
+    3,
+    49.5,
+    59.5
+   ],
+   "highlight": [
+    "United Kingdom"
+   ]
+  },
+  "white": "NOT THE",
+  "accent": "SAME THING?!",
+  "badge": "ENGLAND IS NOT THE UK"
+ },
+ "segments": [
+  {
+   "text": "What's the difference between England, Great Britain, and the United Kingdom?",
+   "es": "¿Cuál es la diferencia entre Inglaterra, Gran Bretaña y el Reino Unido?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Big Ben"
+    ],
+    "query": "Big Ben"
+   }
+  },
+  {
+   "text": "Start with the land. Great Britain is an island, the biggest in the British Isles. On it are three countries: England, Scotland and Wales.",
+   "es": "Empecemos por la tierra. Gran Bretaña es una isla, la más grande de las islas británicas. En ella hay tres países: Inglaterra, Escocia y Gales.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Great Britain"
+    ],
+    "query": "Great Britain satellite"
+   },
+   "headline": "GREAT BRITAIN IS AN ISLAND"
+  },
+  {
+   "text": "England is just one of them, the biggest. Its capital, London, is also the capital of the whole country.",
+   "es": "Inglaterra es solo uno de ellos, el más grande. Su capital, Londres, también es la capital de todo el país.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Tower Bridge"
+    ],
+    "query": "London Tower Bridge"
+   },
+   "headline": "ENGLAND IS JUST ONE"
+  },
+  {
+   "text": "In 1707, Scotland joined England, which already included Wales, and together they became the Kingdom of Great Britain.",
+   "es": "En 1707, Escocia se unió a Inglaterra, que ya incluía a Gales, y juntos se convirtieron en el Reino de Gran Bretaña.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Edinburgh Castle"
+    ],
+    "query": "Edinburgh Castle"
+   },
+   "headline": "1707: GREAT BRITAIN"
+  },
+  {
+   "text": "Then, in 1801, Ireland joined too, and the name United Kingdom was born.",
+   "es": "Luego, en 1801, Irlanda también se unió, y nació el nombre de Reino Unido.",
+   "visual": {
+    "type": "card",
+    "big": "1801",
+    "label": "Ireland joins",
+    "sub": "the United Kingdom is born"
+   }
+  },
+  {
+   "text": "But in 1922, most of Ireland left. Only Northern Ireland stayed. So today's full name is the United Kingdom of Great Britain and Northern Ireland.",
+   "es": "Pero en 1922, la mayor parte de Irlanda se fue. Solo Irlanda del Norte se quedó. Por eso hoy el nombre completo es Reino Unido de Gran Bretaña e Irlanda del Norte.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -11,
+     3,
+     49.5,
+     59.5
+    ],
+    "highlight": [
+     "United Kingdom"
+    ],
+    "marker": [
+     -5.93,
+     54.6
+    ],
+    "label": "Northern Ireland"
+   },
+   "headline": "4 COUNTRIES, 1 KINGDOM"
+  },
+  {
+   "text": "So, England is a country. Great Britain is an island. And the UK is the whole kingdom: four countries under one flag. That's why England and Scotland can send separate teams to the soccer World Cup.",
+   "es": "Entonces: Inglaterra es un país. Gran Bretaña es una isla. Y el Reino Unido es todo el reino: cuatro países bajo una sola bandera. Por eso Inglaterra y Escocia pueden mandar selecciones distintas al Mundial de futbol.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Giant's Causeway"
+    ],
+    "query": "Giant's Causeway"
+   },
+   "headline": "COUNTRY, ISLAND, KINGDOM"
+  },
+  {
+   "text": "Did you already know the difference? Tell me in the comments.",
+   "es": "¿Ya sabías la diferencia? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "wiki": [
+     "Conwy Castle"
+    ],
+    "query": "Wales castle",
+    "big": "KNEW IT?"
+   }
+  }
+ ]
+}

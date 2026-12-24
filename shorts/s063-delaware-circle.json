@@ -1,0 +1,162 @@
+{
+ "number": 63,
+ "publish": "2027-01-24 12:00",
+ "kicker": "STATE SHAPES",
+ "title": "Delaware",
+ "subtitle": "Why is its border a circle?",
+ "yt_title": "Why Does Delaware Have a ROUND Border? 🇺🇸⭕🤯 #shorts",
+ "yt_title_es": "¿Por qué Delaware tiene una frontera REDONDA? 🇺🇸⭕🤯 #shorts",
+ "description": "Delaware's border with Pennsylvania is a curve: part of a circle 12 miles in radius, centered on the courthouse in New Castle. It goes back to 1681, when William Penn's land grant left out everything within 12 miles of the town. The circle even gives Delaware the river up to New Jersey's shore.\n#Delaware #Pennsylvania #NewJersey #StateBorders #WilliamPenn #USA #Geography #EarthDecoded #shorts",
+ "description_es": "La frontera de Delaware con Pensilvania es una curva: parte de un círculo de 19 km de radio, con centro en el juzgado de New Castle. Viene de 1681, cuando la concesión de William Penn excluyó todo lo que estaba a menos de 12 millas del pueblo. El círculo incluso le da a Delaware el río hasta la orilla de Nueva Jersey.\n#Delaware #Fronteras #EstadosUnidos #shorts",
+ "tags": [
+  "delaware",
+  "twelve mile circle",
+  "delaware border",
+  "pennsylvania",
+  "new castle delaware",
+  "william penn",
+  "delaware river",
+  "new jersey",
+  "state borders",
+  "us geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "wiki": [
+   "Delaware Memorial Bridge"
+  ],
+  "commons": [
+   "Delaware Memorial Bridge aerial"
+  ],
+  "query": "Delaware River bridge",
+  "white": "A CIRCLE",
+  "accent": "FOR A BORDER?!",
+  "badge": "12-MILE RADIUS",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why does Delaware have a round border?",
+   "es": "¿Por qué Delaware tiene una frontera redonda?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Delaware Memorial Bridge"
+    ],
+    "query": "Delaware Memorial Bridge"
+   }
+  },
+  {
+   "text": "Look at the top of Delaware. Most state lines out east are straight, but this one is a curve. It's part of a circle, 12 miles in radius.",
+   "es": "Mira la parte de arriba de Delaware. Casi todas las fronteras estatales del este son rectas, pero esta es una curva. Es parte de un círculo de 19 kilómetros de radio.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -76.6,
+     -74.6,
+     38.5,
+     40.3
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -75.566,
+     39.662
+    ],
+    "label": "New Castle"
+   },
+   "headline": "A CURVED STATE LINE"
+  },
+  {
+   "text": "In 1681, King Charles the Second gave William Penn a huge piece of land: Pennsylvania. But the deal left out everything within 12 miles of one town, New Castle.",
+   "es": "En 1681, el rey Carlos II le dio a William Penn un enorme territorio: Pensilvania. Pero el trato excluyó todo lo que estuviera a menos de 19 kilómetros de un pueblo, New Castle.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "William Penn"
+    ],
+    "query": "William Penn"
+   },
+   "headline": "WILLIAM PENN'S GRANT"
+  },
+  {
+   "text": "Why? New Castle belonged to the Duke of York, who had taken it from the Dutch. So surveyors drew a circle around it, first laid out in 1701.",
+   "es": "¿Por qué? New Castle pertenecía al duque de York, que se lo había quitado a los holandeses. Así que los topógrafos trazaron un círculo a su alrededor, por primera vez en 1701.",
+   "visual": {
+    "type": "card",
+    "big": "12 MILES",
+    "label": "around New Castle",
+    "sub": "first surveyed in 1701"
+   }
+  },
+  {
+   "text": "In 1750, they fixed the exact center: the cupola on top of New Castle's old courthouse. That little tower still anchors the border today.",
+   "es": "En 1750 fijaron el centro exacto: la cúpula del viejo juzgado de New Castle. Esa pequeña torre todavía sostiene la frontera hoy.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "New Castle Court House Museum"
+    ],
+    "commons": [
+     "New Castle Court House"
+    ],
+    "query": "New Castle Delaware"
+   },
+   "headline": "THE CENTER POINT"
+  },
+  {
+   "text": "And the circle reaches into the Delaware River. So Delaware owns the river almost all the way to New Jersey, right up to the low tide line on the other shore.",
+   "es": "Y el círculo entra en el río Delaware. Así que Delaware es dueño del río casi hasta Nueva Jersey, justo hasta la línea de marea baja de la otra orilla.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Delaware River"
+    ],
+    "query": "Delaware River"
+   },
+   "headline": "DELAWARE OWNS THE RIVER"
+  },
+  {
+   "text": "The two states have fought about it in the Supreme Court for over a century, most recently in 2008, when the court largely sided with Delaware.",
+   "es": "Los dos estados han peleado por eso en la Corte Suprema por más de un siglo; la última vez fue en 2008, y la corte le dio la razón en gran parte a Delaware.",
+   "visual": {
+    "type": "card",
+    "big": "2008",
+    "label": "Supreme Court case",
+    "sub": "Delaware mostly won"
+   }
+  },
+  {
+   "text": "All because of one town, and a circle drawn more than 300 years ago.",
+   "es": "Todo por un pueblo y un círculo trazado hace más de 300 años.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "New Castle, Delaware"
+    ],
+    "commons": [
+     "New Castle Delaware historic district"
+    ],
+    "query": "New Castle Delaware"
+   },
+   "headline": "300+ YEARS OLD"
+  },
+  {
+   "text": "Would you have drawn a circle or a straight line? Tell me in the comments.",
+   "es": "¿Tú habrías trazado un círculo o una línea recta? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "wiki": [
+     "Wilmington, Delaware"
+    ],
+    "query": "Delaware",
+    "big": "CIRCLE OR LINE?"
+   }
+  }
+ ]
+}

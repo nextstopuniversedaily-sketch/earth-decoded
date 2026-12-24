@@ -1,0 +1,155 @@
+{
+ "number": 62,
+ "publish": "2027-01-23 12:00",
+ "kicker": "BACKWARDS BORDER",
+ "title": "Detroit & Windsor",
+ "subtitle": "Why is Canada south of Detroit?",
+ "yt_title": "Why Is Canada SOUTH of Detroit? 🇺🇸🇨🇦🤯 #shorts",
+ "yt_title_es": "¿Por qué Canadá está al SUR de Detroit? 🇺🇸🇨🇦🤯 #shorts",
+ "description": "Stand in downtown Detroit, look south across the river... and you're looking at Canada. The Detroit River bends, putting Windsor, Ontario directly south of the Motor City. And Canada's southernmost point, Middle Island in Lake Erie, lies south of California's northern border.\n#Detroit #Windsor #Canada #USA #Michigan #Ontario #Borders #Geography #EarthDecoded #shorts",
+ "description_es": "Párate en el centro de Detroit, mira al sur del río... y verás Canadá. El río Detroit hace una curva que deja a Windsor, Ontario, justo al sur de la ciudad. Y el punto más al sur de Canadá, la isla Middle en el lago Erie, está más al sur que la frontera norte de California.\n#Detroit #Windsor #Canadá #Fronteras #shorts",
+ "tags": [
+  "detroit",
+  "windsor ontario",
+  "canada south of detroit",
+  "detroit river",
+  "ambassador bridge",
+  "middle island",
+  "lake erie",
+  "us canada border",
+  "michigan",
+  "ontario",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "wiki": [
+   "Ambassador Bridge"
+  ],
+  "commons": [
+   "Detroit River looking upstream from near Fort Wayne, 2011"
+  ],
+  "query": "Detroit skyline",
+  "white": "DRIVE SOUTH",
+  "accent": "TO CANADA?!",
+  "badge": "DETROIT TO WINDSOR",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why is Canada south of Detroit?",
+   "es": "¿Por qué Canadá está al sur de Detroit?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Detroit"
+    ],
+    "query": "Detroit skyline"
+   }
+  },
+  {
+   "text": "Almost all of Canada sits north of the United States. But stand in downtown Detroit, look south across the river, and you're looking at Canada.",
+   "es": "Casi todo Canadá está al norte de Estados Unidos. Pero si te paras en el centro de Detroit y miras al sur, al otro lado del río, estás viendo Canadá.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -84.4,
+     -81.6,
+     41.3,
+     43.2
+    ],
+    "highlight": [
+     "Canada"
+    ],
+    "marker": [
+     -83.03,
+     42.31
+    ],
+    "label": "Windsor"
+   },
+   "headline": "CANADA IS... SOUTH?"
+  },
+  {
+   "text": "That city is Windsor, Ontario. Here, the Detroit River doesn't run north to south. It bends east to west, so Windsor ends up directly south of the Motor City.",
+   "es": "Esa ciudad es Windsor, Ontario. Aquí, el río Detroit no corre de norte a sur. Hace una curva de este a oeste, y Windsor queda justo al sur de la Ciudad del Motor.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Windsor, Ontario"
+    ],
+    "commons": [
+     "Detroit River looking upstream from near Fort Wayne, 2011"
+    ],
+    "query": "Detroit River"
+   },
+   "headline": "WINDSOR, ONTARIO"
+  },
+  {
+   "text": "And the two cities are tightly linked. The Ambassador Bridge, opened in 1929, has carried more than a quarter of all trade between the two countries.",
+   "es": "Y las dos ciudades están muy conectadas. El puente Ambassador, inaugurado en 1929, ha llevado más de una cuarta parte de todo el comercio entre ambos países.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Ambassador Bridge"
+    ],
+    "commons": [
+     "Ambassador Bridge Detroit"
+    ],
+    "query": "Ambassador Bridge"
+   },
+   "headline": "OPENED IN 1929"
+  },
+  {
+   "text": "That's billions of dollars in cars, parts and goods, rolling over one single bridge.",
+   "es": "Son miles de millones de dólares en autos, piezas y mercancías, cruzando un solo puente.",
+   "visual": {
+    "type": "card",
+    "big": "25%+",
+    "label": "of US–Canada trade",
+    "sub": "over one bridge"
+   }
+  },
+  {
+   "text": "It gets stranger. Canada's southernmost point is a tiny island in Lake Erie called Middle Island.",
+   "es": "Y se pone más raro. El punto más al sur de Canadá es una pequeña isla del lago Erie llamada isla Middle.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Middle Island (Lake Erie)",
+     "Point Pelee National Park"
+    ],
+    "commons": [
+     "Point Pelee"
+    ],
+    "query": "Lake Erie"
+   },
+   "headline": "CANADA'S SOUTHERN TIP"
+  },
+  {
+   "text": "It sits at about 41.7 degrees north. That's farther south than California's entire northern border, which runs along 42 degrees.",
+   "es": "Está a unos 41.7 grados norte. Eso es más al sur que toda la frontera norte de California, que va sobre los 42 grados.",
+   "visual": {
+    "type": "card",
+    "big": "41.7°N",
+    "label": "Canada's southernmost point",
+    "sub": "California's north border: 42°N"
+   }
+  },
+  {
+   "text": "Did you know you could drive south from the US into Canada? Tell me in the comments.",
+   "es": "¿Sabías que puedes manejar hacia el sur de Estados Unidos y llegar a Canadá? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "commons": [
+     "Detroit River aerial"
+    ],
+    "query": "Detroit skyline night",
+    "big": "SOUTH TO CANADA?"
+   }
+  }
+ ]
+}

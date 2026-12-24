@@ -1,0 +1,153 @@
+{
+ "number": 67,
+ "publish": "2027-01-28 12:00",
+ "kicker": "TRAPPED TOWNS",
+ "title": "Llívia",
+ "subtitle": "A Spanish town surrounded by France",
+ "yt_title": "Why Is This Spanish Town Completely Surrounded by France? 🇪🇸🇫🇷🤯 #shorts",
+ "yt_title_es": "¿Por qué este pueblo español está rodeado por Francia? 🇪🇸🇫🇷🤯 #shorts",
+ "description": "Llívia is part of Spain, but it's completely surrounded by France. In the 1659 Treaty of the Pyrenees, Spain gave France the villages of this valley. Llívia was a town, not a village, so it stayed Spanish. One word made an enclave that still exists.\n#Llivia #Spain #France #Pyrenees #Enclave #Borders #Europe #Geography #EarthDecoded #shorts",
+ "description_es": "Llívia es parte de España, pero está rodeada por Francia. En el Tratado de los Pirineos de 1659, España le dio a Francia los pueblos de este valle. Llívia era una villa, no un pueblo, así que siguió siendo española. Una sola palabra creó un enclave que sigue existiendo.\n#Llívia #España #Francia #Pirineos #shorts",
+ "tags": [
+  "llivia",
+  "spain",
+  "france",
+  "enclave",
+  "treaty of the pyrenees",
+  "pyrenees",
+  "cerdanya",
+  "strange borders",
+  "europe",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Panoramica de Llívia (1).jpg"
+  ],
+  "commons": [
+   "Panoramica de Llívia (1)"
+  ],
+  "wiki": [
+   "Llívia"
+  ],
+  "query": "Llívia",
+  "white": "SPAIN",
+  "accent": "INSIDE FRANCE?!",
+  "badge": "SAVED BY ONE WORD",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why is this Spanish town completely surrounded by France?",
+   "es": "¿Por qué este pueblo español está completamente rodeado por Francia?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Llívia"
+    ],
+    "query": "Llívia"
+   }
+  },
+  {
+   "text": "This is Llívia, high in the Pyrenees mountains. It belongs to Spain, but on every side of it, you're in France.",
+   "es": "Esta es Llívia, en lo alto de los Pirineos. Pertenece a España, pero por todos lados está rodeada por Francia.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -2.5,
+     5.5,
+     40.5,
+     45.5
+    ],
+    "highlight": [
+     "Spain"
+    ],
+    "marker": [
+     1.98,
+     42.46
+    ],
+    "label": "Llívia"
+   },
+   "headline": "SPAIN... INSIDE FRANCE"
+  },
+  {
+   "text": "In 1659, Spain and France signed the Treaty of the Pyrenees, and Spain handed over the villages of this mountain valley, called the Cerdanya, to France. The new border cut the valley in two.",
+   "es": "En 1659, España y Francia firmaron el Tratado de los Pirineos, y España le entregó a Francia los pueblos de este valle de montaña, llamado la Cerdaña. La nueva frontera partió el valle en dos.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Treaty of the Pyrenees"
+    ],
+    "query": "Treaty of the Pyrenees"
+   },
+   "headline": "THE 1659 TREATY"
+  },
+  {
+   "text": "But Llívia wasn't a village. It was a town, an ancient one. So, by the treaty's own words, it stayed Spanish.",
+   "es": "Pero Llívia no era un pueblo. Era una villa, y muy antigua. Así que, según las propias palabras del tratado, siguió siendo española.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Carrer amb església de Llívia al fons",
+     "Panoramica de Llívia (2)"
+    ],
+    "query": "Llívia church"
+   },
+   "headline": "A TOWN, NOT A VILLAGE"
+  },
+  {
+   "text": "One word saved it. Today, a strip of France about one mile wide separates Llívia from the rest of Spain.",
+   "es": "Una palabra lo salvó. Hoy, una franja de Francia de unos 1.6 kilómetros de ancho separa a Llívia del resto de España.",
+   "visual": {
+    "type": "card",
+    "big": "1 MILE",
+    "label": "of France in between",
+    "sub": "Llívia to the rest of Spain"
+   }
+  },
+  {
+   "text": "For a long time, a special neutral road connected the two. Now, with open borders in Europe, you can just drive straight through.",
+   "es": "Durante mucho tiempo, una carretera neutral especial unía a los dos. Ahora, con las fronteras abiertas en Europa, simplemente puedes pasar en auto.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Llívia - Puigcerdà",
+     "Terrassa sobre Cereja (Llívia)"
+    ],
+    "query": "Llívia road"
+   },
+   "headline": "THE NEUTRAL ROAD"
+  },
+  {
+   "text": "About 1,500 people live there today, along with a centuries-old pharmacy that's now a museum. A little piece of Spain, with French neighbors all around.",
+   "es": "Hoy viven ahí unas 1,500 personas, junto a una farmacia de hace siglos que ahora es museo. Un pedacito de España, con vecinos franceses por todos lados.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Farmacia Esteva (2)",
+     "Farmaciaantigallivia"
+    ],
+    "query": "Llívia pharmacy"
+   },
+   "headline": "ABOUT 1,500 PEOPLE"
+  },
+  {
+   "text": "Should Llívia stay Spanish or join France? Tell me in the comments.",
+   "es": "¿Llívia debería seguir siendo española o unirse a Francia? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "commons": [
+     "Panoramica de Llívia (2)",
+     "Llívia granite"
+    ],
+    "query": "Pyrenees Cerdanya",
+    "big": "SPAIN OR FRANCE?"
+   }
+  }
+ ]
+}

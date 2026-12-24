@@ -1,0 +1,166 @@
+{
+ "number": 68,
+ "publish": "2027-01-29 12:00",
+ "kicker": "CUT-OFF LAND",
+ "title": "Kaliningrad",
+ "subtitle": "A piece of Russia between Poland and Lithuania",
+ "yt_title": "Why Does Russia Own Land Between Poland and Lithuania? 🇷🇺🇵🇱🇱🇹🤯 #shorts",
+ "yt_title_es": "¿Por qué Rusia tiene un territorio entre Polonia y Lituania? 🇷🇺🇵🇱🇱🇹🤯 #shorts",
+ "description": "Kaliningrad is part of Russia, but it doesn't touch the rest of Russia. Until 1945 it was Königsberg, a German city. The Potsdam Agreement gave it to the Soviet Union, and when the USSR broke up in 1991, it was left cut off on the Baltic Sea, with an ice-free port and about 90% of the world's amber.\n#Kaliningrad #Russia #Konigsberg #Poland #Lithuania #Baltic #Borders #History #Geography #EarthDecoded #shorts",
+ "description_es": "Kaliningrado es parte de Rusia, pero no toca el resto de Rusia. Hasta 1945 fue Königsberg, una ciudad alemana. El Acuerdo de Potsdam la entregó a la Unión Soviética, y cuando la URSS se desintegró en 1991, quedó aislada junto al mar Báltico, con un puerto libre de hielo y cerca del 90% del ámbar del mundo.\n#Kaliningrado #Rusia #Fronteras #shorts",
+ "tags": [
+  "kaliningrad",
+  "russia",
+  "exclave",
+  "konigsberg",
+  "poland",
+  "lithuania",
+  "baltic sea",
+  "potsdam",
+  "strange borders",
+  "history",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "map": {
+   "extent": [
+    10,
+    42,
+    47,
+    62
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "marker": [
+    20.5,
+    54.71
+   ],
+   "label": "Kaliningrad"
+  },
+  "white": "RUSSIA'S",
+  "accent": "LOST PIECE?!",
+  "badge": "CUT OFF SINCE 1991"
+ },
+ "segments": [
+  {
+   "text": "Why does Russia own a piece of land wedged between Poland and Lithuania?",
+   "es": "¿Por qué Rusia tiene un pedazo de tierra metido entre Polonia y Lituania?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Kaliningrad"
+    ],
+    "query": "Kaliningrad"
+   }
+  },
+  {
+   "text": "This is Kaliningrad. It's part of Russia, but it doesn't touch the rest of Russia at all. Poland is to the south, Lithuania to the north and east.",
+   "es": "Este es Kaliningrado. Es parte de Rusia, pero no toca para nada el resto de Rusia. Polonia está al sur, y Lituania al norte y al este.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     12,
+     32,
+     50,
+     58
+    ],
+    "highlight": [
+     "Russia"
+    ],
+    "marker": [
+     20.5,
+     54.71
+    ],
+    "label": "Kaliningrad"
+   },
+   "headline": "CUT OFF FROM RUSSIA"
+  },
+  {
+   "text": "Until 1945, this was Königsberg, a German city in East Prussia, and the home of the philosopher Immanuel Kant.",
+   "es": "Hasta 1945, esto era Königsberg, una ciudad alemana de Prusia Oriental y el hogar del filósofo Immanuel Kant.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Kaliningrad Königsberg Cathedral 2021-08 034",
+     "Kaliningrad - Cathedral view from water"
+    ],
+    "query": "Kaliningrad cathedral"
+   },
+   "headline": "ONCE GERMAN"
+  },
+  {
+   "text": "After World War Two, the Potsdam Agreement placed it under Soviet control. In 1946 it was renamed Kaliningrad, and its German population was expelled.",
+   "es": "Después de la Segunda Guerra Mundial, el Acuerdo de Potsdam la puso bajo control soviético. En 1946 se llamó Kaliningrado, y su población alemana fue expulsada.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Potsdam Conference"
+    ],
+    "query": "Potsdam Conference"
+   },
+   "headline": "1945: POTSDAM"
+  },
+  {
+   "text": "Back then, it didn't look strange. Lithuania was part of the Soviet Union too. But when the USSR broke up in 1991, Kaliningrad was suddenly cut off.",
+   "es": "En ese entonces no parecía raro. Lituania también era parte de la Unión Soviética. Pero cuando la URSS se desintegró en 1991, Kaliningrado quedó aislado de repente.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Curonian Spit"
+    ],
+    "query": "Curonian Spit"
+   },
+   "headline": "CUT OFF IN 1991"
+  },
+  {
+   "text": "Today, about one million people live there, in an area of about 5,800 square miles.",
+   "es": "Hoy viven ahí cerca de un millón de personas, en un área de unos 15,000 kilómetros cuadrados.",
+   "visual": {
+    "type": "card",
+    "big": "1 MILLION",
+    "label": "people live here",
+    "sub": "about 5,800 sq miles"
+   }
+  },
+  {
+   "text": "So why keep it? It has a Baltic port that stays free of ice in winter, and it's a base for Russia's Baltic Fleet.",
+   "es": "¿Y por qué conservarlo? Tiene un puerto en el Báltico que no se congela en invierno, y es una base de la Flota del Báltico de Rusia.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Baltiysk"
+    ],
+    "query": "Baltiysk port"
+   },
+   "headline": "ICE-FREE PORT"
+  },
+  {
+   "text": "And a bonus: the region holds about 90 percent of the world's amber.",
+   "es": "Y un dato extra: la región tiene cerca del 90 por ciento del ámbar del mundo.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Amber"
+    ],
+    "query": "amber"
+   },
+   "headline": "90% OF THE WORLD'S AMBER"
+  },
+  {
+   "text": "Did you know this piece of Russia existed? Tell me in the comments.",
+   "es": "¿Sabías que existía este pedazo de Rusia? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "commons": [
+     "Kaliningrad - Cathedral and Kant tomb",
+     "Old cathedral of Kaliningrad in Russia"
+    ],
+    "query": "Kaliningrad",
+    "big": "SURPRISED?"
+   }
+  }
+ ]
+}

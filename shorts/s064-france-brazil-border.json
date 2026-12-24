@@ -1,0 +1,156 @@
+{
+ "number": 64,
+ "publish": "2027-01-25 12:00",
+ "kicker": "STRANGE BORDERS",
+ "title": "France & Brazil",
+ "subtitle": "France's longest border is in South America",
+ "yt_title": "Why Is France's Longest Border With BRAZIL? 🇫🇷🇧🇷🤯 #shorts",
+ "yt_title_es": "¿Por qué la frontera más larga de Francia es con BRASIL? 🇫🇷🇧🇷🤯 #shorts",
+ "description": "Not Spain, not Germany: France's longest land border is with Brazil, about 450 miles through the Amazon. French Guiana isn't a colony; it's a full part of France, inside the EU and using the euro. And Europe launches its rockets from there.\n#France #Brazil #FrenchGuiana #Borders #SouthAmerica #Kourou #Geography #EarthDecoded #shorts",
+ "description_es": "Ni España ni Alemania: la frontera terrestre más larga de Francia es con Brasil, unos 730 km por la Amazonía. La Guayana Francesa no es una colonia: es parte de Francia, dentro de la Unión Europea y con el euro. Y Europa lanza sus cohetes desde ahí.\n#Francia #Brasil #GuayanaFrancesa #Fronteras #shorts",
+ "tags": [
+  "france",
+  "brazil",
+  "french guiana",
+  "france brazil border",
+  "oyapock",
+  "kourou",
+  "guiana space centre",
+  "borders",
+  "south america",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "map": {
+   "extent": [
+    -75,
+    20,
+    -12,
+    56
+   ],
+   "highlight": [
+    "France"
+   ]
+  },
+  "white": "THIS IS",
+  "accent": "ALL FRANCE?!",
+  "badge": "450-MILE BORDER WITH BRAZIL"
+ },
+ "segments": [
+  {
+   "text": "Why is France's longest border with Brazil?",
+   "es": "¿Por qué la frontera más larga de Francia es con Brasil?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Guiana Space Centre"
+    ],
+    "query": "Guiana Space Centre"
+   }
+  },
+  {
+   "text": "Not Spain. Not Germany. France's longest land border is in South America, deep in the rainforest, next to Brazil.",
+   "es": "Ni España. Ni Alemania. La frontera terrestre más larga de Francia está en Sudamérica, en plena selva, junto a Brasil.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -62,
+     -46,
+     -2,
+     9
+    ],
+    "highlight": [
+     "France"
+    ],
+    "marker": [
+     -53.1,
+     3.9
+    ],
+    "label": "French Guiana"
+   },
+   "headline": "FRANCE IN SOUTH AMERICA"
+  },
+  {
+   "text": "This is French Guiana. It isn't a colony or a separate country. It's a full part of France, like Normandy, so it's in the European Union and pays with the euro.",
+   "es": "Esta es la Guayana Francesa. No es una colonia ni un país aparte. Es parte de Francia, como Normandía, así que está en la Unión Europea y paga con euros.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Cayenne"
+    ],
+    "commons": [
+     "Cayenne French Guiana"
+    ],
+    "query": "Cayenne"
+   },
+   "headline": "PART OF FRANCE"
+  },
+  {
+   "text": "The border with Brazil runs about 450 miles. France's border with Spain, its second longest, is about 390.",
+   "es": "La frontera con Brasil mide unos 730 kilómetros. La frontera con España, la segunda más larga de Francia, mide unos 620.",
+   "visual": {
+    "type": "card",
+    "big": "450 MILES",
+    "label": "France–Brazil border",
+    "sub": "France–Spain: about 390"
+   }
+  },
+  {
+   "text": "The line was fought over for centuries. In 1900, a Swiss arbitration finally sided with Brazil and set the border on the Oyapock River.",
+   "es": "Esa línea se disputó durante siglos. En 1900, un arbitraje en Suiza le dio la razón a Brasil y fijó la frontera en el río Oyapock.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Oyapock"
+    ],
+    "commons": [
+     "Oyapock river"
+    ],
+    "query": "Oyapock River"
+   },
+   "headline": "SETTLED IN 1900"
+  },
+  {
+   "text": "Today, just one bridge crosses it, linking the French town of Saint-Georges with Oiapoque in Brazil.",
+   "es": "Hoy, un solo puente la cruza, y une el pueblo francés de Saint-Georges con Oiapoque, en Brasil.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Oyapock River Bridge"
+    ],
+    "commons": [
+     "Ponte Binacional Franco-Brasileira"
+    ],
+    "query": "Oyapock bridge"
+   },
+   "headline": "ONE BRIDGE"
+  },
+  {
+   "text": "And French Guiana matters. Europe launches its big rockets from Kourou, close to the equator, where Earth's spin gives every rocket an extra push.",
+   "es": "Y la Guayana Francesa importa. Europa lanza sus grandes cohetes desde Kurú, cerca del ecuador, donde el giro de la Tierra le da a cada cohete un empujón extra.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Ariane 5",
+     "Guiana Space Centre"
+    ],
+    "query": "Ariane launch Kourou"
+   },
+   "headline": "EUROPE'S SPACEPORT"
+  },
+  {
+   "text": "Did you know France borders Brazil? Tell me in the comments.",
+   "es": "¿Sabías que Francia tiene frontera con Brasil? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "commons": [
+     "Kourou river mouth"
+    ],
+    "query": "French Guiana rainforest",
+    "big": "KNEW THIS?"
+   }
+  }
+ ]
+}

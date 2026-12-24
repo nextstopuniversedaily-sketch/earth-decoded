@@ -1,0 +1,157 @@
+{
+ "number": 65,
+ "publish": "2027-01-26 12:00",
+ "kicker": "WEIRD LAKES",
+ "title": "Lake Nicaragua",
+ "subtitle": "A freshwater lake with sharks",
+ "yt_title": "Why Does This Freshwater Lake Have SHARKS? 🇳🇮🦈🤯 #shorts",
+ "yt_title_es": "¿Por qué este lago de agua dulce tiene TIBURONES? 🇳🇮🦈🤯 #shorts",
+ "description": "Lake Nicaragua, Central America's biggest freshwater lake, has sharks. Scientists once thought they were a unique trapped species. In 1961 they were identified as bull sharks, and tagging later showed they swim up the San Juan River from the Caribbean, jumping the rapids almost like salmon.\n#LakeNicaragua #Nicaragua #BullShark #Sharks #Lakes #CentralAmerica #Geography #EarthDecoded #shorts",
+ "description_es": "El lago de Nicaragua, el lago de agua dulce más grande de Centroamérica, tiene tiburones. Se creía que eran una especie única atrapada. En 1961 se identificaron como tiburones toro, y luego se descubrió que suben por el río San Juan desde el Caribe, saltando los rápidos casi como salmones.\n#LagoDeNicaragua #Nicaragua #TiburónToro #shorts",
+ "tags": [
+  "lake nicaragua",
+  "bull shark",
+  "freshwater sharks",
+  "nicaragua",
+  "san juan river",
+  "ometepe",
+  "sharks in a lake",
+  "central america",
+  "weird lakes",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "wiki": [
+   "Ometepe"
+  ],
+  "commons": [
+   "Ometepe Concepcion volcano"
+  ],
+  "query": "Ometepe",
+  "white": "SHARKS IN",
+  "accent": "THIS LAKE?!",
+  "badge": "FRESH WATER",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why does a freshwater lake in Central America have sharks?",
+   "es": "¿Por qué un lago de agua dulce en Centroamérica tiene tiburones?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Lake Nicaragua"
+    ],
+    "query": "Lake Nicaragua"
+   }
+  },
+  {
+   "text": "This is Lake Nicaragua, the biggest freshwater lake in Central America, about 3,200 square miles.",
+   "es": "Este es el lago de Nicaragua, el lago de agua dulce más grande de Centroamérica, con unos 8,300 kilómetros cuadrados.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -88,
+     -82,
+     9,
+     15.2
+    ],
+    "highlight": [
+     "Nicaragua"
+    ],
+    "marker": [
+     -85.4,
+     11.6
+    ],
+    "label": "Lake Nicaragua",
+    "line": [
+     [
+      -84.75,
+      11.1
+     ],
+     [
+      -83.7,
+      10.93
+     ]
+    ],
+    "line_label": "San Juan River"
+   },
+   "headline": "CENTRAL AMERICA'S BIGGEST LAKE"
+  },
+  {
+   "text": "For years, fishermen reported sharks in it. Scientists thought they were a unique species, trapped in the lake.",
+   "es": "Durante años, los pescadores dijeron que había tiburones en él. Los científicos pensaban que eran una especie única, atrapada en el lago.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Bull shark"
+    ],
+    "query": "bull shark"
+   },
+   "headline": "SHARKS IN FRESH WATER"
+  },
+  {
+   "text": "Then, in 1961, they were identified as bull sharks, one of the few sharks that can live in fresh water.",
+   "es": "Luego, en 1961, se identificaron como tiburones toro, uno de los pocos tiburones que pueden vivir en agua dulce.",
+   "visual": {
+    "type": "card",
+    "big": "1961",
+    "label": "mystery solved",
+    "sub": "they're bull sharks"
+   }
+  },
+  {
+   "text": "But how did they get there? In the 1960s, researchers tagged them and found the answer: the San Juan River, which links the lake to the Caribbean Sea.",
+   "es": "¿Pero cómo llegaron ahí? En los años 60, unos investigadores los marcaron y encontraron la respuesta: el río San Juan, que une el lago con el mar Caribe.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "San Juan River (Nicaragua)",
+     "El Castillo, Nicaragua"
+    ],
+    "query": "San Juan River Nicaragua"
+   },
+   "headline": "THE SECRET ROUTE"
+  },
+  {
+   "text": "The sharks swim up the river and jump the rapids, almost like salmon. One tagged shark made the trip between the lake and the open sea in as little as seven days.",
+   "es": "Los tiburones suben por el río y saltan los rápidos, casi como salmones. Un tiburón marcado hizo el viaje entre el lago y el mar abierto en solo siete días.",
+   "visual": {
+    "type": "card",
+    "big": "7 DAYS",
+    "label": "lake to the open sea",
+    "sub": "one tagged shark"
+   }
+  },
+  {
+   "text": "Heavy fishing has made them rare today. But the lake is still wild, with more than 400 islands, including Ometepe, an island made of two volcanoes.",
+   "es": "La pesca intensa los ha vuelto raros hoy. Pero el lago sigue siendo salvaje, con más de 400 islas, entre ellas Ometepe, una isla formada por dos volcanes.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Ometepe",
+     "Concepción (volcano)"
+    ],
+    "query": "Ometepe volcano"
+   },
+   "headline": "400+ ISLANDS"
+  },
+  {
+   "text": "Would you swim in Lake Nicaragua? Tell me in the comments.",
+   "es": "¿Tú nadarías en el lago de Nicaragua? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "wiki": [
+     "Granada, Nicaragua"
+    ],
+    "query": "Lake Nicaragua sunset",
+    "big": "WOULD YOU SWIM?"
+   }
+  }
+ ]
+}
