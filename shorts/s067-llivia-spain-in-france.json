@@ -96,7 +96,7 @@
      "Panoramica de Llívia (2)",
      "Panoramica de Llívia"
     ],
-    "query": "Pyrenees"
+    "query": "Spain"
    },
    "headline": "A TOWN, NOT A VILLAGE"
   },
@@ -117,6 +117,8 @@
     "type": "image",
     "commons": [
      "Llívia - Puigcerdà",
+     "Llívia - Puigcerdà",
+     "Llívia - Puigcerdà",
      "Terrassa sobre Cereja (Llívia)"
     ],
     "query": "Llívia road"
@@ -130,7 +132,9 @@
     "type": "image",
     "commons": [
      "Farmacia Esteva (2)",
-     "Farmaciaantigallivia"
+     "Farmacia Esteva (2)",
+     "Farmaciaantigallivia",
+     "Farmacia Esteva (4)"
     ],
     "query": "Llívia pharmacy"
    },
@@ -143,10 +147,11 @@
     "type": "end",
     "commons": [
      "Terrassa sobre Cereja (Llívia)",
-     "Pont de Llívia - 1911",
-     "Carrer amb església de Llívia al fons"
+     "Terrassa sobre Cereja (Llívia)",
+     "Terrassa sobre Cereja (Llívia)",
+     "Llívia - Puigcerdà"
     ],
-    "query": "Pyrenees",
+    "query": "Spain",
     "big": "SPAIN OR FRANCE?"
    }
   }

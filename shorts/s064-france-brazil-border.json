@@ -79,7 +79,9 @@
     "type": "image",
     "commons": [
      "Maroni boat island",
-     "Albina, dorp aan de Marowijne rivier, Bestanddeelnr 935-1324"
+     "Maroni boat island",
+     "Maroni boat island",
+     "Kourou river mouth"
     ],
     "query": "French Guiana"
    },
@@ -145,9 +147,10 @@
     "type": "end",
     "commons": [
      "Kourou river mouth",
-     "Kourou river"
+     "Kourou river mouth",
+     "Kourou river mouth"
     ],
-    "query": "French Guiana",
+    "query": "Ariane launch",
     "big": "KNEW THIS?"
    }
   }

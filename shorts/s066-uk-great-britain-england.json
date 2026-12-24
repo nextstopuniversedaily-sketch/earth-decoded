@@ -69,9 +69,10 @@
     "type": "image",
     "commons": [
      "Palace of Westminster London 2023 01",
+     "Palace of Westminster London 2023 01",
      "Palace of Westminster London 2023"
     ],
-    "query": "London"
+    "query": "British Isles"
    },
    "headline": "ENGLAND IS JUST ONE"
   },
@@ -82,9 +83,11 @@
     "type": "image",
     "commons": [
      "Edinburgh Castle from Grass Market",
+     "Edinburgh Castle from Grass Market",
+     "Edinburgh Castle from Grass Market",
      "EdinburghFromCastle"
     ],
-    "query": "Edinburgh"
+    "query": "British Isles"
    },
    "headline": "1707: GREAT BRITAIN"
   },
@@ -127,9 +130,10 @@
     "type": "image",
     "commons": [
      "Cardiff (19773637566)",
-     "Skyline of Quartermile, Edinburgh, in June 2024"
+     "Cardiff (19773637566)",
+     "Cardiff (19773637566)"
     ],
-    "query": "Cardiff"
+    "query": "British Isles"
    },
    "headline": "COUNTRY, ISLAND, KINGDOM"
   },
@@ -140,9 +144,11 @@
     "type": "end",
     "commons": [
      "UK - London - Westminster - 06",
-     "Westminster Town Hall"
+     "UK - London - Westminster - 06",
+     "UK - London - Westminster - 06",
+     "Skyline of Quartermile, Edinburgh, in June 2024"
     ],
-    "query": "London",
+    "query": "British Isles",
     "big": "KNEW IT?"
    }
   }
