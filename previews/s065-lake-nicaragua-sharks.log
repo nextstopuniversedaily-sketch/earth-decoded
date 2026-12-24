@@ -1,4 +1,4 @@
-[0;93m2026-12-24 22:37:03.377813773 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-24 22:59:39.224533169 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 65: Lake Nicaragua
   audio 65.4s
   - skip File:Ometepemap.png: license 'CC BY-SA 3.0'
@@ -10,15 +10,14 @@
   WIKI File:Bull_shark_(Carcharhinus_leucas).jpg (CC BY 4.0)
   segment 3/8 [image] 7.4s
   segment 4/8 [card] 8.5s
-  - skip File:Riosanjuan.jpg: looks like a chart/blank
-  - skip File:El_Castillo-01.jpg: license 'CC BY-SA 3.0'
-  ! no usable NASA image for 'San Juan River Nicaragua'
+  WIKI File:ISS066-E-103300 - View of Nicaragua.jpg (Public domain)
   segment 5/8 [image] 10.9s
   segment 6/8 [card] 10.8s
-  - skip File:Ometepemap.png: license 'CC BY-SA 3.0'
-  WIKI File:Concepcion_(volcano).jpg (CC BY 2.0)
+  ! commons search failed Ometepe from shore 'query'
+  ! commons search failed Ometepe 02 'query'
+  ! commons search failed Ometepe.jpg 'query'
+  NASA 'Ometepe' -> iss068e041033: iss068e041033
   segment 7/8 [image] 11.1s
-  - skip File:Nicaragua_2017-03-15_(33978834325).jpg: license 'CC BY-SA 2.0'
-  ! no usable NASA image for 'Lake Nicaragua sunset'
+  WIKI File:Lake Nicaragua (29049307641).jpg (CC BY 2.0)
   segment 8/8 [end] 4.3s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s065.mp4 (8.8 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s065.mp4 (10.7 MB)
