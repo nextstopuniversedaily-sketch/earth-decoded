@@ -2366,7 +2366,33 @@ La frontera de Delaware con Pensilvania es una curva: parte de un círculo de 19
 ## 73. Mon Jan 25, 12:00 PM · Short
 **Why Is France's Longest Border With BRAZIL? 🇫🇷🇧🇷🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s064.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s064.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s064.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s064.es.srt)
+
+**Title** (copy):
+```text
+Why Is France's Longest Border With BRAZIL? 🇫🇷🇧🇷🤯 #shorts
+```
+**Description** (copy):
+```text
+Not Spain, not Germany: France's longest land border is with Brazil, about 450 miles through the Amazon. French Guiana isn't a colony; it's a full part of France, inside the EU and using the euro. And Europe launches its rockets from there.
+#France #Brazil #FrenchGuiana #Borders #SouthAmerica #Kourou #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+france, brazil, french guiana, france brazil border, oyapock, kourou, guiana space centre, borders, south america, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué la frontera más larga de Francia es con BRASIL? 🇫🇷🇧🇷🤯 #shorts
+```
+```text
+Ni España ni Alemania: la frontera terrestre más larga de Francia es con Brasil, unos 730 km por la Amazonía. La Guayana Francesa no es una colonia: es parte de Francia, dentro de la Unión Europea y con el euro. Y Europa lanza sus cohetes desde ahí.
+#Francia #Brasil #GuayanaFrancesa #Fronteras #shorts
+```
+</details>
 
 ## 74. Tue Jan 26, 12:00 PM · Short
 **Why Does This Freshwater Lake Have SHARKS? 🇳🇮🦈🤯 #shorts**
