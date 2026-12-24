@@ -1,23 +1,29 @@
-[0;93m2026-12-24 23:04:50.343278869 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 68: Kaliningrad
   audio 73.8s
   segment 1/9 [title] 5.2s
   segment 2/9 [map] 10.1s
   ! commons search failed Old cathedral of Kaliningrad in Russia 'query'
-  WIKI File:Kaliningrad Königsberg Cathedral 2021-08 034.jpg (CC BY 4.0)
+  ! commons search failed Kaliningrad Königsberg Cathedral 2021-08 034 'query'
+  ! commons search failed Kaliningrad cathedral.JPG 'query'
+  ! no usable NASA image for 'Kaliningrad'
   segment 3/9 [image] 9.4s
   WIKI File:Attlee,_Truman_and_Stalin_at_Potsdam.jpg (Public domain)
   segment 4/9 [image] 12.3s
   WIKI File:Mirties_slėnis_nuo_Parnidžio_kopos.JPG (Public domain)
   segment 5/9 [image] 12.5s
   segment 6/9 [card] 7.2s
-  - skip File:Kaliningrad - Cathedral view from water.jpg: looks like a chart/blank
-  WIKI File:Curonian Spit - View from Muller Height 4.jpg (CC BY 3.0)
+  ! commons search failed Kaliningrad - Cathedral view from water 'query'
+  ! commons search failed Kaliningrad - Cathedral view from water 'query'
+  ! commons search failed Kaliningrad - Cathedral view from water 'query'
+  ! commons search failed Curonian Spit - View from Muller Height 'query'
+  NASA 'Baltic Sea' -> PIA20776: Rostov, Russia
   segment 7/9 [image] 7.7s
-  WIKI File:Baltic beach sand containing amber.jpg (Public domain)
+  ! commons search failed Baltic beach sand containing amber 'query'
+  ! commons search failed Baltic-amber-colours 'query'
+  ! commons search failed Amber Baltic Międzyzdroje 'query'
+  NASA 'Baltic Sea' -> PIA20776: Rostov, Russia
   segment 8/9 [image] 4.8s
   ! commons search failed Kaliningrad - Cathedral and Kant tomb 'query'
-  ! commons search failed Kaliningrad - Cathedral and cobblestones 'query'
-  ! no usable NASA image for 'Kaliningrad'
+  WIKI File:Kaliningrad - Cathedral and Kant tomb.jpg (CC BY 3.0)
   segment 9/9 [end] 4.6s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s068.mp4 (22.6 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s068.mp4 (24.1 MB)
