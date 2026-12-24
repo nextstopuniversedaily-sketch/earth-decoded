@@ -1,21 +1,21 @@
-[0;93m2026-12-24 22:38:34.411374251 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-24 23:01:11.615945886 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 66: UK vs Great Britain
   audio 68.2s
   segment 1/8 [title] 5.0s
   WIKI File:MODIS_-_Great_Britain_-_2012-06-04_during_heat_wave_(cropped).jpg (Public domain)
   segment 2/8 [image] 9.2s
-  - skip File:Tower_Bridge_at_Dawn.jpg: license 'CC BY-SA 3.0'
-  ! no usable NASA image for 'London Tower Bridge'
+  WIKI File:Palace of Westminster London 2023 01.jpg (CC BY 4.0)
   segment 3/8 [image] 7.1s
-  - skip File:Edinburgh_Castle_-_aerial_-_2025-04-19_01_(cropped).jpg: license 'CC BY-SA 4.0'
-  ! no usable NASA image for 'Edinburgh Castle'
+  ! commons search failed Edinburgh Castle from Grass Market 'query'
+  ! commons search failed EdinburghFromCastle 'query'
+  NASA 'Edinburgh' -> PIA25046: Curiosity Mastcam's View of Edinburgh
   segment 4/8 [image] 9.8s
   segment 5/8 [card] 7.0s
   segment 6/8 [map] 12.0s
-  - skip File:Causeway-code_poet-4.jpg: license 'CC BY-SA 2.0'
-  ! no usable NASA image for "Giant's Causeway"
+  WIKI File:Cardiff (19773637566).jpg (CC BY 2.0)
   segment 7/8 [image] 13.9s
-  - skip File:Conwy_Castle,_water_view1.jpg: license 'CC BY-SA 2.0'
-  ! no usable NASA image for 'Wales castle'
+  ! commons search failed UK - London - Westminster - 06 'query'
+  ! commons search failed Westminster Town Hall 'query'
+  NASA 'London' -> PIA06383: Looking into London
   segment 8/8 [end] 4.2s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s066.mp4 (29.7 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s066.mp4 (22.3 MB)
