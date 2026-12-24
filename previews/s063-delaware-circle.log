@@ -1,0 +1,24 @@
+[0;93m2026-12-24 22:33:27.081540612 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 63: Delaware
+  audio 79.4s
+  WIKI File:Del_Mem_Br.jpg (Public domain)
+  segment 1/9 [title] 2.7s
+  segment 2/9 [map] 9.7s
+  WIKI File:William_Penn.png (Public domain)
+  segment 3/9 [image] 13.5s
+  segment 4/9 [card] 11.3s
+  - skip File:Court_House,_New_Castle,_Delaware.JPG: license 'CC BY-SA 3.0'
+  ! commons search failed New Castle Court House 'query'
+  ! no usable NASA image for 'New Castle Delaware'
+  segment 5/9 [image] 11.4s
+  - skip File:2021-06-16_09_10_03_View_of_the_Delaware_Water_Gap_from_the_Delaware_River_Viaduct_over_the_Delaware_River_on_the_border_of_Knowlton_Township,_Warren_County,_New_Jersey_and_Upper_Mount_Bethel_Township,_Northampton_County,_Pennsylvania.jpg: license 'CC BY-SA 4.0'
+  ! no usable NASA image for 'Delaware River'
+  segment 6/9 [image] 10.6s
+  segment 7/9 [card] 10.0s
+  - skip File:New_Castle_Court_House_Museum.jpg: license 'CC BY-SA 3.0'
+  ! commons search failed New Castle Delaware historic district 'query'
+  ! no usable NASA image for 'New Castle Delaware'
+  segment 8/9 [image] 5.3s
+  WIKI File:Wilmington,_Delaware,_USA.jpg (CC BY 4.0)
+  segment 9/9 [end] 5.0s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s063.mp4 (31.4 MB)

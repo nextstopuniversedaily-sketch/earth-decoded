@@ -2335,7 +2335,33 @@ Párate en el centro de Detroit, mira al sur del río... y verás Canadá. El r�
 ## 72. Sun Jan 24, 12:00 PM · Short
 **Why Does Delaware Have a ROUND Border? 🇺🇸⭕🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s063.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s063.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s063.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s063.es.srt)
+
+**Title** (copy):
+```text
+Why Does Delaware Have a ROUND Border? 🇺🇸⭕🤯 #shorts
+```
+**Description** (copy):
+```text
+Delaware's border with Pennsylvania is a curve: part of a circle 12 miles in radius, centered on the courthouse in New Castle. It goes back to 1681, when William Penn's land grant left out everything within 12 miles of the town. The circle even gives Delaware the river up to New Jersey's shore.
+#Delaware #Pennsylvania #NewJersey #StateBorders #WilliamPenn #USA #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+delaware, twelve mile circle, delaware border, pennsylvania, new castle delaware, william penn, delaware river, new jersey, state borders, us geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué Delaware tiene una frontera REDONDA? 🇺🇸⭕🤯 #shorts
+```
+```text
+La frontera de Delaware con Pensilvania es una curva: parte de un círculo de 19 km de radio, con centro en el juzgado de New Castle. Viene de 1681, cuando la concesión de William Penn excluyó todo lo que estaba a menos de 12 millas del pueblo. El círculo incluso le da a Delaware el río hasta la orilla de Nueva Jersey.
+#Delaware #Fronteras #EstadosUnidos #shorts
+```
+</details>
 
 ## 73. Mon Jan 25, 12:00 PM · Short
 **Why Is France's Longest Border With BRAZIL? 🇫🇷🇧🇷🤯 #shorts**
