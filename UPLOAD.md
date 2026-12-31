@@ -2750,7 +2750,33 @@ Cerca del 80% de Nevada es tierra federal, más que en cualquier otro estado. Cu
 ## 85. Fri Feb 5, 12:00 PM · Short
 **Why Does This Island in Canada Have 100 Lakes of Its Own? 🇨🇦🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s075.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s075.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s075.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s075.es.srt)
+
+**Title** (copy):
+```text
+Why Does This Island in Canada Have 100 Lakes of Its Own? 🇨🇦🤯 #shorts
+```
+**Description** (copy):
+```text
+Manitoulin Island, in Lake Huron, Ontario, is the largest island in a freshwater lake in the world: about 1,068 square miles. It has more than 100 lakes of its own, including Lake Manitou, the largest lake on an island in a freshwater lake. Some of those lakes even have islands.
+#ManitoulinIsland #Canada #Ontario #LakeHuron #GreatLakes #Islands #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+manitoulin island, lake huron, ontario, canada, great lakes, lake manitou, islands, largest lake island, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué esta isla de Canadá tiene más de 100 lagos propios? 🇨🇦🤯 #shorts
+```
+```text
+La isla Manitoulin, en el lago Hurón, Ontario, es la isla más grande en un lago de agua dulce del mundo: unos 2,766 kilómetros cuadrados. Tiene más de 100 lagos propios, y algunos de ellos tienen islas.
+#Manitoulin #Canada #LagoHuron #Islas #shorts
+```
+</details>
 
 ## 86. Sat Feb 6, 11:00 AM · Long video
 **Why You'd Never Survive Snake Island (Brazil's Forbidden Island)**
