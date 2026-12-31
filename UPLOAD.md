@@ -2719,7 +2719,33 @@ Utqiaġvik, antes llamada Barrow, es la ciudad más al norte de Estados Unidos. 
 ## 84. Thu Feb 4, 12:00 PM · Short
 **Why Does the US Government Own 80% of Nevada? 🇺🇸🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s074.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s074.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s074.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s074.es.srt)
+
+**Title** (copy):
+```text
+Why Does the US Government Own 80% of Nevada? 🇺🇸🤯 #shorts
+```
+**Description** (copy):
+```text
+About 80% of Nevada is federal land, more than any other state. When Nevada joined the Union in 1864, it had to give up any claim to the unclaimed public land, and almost nobody wanted to homestead the dry Great Basin desert. Today most of it is managed by the Bureau of Land Management.
+#Nevada #FederalLand #BLM #GreatBasin #LasVegas #USA #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+nevada, federal land, bureau of land management, blm, great basin, las vegas, public land, usa map, us states, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué el gobierno de EE. UU. es dueño del 80% de Nevada? 🇺🇸🤯 #shorts
+```
+```text
+Cerca del 80% de Nevada es tierra federal, más que en cualquier otro estado. Cuando Nevada se unió a la Unión en 1864, tuvo que renunciar a las tierras públicas sin dueño, y casi nadie quiso poblar el seco desierto de la Gran Cuenca.
+#Nevada #EstadosUnidos #Desierto #shorts
+```
+</details>
 
 ## 85. Fri Feb 5, 12:00 PM · Short
 **Why Does This Island in Canada Have 100 Lakes of Its Own? 🇨🇦🤯 #shorts**
