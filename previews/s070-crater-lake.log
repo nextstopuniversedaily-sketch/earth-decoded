@@ -1,8 +1,15 @@
-[0;93m2026-12-31 22:55:09.564609692 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-31 23:11:03.638073698 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 70: Crater Lake
-  audio 61.4s
+  audio 61.7s
+  ! commons download failed File:Crater Lake, OR (DSC 0020).jpg [Errno 2] No such file or directory: '/tmp/ed-cache/wm_Crater_Lake__OR__DSC_0020_.jpg.jpg'
+  ! commons download failed File:Aerial_Crater_Lake_(cropped).jpg [Errno 2] No such file or directory: '/tmp/ed-cache/wm_Aerial_Crater_Lake__cropped_.jpg.jpg'
+  - skip File:Crater_Lake_National_Park_(2023).jpg: license 'CC BY-SA 2.0'
+  - skip File:Above_Crater_Lake_(cropped).jpg: license 'CC BY-SA 4.0'
+  - skip File:Crater_Lake_National_Park,_OR_2006_(6539577313).jpg: license 'CC BY-SA 2.0'
+  ! commons search failed Crater Lake Oregon 'query'
+  - skip File:Crater Lake October 2019 015.jpg: license 'CC BY-SA 4.0'
   WIKI File:Crater Lake, OR (DSC 0020).jpg (CC BY 4.0)
-  segment 1/8 [title] 4.5s
+  segment 1/8 [title] 4.4s
   segment 2/8 [map] 4.4s
   WIKI File:Aerial_Crater_Lake_(cropped).jpg (Public domain)
   segment 3/8 [image] 11.0s
@@ -11,12 +18,10 @@
   ! commons search failed Landscape Views at Crater Lake National Park, Oregon (459ce403-4694-41e0-8aa7-2919863d25a6) 'query'
   WIKI File:Landscape Views at Crater Lake National Park, Oregon (459ce403-4694-41e0-8aa7-2919863d25a6).jpg (Public domain)
   segment 5/8 [image] 10.2s
-  ! commons search failed Crater Lake National Park CRLA4384 'query'
   WIKI File:Crater Lake National Park CRLA4384.jpg (Public domain)
   segment 6/8 [image] 7.2s
   WIKI File:Old_Man_of_the_Lake_-_Crater_Lake_National_Park_-_NPS_8.jpg (Public domain)
-  segment 7/8 [image] 12.3s
-  ! commons search failed Winter Panoramic, Crater Lake National Park 'query'
+  segment 7/8 [image] 12.4s
   ! commons search failed Winter Panoramic, Crater Lake National Park 'query'
   - skip File:Crater Lake winter pano2.jpg: license 'CC BY-SA 3.0'
   WIKI File:Winter Panoramic, Crater Lake National Park.jpg (Public domain)
