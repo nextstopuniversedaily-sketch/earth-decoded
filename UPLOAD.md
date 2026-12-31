@@ -2595,7 +2595,33 @@ En 1803 Estados Unidos solo quería comprar Nueva Orleans. Napoleón ofreció to
 ## 80. Sun Jan 31, 12:00 PM · Short
 **Why Is Crater Lake So Blue? 🇺🇸🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s070.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s070.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s070.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s070.es.srt)
+
+**Title** (copy):
+```text
+Why Is Crater Lake So Blue? 🇺🇸🤯 #shorts
+```
+**Description** (copy):
+```text
+Crater Lake in Oregon fills the hole left when the volcano Mount Mazama erupted and collapsed about 7,700 years ago. At 1,943 feet deep it's the deepest lake in the United States. No rivers flow in or out: it's filled almost only by rain and snow, which makes it one of the clearest, bluest lakes on Earth.
+#CraterLake #Oregon #Volcano #NationalPark #Lakes #USA #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+crater lake, oregon, mount mazama, volcano, deepest lake, national park, blue lake, wizard island, usa, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué el lago del Cráter es tan azul? 🇺🇸🤯 #shorts
+```
+```text
+El lago del Cráter, en Oregón, llena el hueco que quedó cuando el volcán Mazama hizo erupción y se colapsó hace unos 7,700 años. Con 592 metros de profundidad, es el lago más profundo de Estados Unidos. Ningún río entra ni sale: se llena casi solo con lluvia y nieve.
+#LagoDelCrater #Oregon #Volcanes #shorts
+```
+</details>
 
 ## 81. Mon Feb 1, 12:00 PM · Short
 **Why Is Washington, D.C. Missing a Piece? 🇺🇸🤯 #shorts**
