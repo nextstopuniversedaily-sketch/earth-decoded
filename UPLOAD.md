@@ -2561,7 +2561,68 @@ El desierto de Atacama, en Chile, es el lugar no polar más seco de la Tierra. A
 ```
 </details>
 
-## 79. Sat Feb 6, 11:00 AM · Long video
+## 79. Sat Jan 30, 12:00 PM · Short
+**Why Did France Sell America This Much Land? 🇺🇸🇫🇷🤯 #shorts**
+
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s069.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s069.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s069.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s069.es.srt)
+
+**Title** (copy):
+```text
+Why Did France Sell America This Much Land? 🇺🇸🇫🇷🤯 #shorts
+```
+**Description** (copy):
+```text
+In 1803 the United States only wanted to buy New Orleans. Napoleon offered all of Louisiana instead: about 828,000 square miles for $15 million, less than 3 cents an acre. The deal doubled the size of the country and reached into 15 future states.
+#LouisianaPurchase #USA #France #Napoleon #Jefferson #History #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+louisiana purchase, napoleon, thomas jefferson, new orleans, mississippi river, us history, land deal, usa map, france, history, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué Francia le vendió a Estados Unidos tanta tierra? 🇺🇸🇫🇷🤯 #shorts
+```
+```text
+En 1803 Estados Unidos solo quería comprar Nueva Orleans. Napoleón ofreció toda Luisiana: unos 2.1 millones de kilómetros cuadrados por 15 millones de dólares. La compra duplicó el tamaño del país y llegó a 15 futuros estados.
+#CompraDeLuisiana #EstadosUnidos #Francia #Historia #shorts
+```
+</details>
+
+## 80. Sun Jan 31, 12:00 PM · Short
+**Why Is Crater Lake So Blue? 🇺🇸🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 81. Mon Feb 1, 12:00 PM · Short
+**Why Is Washington, D.C. Missing a Piece? 🇺🇸🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 82. Tue Feb 2, 12:00 PM · Short
+**Why Is Holland Not Really a Country? 🇳🇱🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 83. Wed Feb 3, 12:00 PM · Short
+**Why Does This US Town Go 2 Months Without Sunrise? 🇺🇸🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 84. Thu Feb 4, 12:00 PM · Short
+**Why Does the US Government Own 80% of Nevada? 🇺🇸🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 85. Fri Feb 5, 12:00 PM · Short
+**Why Does This Island in Canada Have 100 Lakes of Its Own? 🇨🇦🤯 #shorts**
+
+_Still rendering — check back in a few minutes._
+
+## 86. Sat Feb 6, 11:00 AM · Long video
 **Why You'd Never Survive Snake Island (Brazil's Forbidden Island)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-snake-island.mp4)
@@ -2603,7 +2664,7 @@ Frente a la costa de São Paulo está la Ilha da Queimada Grande, conocida como 
 ```
 </details>
 
-## 80. Sat Feb 13, 11:00 AM · Long video
+## 87. Sat Feb 13, 11:00 AM · Long video
 **Why You'd Never Survive Being Lost in the Amazon Rainforest**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-amazon-rainforest.mp4)
@@ -2648,7 +2709,7 @@ El Amazonas es la selva tropical más grande de la Tierra, con unos 390 mil mill
 ```
 </details>
 
-## 81. Sat Feb 20, 11:00 AM · Long video
+## 88. Sat Feb 20, 11:00 AM · Long video
 **Why You'd Never Survive Inside Chernobyl's Reactor 4**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/never-survive-chernobyl.mp4)
@@ -2692,7 +2753,7 @@ El 26 de abril de 1986, el reactor 4 de la planta nuclear de Chernóbil explotó
 ```
 </details>
 
-## 82. Sat Feb 27, 11:00 AM · Long video
+## 89. Sat Feb 27, 11:00 AM · Long video
 **What If All the Ice on Earth Melted? (70 Meters of Sea Level Rise)**
 
 - ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/long/what-if-all-ice-melted.mp4)
