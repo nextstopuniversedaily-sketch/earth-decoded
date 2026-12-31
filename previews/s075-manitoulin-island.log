@@ -1,21 +1,25 @@
-[0;93m2026-12-31 22:44:34.230242183 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-31 23:04:57.421493889 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 75: Manitoulin Island
   audio 62.6s
+  WIKI File:Fall Colors at Gore Bay Boat Harbour - Autumn on Manitoulin Island, Ontario, Canada (29904812290).jpg (CC BY 2.0)
   segment 1/8 [title] 4.9s
   segment 2/8 [map] 8.3s
   segment 3/8 [card] 8.0s
-  ! commons search failed Manitoulin Island (77 of 125) 'query'
-  ! commons search failed Manitoulin Island (3 of 125) 'query'
-  NASA 'Lake Huron' -> PIA23234: Lake St. Clair, US and Canada
+  - no free lead image for 'Mindemoya'
+  - skip File:Treasureisland.jpg: license 'CC BY-SA 3.0'
+  ! commons search failed Southeastern tip of Manitoulin Island, cropped from ISS067-E-7704 'query'
+  WIKI File:Southeastern tip of Manitoulin Island, cropped from ISS067-E-7704.jpg (Public domain)
   segment 4/8 [image] 9.8s
-  WIKI File:Manitoulin Island (68 of 125) (47993753097).jpg (CC BY 2.0)
+  - no free lead image for 'Lake Manitou (Manitoulin Island)'
+  WIKI File:PROV_BAY_BY_HELICOPTER.jpg (CC0)
   segment 5/8 [image] 6.8s
-  ! commons search failed Manitoulin Island (62 of 125) 'query'
-  ! commons search failed Manitoulin Island (76 of 125) 'query'
-  NASA 'Lake Huron' -> PIA23234: Lake St. Clair, US and Canada
+  - skip File:Billings_ON.JPG: license 'CC BY-SA 3.0'
+  - no free lead image for 'Bridal Veil Falls (Kagawong)'
+  ! commons search failed ISS067-E-7704 Islands between Manitoulin Island and the Bruce Peninsula 'query'
+  WIKI File:ISS067-E-7704 Islands between Manitoulin Island and the Bruce Peninsula.jpg (Public domain)
   segment 6/8 [image] 8.1s
   WIKI File:Manitoulin_Island_swing_bridge_-_Little_Current,_Ontario_(2019).jpg (CC BY 2.0)
   segment 7/8 [image] 11.7s
-  WIKI File:Manitoulin Island (111 of 125) (47993693081).jpg (CC BY 2.0)
+  WIKI File:Gore_bay_manitoulin_island.jpg (Public domain)
   segment 8/8 [end] 5.0s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s075.mp4 (17.8 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s075.mp4 (18.8 MB)
