@@ -1,21 +1,19 @@
-[0;93m2026-12-31 22:57:02.609036145 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-31 23:12:12.377085248 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 71: Washington, D.C.
-  audio 66.2s
+  audio 66.1s
   WIKI File:Washington, D.C. - 2007 aerial view.jpg (Public domain)
   segment 1/8 [title] 5.9s
   segment 2/8 [map] 10.7s
   segment 3/8 [card] 9.8s
   - skip File:Boundary_Stone_(District_of_Columbia)_NE_2.jpg: license 'CC BY-SA 2.0'
-  ! commons search failed District of Columbia boundary stone 'query'
-  ! commons search failed DC boundary stone 'query'
-  NASA 'Washington DC' -> GSFC_20170420_2017-11673_003: 2017 NASA Earth Day at Union Station, Washington DC
+  ! commons search failed DC Boundary Stone SW 9 (Columbia Historical Society, 1907) 'query'
+  ! commons search failed DC Boundary Stone SW 9 (Columbia Historical Society, 1907) 'query'
+  ! commons search failed DC Boundary Stone SW 9 (Columbia Historical Society, 1907) 'query'
+  WIKI File:DC Boundary Stone SW 9 (Columbia Historical Society, 1907).png (Public domain)
   segment 4/8 [image] 6.3s
-  - no free lead image for 'Old Town, Alexandria, Virginia'
   - skip File:Old_Town_Alexandria_from_George_Washington_Masonic_National_Memorial.jpg: license 'CC BY-SA 3.0'
-  ! commons search failed Fountain and farmers' market at Market Square, Old Town Alexandria 'query'
-  ! commons search failed Old Town, Alexandria (50688287918) 'query'
-  NASA 'Alexandria Virginia' -> NHQ202105250001: Moonrise
-  segment 5/8 [image] 11.2s
+  WIKI File:Old Town, Alexandria (50688287918).jpg (CC BY 2.0)
+  segment 5/8 [image] 11.3s
   WIKI File:Rosslyn_from_Georgetown_1.jpg (CC0)
   segment 6/8 [image] 8.9s
   WIKI File:Aerial view of Lafayette Park and Washington Mall, Washington, D.C. LCCN2010630447.jpg (Public domain)
@@ -24,4 +22,4 @@
   - skip File:Lincoln_Memorial_east_side.JPG: license 'CC BY-SA 3.0'
   WIKI File:Jefferson Memorial, by Michael Jimenez.jpg (Public domain)
   segment 8/8 [end] 4.4s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s071.mp4 (20.9 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s071.mp4 (22.2 MB)
