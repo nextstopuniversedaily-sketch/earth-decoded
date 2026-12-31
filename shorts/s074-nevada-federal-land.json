@@ -24,12 +24,7 @@
  ],
  "thumbnail": {
   "wiki": [
-   "Valley of Fire State Park",
-   "Great Basin Desert",
-   "Black Rock Desert"
-  ],
-  "commons": [
-   "Black Rock Desert Playa in Nevada (35428075856)"
+   "Red Rock Canyon National Conservation Area"
   ],
   "query": "Nevada desert",
   "white": "WHO OWNS",
@@ -111,14 +106,13 @@
    "visual": {
     "type": "image",
     "wiki": [
-     "Black Rock Desert",
-     "Great Basin Desert"
+     "Basin and Range Province"
     ],
     "commons": [
-     "Black Rock Desert Playa in Nevada",
-     "Nevada Desert (2561238289)"
+     "Black Rock Desert Playa in Nevada (35428075856)",
+     "Black Rock Desert Playa in Nevada (35428075856)"
     ],
-    "query": "Nevada desert"
+    "query": "Great Basin"
    },
    "headline": "TOO DRY TO FARM"
   },
@@ -167,8 +161,9 @@
      "Black Rock Desert Playa in Nevada (35428075856)",
      "Black Rock Desert Playa in Nevada (35428075856)",
      "Black Rock Desert Playa in Nevada (35428075856)",
-     "Nevada Desert (2562070172)",
-     "Nevada Desert (2562070172)"
+     "Nevada Desert (2561238289)",
+     "Nevada Desert (2561238289)",
+     "Nevada Desert (2561238289)"
     ],
     "query": "Lake Mead",
     "big": "GIVE IT BACK?"
