@@ -1,21 +1,21 @@
-[0;93m2026-12-31 22:40:40.297171226 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-31 23:01:08.556658620 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 73: Utqiaġvik, Alaska
   audio 61.2s
-  WIKI File:Sea ice at the shore of Utqiaġvik, Alaska.jpg (Attribution)
+  WIKI File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg (Public domain)
   segment 1/8 [title] 5.7s
   segment 2/8 [map] 10.7s
   segment 3/8 [card] 7.1s
   WIKI File:Aurora_australis_and_Milky_Way_seen_over_NOAA_Atmospheric_Research_Observatory_at_South_Pole_Station_(19771223522).jpg (Public domain)
   segment 4/8 [image] 9.6s
-  WIKI File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg (Public domain)
+  ! commons search failed Nordkinnhalvoya-polar-night 'query'
+  WIKI File:Nordkinnhalvoya-polar-night.jpg (CC BY 3.0)
   segment 5/8 [image] 7.7s
   WIKI File:Point_Barrow_Alaska,_Northernmost_point_of_the_United_States._The_object_on_the_beach_is_a_Bowhead_whale_jawbone_(3840990237).jpg (CC BY 2.0)
   segment 6/8 [image] 9.0s
-  - skip File:Midnight_sun.jpg: license 'CC BY-SA 3.0'
-  ! commons search failed Midnight sun Arctic 'query'
-  WIKI File:Sea ice at the shore of Alaska coast.jpg (Attribution)
-  segment 7/8 [image] 6.9s
-  ! commons search failed Aurora borealis Alaska 'query'
-  NASA 'aurora borealis' -> KSC-20251111-PH-JBS01_0013: Aurora Borealis at Kennedy Space Center
+  segment 7/8 [card] 6.9s
+  ! commons search failed Arctic Shore at Barrow Alaska 'query'
+  ! commons search failed Arctic Shore at Barrow Alaska 'query'
+  ! commons search failed Arctic Shore at Barrow Alaska 'query'
+  WIKI File:Arctic Shore at Barrow Alaska.jpg (CC BY 2.0)
   segment 8/8 [end] 4.5s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s073.mp4 (17.2 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s073.mp4 (14.2 MB)
