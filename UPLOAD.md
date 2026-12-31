@@ -2626,7 +2626,33 @@ El lago del Cráter, en Oregón, llena el hueco que quedó cuando el volcán Maz
 ## 81. Mon Feb 1, 12:00 PM · Short
 **Why Is Washington, D.C. Missing a Piece? 🇺🇸🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s071.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s071.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s071.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s071.es.srt)
+
+**Title** (copy):
+```text
+Why Is Washington, D.C. Missing a Piece? 🇺🇸🤯 #shorts
+```
+**Description** (copy):
+```text
+Washington, D.C. was designed in 1790 as a perfect square, 10 miles on each side: 100 square miles taken from Maryland and Virginia. In 1846 Congress gave Virginia's part back. That's why D.C. looks like a diamond with a bite taken out of it.
+#WashingtonDC #DC #Virginia #Maryland #Potomac #USHistory #Borders #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+washington dc, district of columbia, retrocession, alexandria, arlington, virginia, maryland, potomac river, strange borders, us history, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué a Washington D.C. le falta un pedazo? 🇺🇸🤯 #shorts
+```
+```text
+Washington D.C. se diseñó en 1790 como un cuadrado perfecto de 16 kilómetros por lado: 259 kilómetros cuadrados tomados de Maryland y Virginia. En 1846 el Congreso le devolvió a Virginia su parte. Por eso D.C. parece un diamante con una mordida.
+#WashingtonDC #EstadosUnidos #Fronteras #shorts
+```
+</details>
 
 ## 82. Tue Feb 2, 12:00 PM · Short
 **Why Is Holland Not Really a Country? 🇳🇱🤯 #shorts**

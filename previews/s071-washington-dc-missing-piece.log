@@ -1,0 +1,30 @@
+[0;93m2026-12-31 22:36:40.613515371 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 71: Washington, D.C.
+  audio 66.2s
+  WIKI File:Washington, D.C. - 2007 aerial view.jpg (Public domain)
+  segment 1/8 [title] 5.9s
+  segment 2/8 [map] 10.7s
+  segment 3/8 [card] 9.8s
+  - skip File:Boundary_Stone_(District_of_Columbia)_NE_2.jpg: license 'CC BY-SA 2.0'
+  ! commons search failed District of Columbia boundary stone 'query'
+  - skip File:DC Boundary stone SW9 (Banneker), 21 Oct 2012.JPG: license 'CC BY-SA 3.0'
+  WIKI File:DC Boundary Stone SW 9 (Columbia Historical Society, 1907).png (Public domain)
+  segment 4/8 [image] 6.3s
+  - no free lead image for 'Old Town, Alexandria, Virginia'
+  - skip File:Old_Town_Alexandria_from_George_Washington_Masonic_National_Memorial.jpg: license 'CC BY-SA 3.0'
+  ! commons search failed Fountain and farmers' market at Market Square, Old Town Alexandria 'query'
+  WIKI File:Old Town, Alexandria (50688287918).jpg (CC BY 2.0)
+  segment 5/8 [image] 11.2s
+  WIKI File:Rosslyn_from_Georgetown_1.jpg (CC0)
+  segment 6/8 [image] 8.9s
+  ! commons search failed Washington, D.C. - 2007 aerial view 'query'
+  ! commons search failed Aerial view of Lafayette Park and Washington Mall 'query'
+  NASA 'Washington DC aerial' -> 201204050005HQ: Washington Monument
+  segment 7/8 [image] 8.9s
+  - skip File:Washington_Monument_2022.jpg: license 'CC BY-SA 4.0'
+  - skip File:US_Capitol_east_side.JPG: license 'CC BY-SA 3.0'
+  ! commons search failed Jefferson Memorial, by Michael Jimenez 'query'
+  ! commons search failed Thomas Jefferson Memorial 2 'query'
+  NASA 'Washington Monument' -> 201204050005HQ: Washington Monument
+  segment 8/8 [end] 4.4s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s071.mp4 (19.2 MB)
