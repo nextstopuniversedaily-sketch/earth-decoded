@@ -2657,7 +2657,33 @@ Washington D.C. se diseñó en 1790 como un cuadrado perfecto de 16 kilómetros 
 ## 82. Tue Feb 2, 12:00 PM · Short
 **Why Is Holland Not Really a Country? 🇳🇱🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s072.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s072.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s072.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s072.es.srt)
+
+**Title** (copy):
+```text
+Why Is Holland Not Really a Country? 🇳🇱🤯 #shorts
+```
+**Description** (copy):
+```text
+Holland is not a country. It's two of the 12 provinces of the Netherlands: North Holland and South Holland, home to Amsterdam, Rotterdam and The Hague. They were so rich and powerful that their name stuck. In 2020 the Dutch government started promoting the country only as the Netherlands.
+#Netherlands #Holland #Amsterdam #Dutch #Europe #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+holland, netherlands, holland vs netherlands, dutch, amsterdam, rotterdam, the hague, europe, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué Holanda no es realmente un país? 🇳🇱🤯 #shorts
+```
+```text
+Holanda no es un país. Son dos de las 12 provincias de los Países Bajos: Holanda Septentrional y Holanda Meridional, donde están Ámsterdam, Róterdam y La Haya. Eran tan ricas y poderosas que su nombre se quedó. En 2020 el gobierno empezó a promocionar al país solo como Países Bajos.
+#PaisesBajos #Holanda #Europa #shorts
+```
+</details>
 
 ## 83. Wed Feb 3, 12:00 PM · Short
 **Why Does This US Town Go 2 Months Without Sunrise? 🇺🇸🤯 #shorts**

@@ -1,0 +1,37 @@
+[0;93m2026-12-31 22:38:37.053136817 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Short 72: Holland vs the Netherlands
+  audio 65.4s
+  WIKI File:Windmills at Zaanse Schans, Zaanstad, 2022.jpg (CC0)
+  segment 1/8 [title] 3.6s
+  segment 2/8 [map] 5.7s
+  segment 3/8 [card] 7.9s
+  WIKI File:A_view_of_Rotterdam,_taken_from_the_roof_of_the_Maassilo,_Rotterdam,_The_Netherlands.jpg (CC BY 2.0)
+  segment 4/8 [image] 6.4s
+  WIKI File:Joannes_van_Deutecum_-_Leo_Belgicus_1650_-_published_by_Claes_Jansz_Visscher_Amsterdam.jpg (Public domain)
+  segment 5/8 [image] 11.9s
+  - skip File:KinderdijkMolens02.jpg: license 'CC BY-SA 3.0'
+  - skip File:Zaanstad_Zaanse_Schans_22.jpg: license 'CC BY-SA 4.0'
+  ! commons search failed Dutch windmill at Kinderdijk pic43 'query'
+  ! commons search failed Dutch windmill at Kinderdijk pic44 'query'
+  - skip File:KinderdijkMolens02.jpg: license 'CC BY-SA 3.0'
+  - skip File:The windmills of Kinderdijk.JPG: license 'CC BY-SA 3.0 nl'
+  - skip File:Kinderdijk, Overwaard molens no8tm3 RM30558tm3 en Nederwaard molens no5en4 RM30547+6 IMG 9372 2021-06-13 11.20.jpg: license 'CC BY-SA 4.0'
+  - skip File:Kinderdijk windmills 07.jpg: license 'CC BY-SA 4.0'
+  - skip File:Kinderdijk windmills 08.jpg: license 'CC BY-SA 4.0'
+  - skip File:Kinderdijk windmills 10.jpg: license 'CC BY-SA 4.0'
+  - skip File:Kinderdijk windmills 01.jpg: license 'CC BY-SA 4.0'
+  - skip File:Kinderdijk windmills 15.jpg: license 'CC BY-SA 4.0'
+  - skip File:Kinderdijk windmills 14.jpg: license 'CC BY-SA 4.0'
+  - skip File:Kinderdijk windmills 05.jpg: license 'CC BY-SA 4.0'
+  ! no usable NASA image for 'windmills Netherlands'
+  segment 6/8 [image] 13.2s
+  - skip File:26Y_1599_2.jpg: license 'CC BY-SA 4.0'
+  WIKI File:צבעונים.JPG (CC0)
+  segment 7/8 [image] 11.9s
+  - no free lead image for 'Amsterdam Canal District'
+  - skip File:Imagen_de_los_canales_concéntricos_en_Ámsterdam.png: license 'CC BY-SA 4.0'
+  ! commons search failed Amsterdam Canals - July 2006 'query'
+  ! commons search failed A canal in Amsterdam - Sarah Stierch 'query'
+  NASA 'Amsterdam' -> PIA16542: Amsterdam, Netherlands
+  segment 8/8 [end] 4.7s
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s072.mp4 (38.0 MB)
