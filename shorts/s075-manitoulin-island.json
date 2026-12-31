@@ -22,25 +22,21 @@
   "shorts"
  ],
  "thumbnail": {
-  "map": {
-   "extent": [
-    -86,
-    -78,
-    43,
-    47.5
-   ],
-   "highlight": [
-    "Canada"
-   ],
-   "marker": [
-    -82.2,
-    45.75
-   ],
-   "label": "Manitoulin Island"
-  },
+  "files": [
+   "Fall Colors at Gore Bay Boat Harbour - Autumn on Manitoulin Island, Ontario, Canada (29904812290).jpg",
+   "Providence Bay, Manitoulin Island, Canada (45655425612).jpg"
+  ],
+  "wiki": [
+   "Manitoulin Island"
+  ],
+  "query": "Manitoulin Island",
   "white": "A LAKE INSIDE",
   "accent": "AN ISLAND?!",
-  "badge": "100+ LAKES"
+  "badge": "100+ LAKES",
+  "focus": [
+   0.5,
+   0.5
+  ]
  },
  "segments": [
   {
@@ -51,10 +47,7 @@
     "wiki": [
      "Manitoulin Island"
     ],
-    "commons": [
-     "Manitoulin Island"
-    ],
-    "query": "Lake Huron"
+    "query": "Manitoulin Island"
    }
   },
   {
@@ -63,10 +56,10 @@
    "visual": {
     "type": "map",
     "extent": [
-     -88,
-     -76,
-     41.5,
-     48
+     -125,
+     -55,
+     22,
+     62
     ],
     "highlight": [
      "Canada"
@@ -77,7 +70,7 @@
     ],
     "label": "Manitoulin Island"
    },
-   "headline": "IN LAKE HURON"
+   "headline": "ONTARIO, CANADA"
   },
   {
    "text": "It covers about one thousand sixty-eight square miles. That's more than twice the size of the city of Los Angeles.",
@@ -94,14 +87,19 @@
    "es": "Los glaciares de la Edad de Hielo excavaron huecos en la roca caliza de la isla. Se llenaron de agua, y ahora Manitoulin tiene más de cien lagos.",
    "visual": {
     "type": "image",
+    "wiki": [
+     "Mindemoya",
+     "Lake Mindemoya"
+    ],
     "commons": [
-     "Manitoulin Island (77 of 125)",
-     "Manitoulin Island (3 of 125)"
+     "Southeastern tip of Manitoulin Island, cropped from ISS067-E-7704",
+     "Southeastern tip of Manitoulin Island, cropped from ISS067-E-7704",
+     "Southeastern tip of Manitoulin Island, cropped from ISS067-E-7704",
+     "Southeastern tip of Manitoulin Island, cropped from ISS067-E-7704",
+     "ISS067-E-7704 Islands between Manitoulin Island and the Bruce Peninsula",
+     "ISS067-E-7704 Islands between Manitoulin Island and the Bruce Peninsula"
     ],
-    "files": [
-     "Manitoulin Island (77 of 125) (47993717593).jpg"
-    ],
-    "query": "Lake Huron"
+    "query": "Manitoulin Island"
    },
    "headline": "100+ LAKES"
   },
@@ -110,11 +108,19 @@
    "es": "El más grande, el lago Manitou, es el lago más grande del mundo dentro de una isla en un lago de agua dulce.",
    "visual": {
     "type": "image",
-    "commons": [
-     "Manitoulin Island (68 of 125)",
-     "Manitoulin Island (65 of 125)"
+    "wiki": [
+     "Lake Manitou (Manitoulin Island)",
+     "Providence Bay, Ontario"
     ],
-    "query": "Lake Huron"
+    "commons": [
+     "Manitoulin Island (97 of 125) (47993701333)",
+     "Manitoulin Island (97 of 125) (47993701333)",
+     "Manitoulin Island (97 of 125) (47993701333)",
+     "Manitoulin Island (97 of 125) (47993701333)",
+     "Providence Bay, Manitoulin Island, Canada (45655425612)",
+     "Providence Bay, Manitoulin Island, Canada (45655425612)"
+    ],
+    "query": "Manitoulin Island"
    },
    "headline": "LAKE MANITOU"
   },
@@ -123,11 +129,19 @@
    "es": "Y se pone más raro. Algunos de esos lagos tienen islas, así que puedes pararte en una isla, en un lago, en una isla, en un lago.",
    "visual": {
     "type": "image",
-    "commons": [
-     "Manitoulin Island (62 of 125)",
-     "Manitoulin Island (76 of 125)"
+    "wiki": [
+     "Kagawong",
+     "Bridal Veil Falls (Kagawong)"
     ],
-    "query": "Lake Huron"
+    "commons": [
+     "ISS067-E-7704 Islands between Manitoulin Island and the Bruce Peninsula",
+     "ISS067-E-7704 Islands between Manitoulin Island and the Bruce Peninsula",
+     "ISS067-E-7704 Islands between Manitoulin Island and the Bruce Peninsula",
+     "ISS067-E-7704 Islands between Manitoulin Island and the Bruce Peninsula",
+     "Bridal Veil Falls, Kagawong, Ontario",
+     "Bridal Veil Falls, Kagawong, Ontario"
+    ],
+    "query": "Manitoulin Island"
    },
    "headline": "ISLAND IN A LAKE..."
   },
@@ -153,11 +167,18 @@
    "es": "¿Visitarías una isla con cien lagos? Dímelo en los comentarios.",
    "visual": {
     "type": "end",
-    "commons": [
-     "Manitoulin Island (111 of 125)",
-     "Manitoulin Island (78 of 125)"
+    "wiki": [
+     "Gore Bay, Ontario"
     ],
-    "query": "Lake Huron",
+    "commons": [
+     "Manitoulin Island (111 of 125) (47993693081)",
+     "Manitoulin Island (111 of 125) (47993693081)",
+     "Manitoulin Island (111 of 125) (47993693081)",
+     "Manitoulin Island (111 of 125) (47993693081)",
+     "Gore bay manitoulin island",
+     "Gore bay manitoulin island"
+    ],
+    "query": "Manitoulin Island",
     "big": "WOULD YOU GO?"
    }
   }

@@ -32,13 +32,17 @@
    "Crater Lake Oregon",
    "Crater Lake Wizard Island"
   ],
-  "query": "Crater Lake",
+  "query": "Oregon Cascades",
   "white": "A VOLCANO",
   "accent": "FULL OF WATER?!",
   "badge": "1,943 FT DEEP",
   "focus": [
    0.5,
    0.5
+  ],
+  "files": [
+   "Crater Lake, OR (DSC 0020).jpg",
+   "Aerial_Crater_Lake_(cropped).jpg"
   ]
  },
  "segments": [
@@ -50,7 +54,7 @@
     "wiki": [
      "Crater Lake"
     ],
-    "query": "Crater Lake"
+    "query": "Oregon Cascades"
    }
   },
   {
@@ -87,7 +91,7 @@
     "commons": [
      "Crater Lake caldera aerial"
     ],
-    "query": "Crater Lake"
+    "query": "Oregon Cascades"
    },
    "headline": "A VOLCANO COLLAPSED"
   },
@@ -106,13 +110,15 @@
    "es": "Este es el secreto: ningún río entra ni sale. Casi toda su agua cae directo del cielo, así que casi no hay lodo ni sedimento que la enturbie.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Crater Lake National Park"
-    ],
     "commons": [
-     "Crater Lake National Park Oregon"
+     "Landscape Views at Crater Lake National Park, Oregon (459ce403-4694-41e0-8aa7-2919863d25a6)",
+     "Landscape Views at Crater Lake National Park, Oregon (459ce403-4694-41e0-8aa7-2919863d25a6)",
+     "Landscape Views at Crater Lake National Park, Oregon (459ce403-4694-41e0-8aa7-2919863d25a6)",
+     "Landscape Views at Crater Lake National Park, Oregon (459ce403-4694-41e0-8aa7-2919863d25a6)",
+     "Crater Lake in Winter 3, Crater Lake National Park",
+     "Crater Lake in Winter 3, Crater Lake National Park"
     ],
-    "query": "Crater Lake"
+    "query": "Oregon Cascades"
    },
    "headline": "NO RIVERS IN OR OUT"
   },
@@ -121,13 +127,15 @@
    "es": "El agua clara y profunda absorbe los otros colores de la luz del sol y refleja el azul. Por eso parece tinta.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Wizard Island"
-    ],
     "commons": [
-     "Wizard Island Crater Lake"
+     "Crater Lake National Park CRLA4384",
+     "Crater Lake National Park CRLA4384",
+     "Crater Lake National Park CRLA4384",
+     "Crater Lake National Park CRLA4384",
+     "Crater Lake in Winter 1, Crater Lake National Park",
+     "Crater Lake in Winter 1, Crater Lake National Park"
     ],
-    "query": "Wizard Island"
+    "query": "Oregon Cascades"
    },
    "headline": "DEEP BLUE"
   },
@@ -143,7 +151,7 @@
     "commons": [
      "Old Man of the Lake Crater Lake"
     ],
-    "query": "Crater Lake"
+    "query": "Oregon Cascades"
    },
    "headline": "A FLOATING TREE"
   },
@@ -152,14 +160,15 @@
    "es": "¿Nadarías en un lago dentro de un volcán? Dímelo en los comentarios.",
    "visual": {
     "type": "end",
-    "wiki": [
-     "Crater Lake National Park",
-     "Crater Lake"
-    ],
     "commons": [
-     "Crater Lake winter"
+     "Winter Panoramic, Crater Lake National Park",
+     "Winter Panoramic, Crater Lake National Park",
+     "Winter Panoramic, Crater Lake National Park",
+     "Winter Panoramic, Crater Lake National Park",
+     "Crater Lake in Winter 2, Crater Lake National Park",
+     "Crater Lake in Winter 2, Crater Lake National Park"
     ],
-    "query": "Crater Lake",
+    "query": "Oregon Cascades",
     "big": "WOULD YOU SWIM?"
    }
   }

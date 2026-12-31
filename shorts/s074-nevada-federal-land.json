@@ -39,6 +39,9 @@
   "focus": [
    0.5,
    0.5
+  ],
+  "files": [
+   "Red_Rock_Canyon_National_Conservation_Area_view_031513.JPG"
   ]
  },
  "segments": [
@@ -62,10 +65,10 @@
    "visual": {
     "type": "map",
     "extent": [
-     -125,
-     -105,
-     31,
-     46
+     -128,
+     -100,
+     28,
+     48
     ],
     "highlight": [
      "United States of America"
@@ -159,14 +162,17 @@
    "visual": {
     "type": "end",
     "wiki": [
-     "Valley of Fire State Park",
-     "Red Rock Canyon National Conservation Area"
+     "Valley of Fire State Park"
     ],
     "commons": [
-     "Nevada Desert (2562066152)",
-     "Nevada desert (19952795876)"
+     "Life in the Nevada Desert (19979118585)",
+     "Life in the Nevada Desert (19979118585)",
+     "Life in the Nevada Desert (19979118585)",
+     "Life in the Nevada Desert (19979118585)",
+     "Nevada Desert (2562070172)",
+     "Nevada Desert (2562070172)"
     ],
-    "query": "Nevada desert",
+    "query": "Nevada",
     "big": "GIVE IT BACK?"
    }
   }

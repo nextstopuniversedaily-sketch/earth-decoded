@@ -63,10 +63,10 @@
    "visual": {
     "type": "map",
     "extent": [
-     -100,
-     -80,
-     24,
-     40
+     -112,
+     -70,
+     18,
+     46
     ],
     "highlight": [
      "United States of America"
@@ -126,23 +126,17 @@
    "visual": {
     "type": "map",
     "extent": [
-     -125,
-     -70,
-     25,
+     -128,
+     -64,
+     22,
      52
     ],
     "highlight": [
      "United States of America"
     ],
-    "highlight_box": [
-     -111,
-     -90,
-     29,
-     49
-    ],
     "marker": [
      -100,
-     41
+     42
     ],
     "label": "Louisiana Purchase"
    },
@@ -153,15 +147,15 @@
    "es": "De la noche a la mañana, Estados Unidos duplicó su tamaño. Hoy esa tierra es parte de quince estados, de Luisiana a Montana.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Great Plains",
-     "Missouri River"
-    ],
     "commons": [
-     "Great Plain",
-     "The Great Plains, on Union Pacific system"
+     "Missouri River Aerial Photos 7 17 11 (5951538914)",
+     "Missouri River Aerial Photos 7 17 11 (5951538914)",
+     "Missouri River Aerial Photos 7 17 11 (5951538914)",
+     "Missouri River Aerial Photos 7 17 11 (5951538914)",
+     "Missouri River Aerial Photos - Jul. 17, 2011 (5951516324)",
+     "Missouri River Aerial Photos - Jul. 17, 2011 (5951516324)"
     ],
-    "query": "Great Plains"
+    "query": "Missouri River"
    },
    "headline": "15 STATES"
   },

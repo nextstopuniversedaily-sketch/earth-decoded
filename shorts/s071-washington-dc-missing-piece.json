@@ -57,10 +57,10 @@
    "visual": {
     "type": "map",
     "extent": [
-     -82,
-     -70,
-     34,
-     43
+     -92,
+     -64,
+     30,
+     46
     ],
     "highlight": [
      "United States of America"
@@ -139,13 +139,14 @@
    "visual": {
     "type": "image",
     "commons": [
-     "Washington, D.C. - 2007 aerial view",
-     "Aerial view of Lafayette Park and Washington Mall"
+     "Aerial view of Lafayette Park and Washington Mall, Washington, D.C. LCCN2010630447",
+     "Aerial view of Lafayette Park and Washington Mall, Washington, D.C. LCCN2010630447",
+     "Aerial view of Lafayette Park and Washington Mall, Washington, D.C. LCCN2010630447",
+     "Aerial view of Lafayette Park and Washington Mall, Washington, D.C. LCCN2010630447",
+     "Aerial Photography of Washington, DC 63",
+     "Aerial Photography of Washington, DC 63"
     ],
-    "files": [
-     "Washington, D.C. - 2007 aerial view.jpg"
-    ],
-    "query": "Washington DC aerial"
+    "query": "Washington DC"
    },
    "headline": "68 SQUARE MILES"
   },
@@ -155,14 +156,18 @@
    "visual": {
     "type": "end",
     "wiki": [
-     "Washington Monument",
-     "United States Capitol"
+     "Thomas Jefferson Memorial",
+     "Lincoln Memorial"
     ],
     "commons": [
      "Jefferson Memorial, by Michael Jimenez",
+     "Jefferson Memorial, by Michael Jimenez",
+     "Jefferson Memorial, by Michael Jimenez",
+     "Jefferson Memorial, by Michael Jimenez",
+     "Thomas Jefferson Memorial 2",
      "Thomas Jefferson Memorial 2"
     ],
-    "query": "Washington Monument",
+    "query": "US Capitol",
     "big": "FAIR TRADE?"
    }
   }

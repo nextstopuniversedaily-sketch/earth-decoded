@@ -23,13 +23,12 @@
  ],
  "thumbnail": {
   "files": [
-   "Sea ice at the shore of Utqiaġvik, Alaska.jpg",
-   "Barrow (Utqiaġvik), Alaska, United States (34639184272).jpg"
+   "Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg"
   ],
   "wiki": [
-   "Utqiagvik, Alaska"
+   "Aurora"
   ],
-  "query": "Arctic night",
+  "query": "aurora",
   "white": "NO SUNRISE",
   "accent": "FOR 65 DAYS",
   "badge": "NORTHERNMOST US CITY",
@@ -60,10 +59,10 @@
    "visual": {
     "type": "map",
     "extent": [
-     -170,
-     -140,
-     60,
-     73
+     -178,
+     -128,
+     52,
+     76
     ],
     "highlight": [
      "United States of America"
@@ -108,15 +107,15 @@
    "es": "Pero no está totalmente oscuro. Cerca del mediodía hay unas horas de crepúsculo azul, y en noches despejadas, auroras boreales.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Aurora",
-     "Aurora (astronomy)"
-    ],
     "commons": [
-     "northern lights Alaska",
-     "Aurora borealis Alaska"
+     "Nordkinnhalvoya-polar-night",
+     "Nordkinnhalvoya-polar-night",
+     "Nordkinnhalvoya-polar-night",
+     "Nordkinnhalvoya-polar-night",
+     "Polar Night (94208663)",
+     "Polar Night (94208663)"
     ],
-    "query": "aurora borealis"
+    "query": "Arctic twilight"
    },
    "headline": "BLUE NOON"
   },
@@ -141,17 +140,11 @@
    "text": "And summer flips it all around: from May to early August, the sun never sets, for about eighty days.",
    "es": "Y en verano todo se invierte: de mayo a principios de agosto, el sol nunca se pone, durante unos ochenta días.",
    "visual": {
-    "type": "image",
-    "wiki": [
-     "Midnight sun"
-    ],
-    "commons": [
-     "Midnight sun Arctic",
-     "Sea ice at the shore of Alaska coast"
-    ],
-    "query": "midnight sun"
-   },
-   "headline": "80 DAYS OF DAYLIGHT"
+    "type": "card",
+    "big": "80 DAYS",
+    "label": "of nonstop daylight",
+    "sub": "from May to early August"
+   }
   },
   {
    "text": "Could you live two months without the sun? Tell me in the comments.",
@@ -159,12 +152,17 @@
    "visual": {
     "type": "end",
     "wiki": [
-     "Aurora"
+     "Point Barrow"
     ],
     "commons": [
-     "Aurora borealis Alaska"
+     "Arctic Shore at Barrow Alaska",
+     "Arctic Shore at Barrow Alaska",
+     "Arctic Shore at Barrow Alaska",
+     "Arctic Shore at Barrow Alaska",
+     "Barrow Alaska (1)",
+     "Barrow Alaska (1)"
     ],
-    "query": "aurora borealis",
+    "query": "Alaska",
     "big": "COULD YOU?"
    }
   }
