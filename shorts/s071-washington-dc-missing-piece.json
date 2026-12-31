@@ -1,0 +1,170 @@
+{
+ "number": 71,
+ "publish": "2027-02-01 12:00",
+ "kicker": "STRANGE SHAPE",
+ "title": "Washington, D.C.",
+ "subtitle": "Why is a piece of the diamond missing?",
+ "yt_title": "Why Is Washington, D.C. Missing a Piece? 🇺🇸🤯 #shorts",
+ "yt_title_es": "¿Por qué a Washington D.C. le falta un pedazo? 🇺🇸🤯 #shorts",
+ "description": "Washington, D.C. was designed in 1790 as a perfect square, 10 miles on each side: 100 square miles taken from Maryland and Virginia. In 1846 Congress gave Virginia's part back. That's why D.C. looks like a diamond with a bite taken out of it.\n#WashingtonDC #DC #Virginia #Maryland #Potomac #USHistory #Borders #Geography #EarthDecoded #shorts",
+ "description_es": "Washington D.C. se diseñó en 1790 como un cuadrado perfecto de 16 kilómetros por lado: 259 kilómetros cuadrados tomados de Maryland y Virginia. En 1846 el Congreso le devolvió a Virginia su parte. Por eso D.C. parece un diamante con una mordida.\n#WashingtonDC #EstadosUnidos #Fronteras #shorts",
+ "tags": [
+  "washington dc",
+  "district of columbia",
+  "retrocession",
+  "alexandria",
+  "arlington",
+  "virginia",
+  "maryland",
+  "potomac river",
+  "strange borders",
+  "us history",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Washington, D.C. - 2007 aerial view.jpg"
+  ],
+  "wiki": [
+   "Washington, D.C."
+  ],
+  "query": "Washington DC",
+  "white": "D.C. IS",
+  "accent": "MISSING A PIECE",
+  "badge": "GIVEN BACK IN 1846",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why is the capital of the United States shaped like a diamond with a piece bitten off?",
+   "es": "¿Por qué la capital de Estados Unidos tiene forma de diamante al que le arrancaron un pedazo?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Washington, D.C."
+    ],
+    "query": "Washington DC"
+   }
+  },
+  {
+   "text": "In 1790, Congress decided the new capital would not belong to any state. George Washington picked a spot on the Potomac River.",
+   "es": "En 1790, el Congreso decidió que la nueva capital no pertenecería a ningún estado. George Washington eligió un lugar junto al río Potomac.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -82,
+     -70,
+     34,
+     43
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -77.04,
+     38.9
+    ],
+    "label": "Washington, D.C."
+   },
+   "headline": "ON THE POTOMAC"
+  },
+  {
+   "text": "The plan was a perfect square, ten miles on each side, turned like a diamond. A hundred square miles, taken from Maryland and Virginia.",
+   "es": "El plan era un cuadrado perfecto de dieciséis kilómetros por lado, girado como un diamante. Doscientos cincuenta y nueve kilómetros cuadrados, tomados de Maryland y Virginia.",
+   "visual": {
+    "type": "card",
+    "big": "10 × 10",
+    "label": "miles: a perfect square",
+    "sub": "100 square miles"
+   }
+  },
+  {
+   "text": "Surveyors marked the edges with forty boundary stones. Many of them are still standing today.",
+   "es": "Los topógrafos marcaron los bordes con cuarenta piedras fronterizas. Muchas siguen en pie hoy.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Boundary Markers of the Original District of Columbia"
+    ],
+    "commons": [
+     "District of Columbia boundary stone",
+     "DC boundary stone"
+    ],
+    "query": "Washington DC"
+   },
+   "headline": "40 BOUNDARY STONES"
+  },
+  {
+   "text": "But the Virginia side felt forgotten. The government's buildings were all on the Maryland side, and Alexandria's merchants feared Congress would shut down their slave trade.",
+   "es": "Pero el lado de Virginia se sintió olvidado. Los edificios del gobierno estaban todos del lado de Maryland, y los comerciantes de Alexandria temían que el Congreso prohibiera su comercio de esclavos.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Old Town, Alexandria, Virginia",
+     "Alexandria, Virginia"
+    ],
+    "commons": [
+     "Fountain and farmers' market at Market Square, Old Town Alexandria",
+     "Old Town, Alexandria (50688287918)"
+    ],
+    "query": "Alexandria Virginia"
+   },
+   "headline": "THE VIRGINIA SIDE"
+  },
+  {
+   "text": "So in 1846, Congress gave Virginia's part back. That's today's Arlington and part of Alexandria.",
+   "es": "Así que en 1846 el Congreso le devolvió a Virginia su parte. Hoy son Arlington y parte de Alexandria.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Arlington, Virginia",
+     "Rosslyn, Virginia"
+    ],
+    "commons": [
+     "Arlington Virginia skyline",
+     "Rosslyn skyline"
+    ],
+    "query": "Arlington Virginia"
+   },
+   "headline": "1846: GIVEN BACK"
+  },
+  {
+   "text": "The capital lost about a third of its land. Today it covers about sixty-eight square miles, with the Potomac as its bitten edge.",
+   "es": "La capital perdió cerca de un tercio de su territorio. Hoy mide unos ciento setenta y siete kilómetros cuadrados, con el Potomac como su borde mordido.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Washington, D.C. - 2007 aerial view",
+     "Aerial view of Lafayette Park and Washington Mall"
+    ],
+    "files": [
+     "Washington, D.C. - 2007 aerial view.jpg"
+    ],
+    "query": "Washington DC aerial"
+   },
+   "headline": "68 SQUARE MILES"
+  },
+  {
+   "text": "Should Virginia have kept its piece? Tell me in the comments.",
+   "es": "¿Virginia debió quedarse con su pedazo? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "wiki": [
+     "Washington Monument",
+     "United States Capitol"
+    ],
+    "commons": [
+     "Jefferson Memorial, by Michael Jimenez",
+     "Thomas Jefferson Memorial 2"
+    ],
+    "query": "Washington Monument",
+    "big": "FAIR TRADE?"
+   }
+  }
+ ]
+}

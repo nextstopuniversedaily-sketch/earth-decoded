@@ -1,0 +1,203 @@
+{
+ "number": 69,
+ "publish": "2027-01-30 12:00",
+ "kicker": "LAND DEAL",
+ "title": "The Louisiana Purchase",
+ "subtitle": "Why did France sell the US this much land?",
+ "yt_title": "Why Did France Sell America This Much Land? 🇺🇸🇫🇷🤯 #shorts",
+ "yt_title_es": "¿Por qué Francia le vendió a Estados Unidos tanta tierra? 🇺🇸🇫🇷🤯 #shorts",
+ "description": "In 1803 the United States only wanted to buy New Orleans. Napoleon offered all of Louisiana instead: about 828,000 square miles for $15 million, less than 3 cents an acre. The deal doubled the size of the country and reached into 15 future states.\n#LouisianaPurchase #USA #France #Napoleon #Jefferson #History #Geography #EarthDecoded #shorts",
+ "description_es": "En 1803 Estados Unidos solo quería comprar Nueva Orleans. Napoleón ofreció toda Luisiana: unos 2.1 millones de kilómetros cuadrados por 15 millones de dólares. La compra duplicó el tamaño del país y llegó a 15 futuros estados.\n#CompraDeLuisiana #EstadosUnidos #Francia #Historia #shorts",
+ "tags": [
+  "louisiana purchase",
+  "napoleon",
+  "thomas jefferson",
+  "new orleans",
+  "mississippi river",
+  "us history",
+  "land deal",
+  "usa map",
+  "france",
+  "history",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "map": {
+   "extent": [
+    -128,
+    -64,
+    22,
+    52
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "marker": [
+    -90.07,
+    29.95
+   ],
+   "label": "New Orleans"
+  },
+  "white": "FRANCE SOLD",
+  "accent": "ALL THIS?!",
+  "badge": "$15 MILLION"
+ },
+ "segments": [
+  {
+   "text": "Why did France sell the United States a piece of land so big, it doubled the size of the country?",
+   "es": "¿Por qué Francia le vendió a Estados Unidos un territorio tan grande que duplicó el tamaño del país?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Louisiana Purchase",
+     "Mississippi River"
+    ],
+    "query": "Mississippi River"
+   }
+  },
+  {
+   "text": "In 1803, the young United States had one big problem: New Orleans. Farmers in the West shipped everything down the Mississippi, and France controlled the port at its mouth.",
+   "es": "En 1803, el joven Estados Unidos tenía un gran problema: Nueva Orleans. Los granjeros del oeste enviaban todo por el Misisipi, y Francia controlaba el puerto de su desembocadura.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -100,
+     -80,
+     24,
+     40
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -90.07,
+     29.95
+    ],
+    "label": "New Orleans"
+   },
+   "headline": "THE KEY PORT"
+  },
+  {
+   "text": "So President Thomas Jefferson sent diplomats to Paris to buy just the city.",
+   "es": "Así que el presidente Thomas Jefferson mandó diplomáticos a París para comprar solo la ciudad.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "New Orleans",
+     "French Quarter",
+     "Jackson Square"
+    ],
+    "commons": [
+     "New Orleans French Quarter",
+     "Jefferson Memorial, by Michael Jimenez"
+    ],
+    "query": "New Orleans"
+   },
+   "headline": "JUST ONE CITY"
+  },
+  {
+   "text": "But Napoleon surprised them. His army had just lost a brutal war in Haiti, and he needed money for a new war with Britain. So he offered everything: the whole Louisiana territory.",
+   "es": "Pero Napoleón los sorprendió. Su ejército acababa de perder una guerra brutal en Haití, y necesitaba dinero para una nueva guerra con Gran Bretaña. Así que ofreció todo: el territorio entero de Luisiana.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Napoleon",
+     "The Emperor Napoleon in His Study at the Tuileries"
+    ],
+    "query": "Napoleon"
+   },
+   "headline": "NAPOLEON'S OFFER"
+  },
+  {
+   "text": "The price? Fifteen million dollars, for about 828,000 square miles. That's less than three cents an acre.",
+   "es": "¿El precio? Quince millones de dólares por unos 2.1 millones de kilómetros cuadrados. Menos de siete centavos de dólar por hectárea.",
+   "visual": {
+    "type": "card",
+    "big": "$15 MILLION",
+    "label": "for 828,000 square miles",
+    "sub": "less than 3 cents an acre"
+   }
+  },
+  {
+   "text": "That land stretched from the Gulf of Mexico to Canada, and from the Mississippi to the Rocky Mountains.",
+   "es": "Esa tierra iba del golfo de México hasta Canadá, y del Misisipi hasta las montañas Rocosas.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -125,
+     -70,
+     25,
+     52
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "highlight_box": [
+     -111,
+     -90,
+     29,
+     49
+    ],
+    "marker": [
+     -100,
+     41
+    ],
+    "label": "Louisiana Purchase"
+   },
+   "headline": "GULF TO CANADA"
+  },
+  {
+   "text": "Overnight, the United States doubled in size. Today, that land is part of fifteen states, from Louisiana to Montana.",
+   "es": "De la noche a la mañana, Estados Unidos duplicó su tamaño. Hoy esa tierra es parte de quince estados, de Luisiana a Montana.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Great Plains",
+     "Missouri River"
+    ],
+    "commons": [
+     "Great Plain",
+     "The Great Plains, on Union Pacific system"
+    ],
+    "query": "Great Plains"
+   },
+   "headline": "15 STATES"
+  },
+  {
+   "text": "There was a catch: millions of acres were Native American homelands. France sold land it barely controlled.",
+   "es": "Había un detalle: millones de hectáreas eran tierras de pueblos nativos. Francia vendió tierras que casi no controlaba.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Missouri River",
+     "Badlands National Park"
+    ],
+    "commons": [
+     "Missouri River Aerial Inspection (6124222619)",
+     "Missouri River Aerial Photos 7 17 11"
+    ],
+    "query": "Missouri River"
+   },
+   "headline": "WHOSE LAND?"
+  },
+  {
+   "text": "Was this the best deal in history? Tell me in the comments.",
+   "es": "¿Fue la mejor compra de la historia? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "wiki": [
+     "Mississippi River",
+     "Gateway Arch"
+    ],
+    "commons": [
+     "Gateway Arch St. Louis",
+     "FEMA - 36509 - Aerial of Mississippi River in Missouri"
+    ],
+    "query": "Mississippi River",
+    "big": "BEST DEAL?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "number": 75,
+ "publish": "2027-02-05 12:00",
+ "kicker": "ISLAND RECORD",
+ "title": "Manitoulin Island",
+ "subtitle": "The biggest island in any lake on Earth",
+ "yt_title": "Why Does This Island in Canada Have 100 Lakes of Its Own? 🇨🇦🤯 #shorts",
+ "yt_title_es": "¿Por qué esta isla de Canadá tiene más de 100 lagos propios? 🇨🇦🤯 #shorts",
+ "description": "Manitoulin Island, in Lake Huron, Ontario, is the largest island in a freshwater lake in the world: about 1,068 square miles. It has more than 100 lakes of its own, including Lake Manitou, the largest lake on an island in a freshwater lake. Some of those lakes even have islands.\n#ManitoulinIsland #Canada #Ontario #LakeHuron #GreatLakes #Islands #Geography #EarthDecoded #shorts",
+ "description_es": "La isla Manitoulin, en el lago Hurón, Ontario, es la isla más grande en un lago de agua dulce del mundo: unos 2,766 kilómetros cuadrados. Tiene más de 100 lagos propios, y algunos de ellos tienen islas.\n#Manitoulin #Canada #LagoHuron #Islas #shorts",
+ "tags": [
+  "manitoulin island",
+  "lake huron",
+  "ontario",
+  "canada",
+  "great lakes",
+  "lake manitou",
+  "islands",
+  "largest lake island",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "map": {
+   "extent": [
+    -86,
+    -78,
+    43,
+    47.5
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "marker": [
+    -82.2,
+    45.75
+   ],
+   "label": "Manitoulin Island"
+  },
+  "white": "A LAKE INSIDE",
+  "accent": "AN ISLAND?!",
+  "badge": "100+ LAKES"
+ },
+ "segments": [
+  {
+   "text": "Why does this island in Canada have more than a hundred lakes of its own?",
+   "es": "¿Por qué esta isla de Canadá tiene más de cien lagos propios?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Manitoulin Island"
+    ],
+    "commons": [
+     "Manitoulin Island"
+    ],
+    "query": "Lake Huron"
+   }
+  },
+  {
+   "text": "This is Manitoulin Island, in Lake Huron, Ontario. It's the largest island in any freshwater lake on Earth.",
+   "es": "Esta es la isla Manitoulin, en el lago Hurón, en Ontario. Es la isla más grande de cualquier lago de agua dulce en la Tierra.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -88,
+     -76,
+     41.5,
+     48
+    ],
+    "highlight": [
+     "Canada"
+    ],
+    "marker": [
+     -82.2,
+     45.75
+    ],
+    "label": "Manitoulin Island"
+   },
+   "headline": "IN LAKE HURON"
+  },
+  {
+   "text": "It covers about one thousand sixty-eight square miles. That's more than twice the size of the city of Los Angeles.",
+   "es": "Mide unos dos mil setecientos sesenta y seis kilómetros cuadrados. Es más del doble del tamaño de la ciudad de Los Ángeles.",
+   "visual": {
+    "type": "card",
+    "big": "1,068 SQ MI",
+    "label": "the biggest lake island on Earth",
+    "sub": "2x the size of Los Angeles"
+   }
+  },
+  {
+   "text": "Ice Age glaciers scraped hollows into the island's limestone. Those filled with water, and now Manitoulin has more than a hundred lakes.",
+   "es": "Los glaciares de la Edad de Hielo excavaron huecos en la roca caliza de la isla. Se llenaron de agua, y ahora Manitoulin tiene más de cien lagos.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Manitoulin Island (77 of 125)",
+     "Manitoulin Island (3 of 125)"
+    ],
+    "files": [
+     "Manitoulin Island (77 of 125) (47993717593).jpg"
+    ],
+    "query": "Lake Huron"
+   },
+   "headline": "100+ LAKES"
+  },
+  {
+   "text": "The biggest, Lake Manitou, is the largest lake on an island in a freshwater lake anywhere in the world.",
+   "es": "El más grande, el lago Manitou, es el lago más grande del mundo dentro de una isla en un lago de agua dulce.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Manitoulin Island (68 of 125)",
+     "Manitoulin Island (65 of 125)"
+    ],
+    "query": "Lake Huron"
+   },
+   "headline": "LAKE MANITOU"
+  },
+  {
+   "text": "And it gets stranger. Some of those lakes have islands, so you can stand on an island, in a lake, on an island, in a lake.",
+   "es": "Y se pone más raro. Algunos de esos lagos tienen islas, así que puedes pararte en una isla, en un lago, en una isla, en un lago.",
+   "visual": {
+    "type": "image",
+    "commons": [
+     "Manitoulin Island (62 of 125)",
+     "Manitoulin Island (76 of 125)"
+    ],
+    "query": "Lake Huron"
+   },
+   "headline": "ISLAND IN A LAKE..."
+  },
+  {
+   "text": "The island is home to more than thirteen thousand people, and the Wiikwemkoong First Nation. Cars cross from the mainland on a swing bridge built in 1913.",
+   "es": "En la isla viven más de trece mil personas, y la Primera Nación Wiikwemkoong. Los autos cruzan desde tierra firme por un puente giratorio construido en 1913.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Little Current Swing Bridge",
+     "Little Current, Ontario"
+    ],
+    "commons": [
+     "Little Current swing bridge",
+     "Manitoulin Island (1 of 125)"
+    ],
+    "query": "Lake Huron"
+   },
+   "headline": "THE 1913 BRIDGE"
+  },
+  {
+   "text": "Would you visit an island with a hundred lakes? Tell me in the comments.",
+   "es": "¿Visitarías una isla con cien lagos? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "commons": [
+     "Manitoulin Island (111 of 125)",
+     "Manitoulin Island (78 of 125)"
+    ],
+    "query": "Lake Huron",
+    "big": "WOULD YOU GO?"
+   }
+  }
+ ]
+}

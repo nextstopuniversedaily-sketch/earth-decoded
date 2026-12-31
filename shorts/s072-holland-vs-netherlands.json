@@ -1,0 +1,175 @@
+{
+ "number": 72,
+ "publish": "2027-02-02 12:00",
+ "kicker": "SAME OR NOT?",
+ "title": "Holland vs the Netherlands",
+ "subtitle": "Are they the same country?",
+ "yt_title": "Why Is Holland Not Really a Country? 🇳🇱🤯 #shorts",
+ "yt_title_es": "¿Por qué Holanda no es realmente un país? 🇳🇱🤯 #shorts",
+ "description": "Holland is not a country. It's two of the 12 provinces of the Netherlands: North Holland and South Holland, home to Amsterdam, Rotterdam and The Hague. They were so rich and powerful that their name stuck. In 2020 the Dutch government started promoting the country only as the Netherlands.\n#Netherlands #Holland #Amsterdam #Dutch #Europe #Geography #EarthDecoded #shorts",
+ "description_es": "Holanda no es un país. Son dos de las 12 provincias de los Países Bajos: Holanda Septentrional y Holanda Meridional, donde están Ámsterdam, Róterdam y La Haya. Eran tan ricas y poderosas que su nombre se quedó. En 2020 el gobierno empezó a promocionar al país solo como Países Bajos.\n#PaisesBajos #Holanda #Europa #shorts",
+ "tags": [
+  "holland",
+  "netherlands",
+  "holland vs netherlands",
+  "dutch",
+  "amsterdam",
+  "rotterdam",
+  "the hague",
+  "europe",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "files": [
+   "Windmills at Zaanse Schans, Zaanstad, 2022.jpg",
+   "Zaanse Schans moulins à vent 2024.jpg"
+  ],
+  "wiki": [
+   "Zaanse Schans",
+   "Kinderdijk"
+  ],
+  "query": "windmills",
+  "white": "HOLLAND IS",
+  "accent": "NOT A COUNTRY?!",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Holland and the Netherlands. Are they the same country?",
+   "es": "Holanda y los Países Bajos. ¿Son el mismo país?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Amsterdam"
+    ],
+    "commons": [
+     "Amsterdam Canals - July 2006"
+    ],
+    "query": "Amsterdam"
+   }
+  },
+  {
+   "text": "Not quite. The country is the Netherlands. Holland is just one region of it.",
+   "es": "No exactamente. El país se llama Países Bajos. Holanda es solo una región.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     0,
+     10,
+     49.5,
+     55
+    ],
+    "highlight": [
+     "Netherlands"
+    ],
+    "marker": [
+     4.9,
+     52.37
+    ],
+    "label": "Amsterdam"
+   },
+   "headline": "ONE COUNTRY"
+  },
+  {
+   "text": "The Netherlands has twelve provinces. Two of them are called North Holland and South Holland, along the North Sea coast.",
+   "es": "Los Países Bajos tienen doce provincias. Dos se llaman Holanda Septentrional y Holanda Meridional, en la costa del mar del Norte.",
+   "visual": {
+    "type": "card",
+    "big": "2 OF 12",
+    "label": "provinces are Holland",
+    "sub": "North Holland and South Holland"
+   }
+  },
+  {
+   "text": "But those two hold the big names: Amsterdam, Rotterdam, and The Hague, where the government sits.",
+   "es": "Pero esas dos tienen los grandes nombres: Ámsterdam, Róterdam y La Haya, donde está el gobierno.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Rotterdam",
+     "Erasmusbrug",
+     "Binnenhof"
+    ],
+    "commons": [
+     "Binnenhof in The Hague, Netherlands",
+     "Ridderzaal - Binnenhof - Den Haag"
+    ],
+    "query": "Rotterdam"
+   },
+   "headline": "THE BIG CITIES"
+  },
+  {
+   "text": "In the 1600s, Holland was the richest part of the Dutch Republic. Its ships traded across the world, so foreigners started calling the whole country Holland.",
+   "es": "En el siglo diecisiete, Holanda era la parte más rica de la República Neerlandesa. Sus barcos comerciaban por todo el mundo, así que los extranjeros empezaron a llamar Holanda a todo el país.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Dutch Golden Age",
+     "Dutch East India Company"
+    ],
+    "commons": [
+     "Dutch ships Golden Age painting"
+    ],
+    "query": "Amsterdam"
+   },
+   "headline": "THE NAME STUCK"
+  },
+  {
+   "text": "And the Netherlands simply means the low lands. About a quarter of the country is below sea level, protected by dikes and pumps. That's why the Dutch built so many windmills: to pump the water out.",
+   "es": "Y Países Bajos significa simplemente tierras bajas. Cerca de una cuarta parte del país está bajo el nivel del mar, protegida por diques y bombas. Por eso construyeron tantos molinos: para sacar el agua.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Kinderdijk",
+     "Zaanse Schans"
+    ],
+    "commons": [
+     "Dutch windmill at Kinderdijk pic43",
+     "Dutch windmill at Kinderdijk pic44",
+     "Kinderdijk windmills"
+    ],
+    "query": "windmills Netherlands"
+   },
+   "headline": "THE LOW LANDS"
+  },
+  {
+   "text": "In 2020, the Dutch government decided to promote the country only as the Netherlands, not Holland, to represent the whole country instead of just two provinces.",
+   "es": "En 2020, el gobierno neerlandés decidió promocionar al país solo como Países Bajos, no como Holanda, para representar a todo el país y no solo a dos provincias.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Keukenhof",
+     "Tulip"
+    ],
+    "commons": [
+     "tulip fields Netherlands",
+     "Keukenhof"
+    ],
+    "query": "tulip fields"
+   },
+   "headline": "SINCE 2020"
+  },
+  {
+   "text": "Did you think Holland was the whole country? Tell me in the comments.",
+   "es": "¿Creías que Holanda era todo el país? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "wiki": [
+     "Amsterdam Canal District",
+     "Canals of Amsterdam"
+    ],
+    "commons": [
+     "Amsterdam Canals - July 2006",
+     "A canal in Amsterdam - Sarah Stierch"
+    ],
+    "query": "Amsterdam",
+    "big": "DID YOU KNOW?"
+   }
+  }
+ ]
+}

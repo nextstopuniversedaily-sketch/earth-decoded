@@ -1,0 +1,167 @@
+{
+ "number": 70,
+ "publish": "2027-01-31 12:00",
+ "kicker": "WEIRD LAKE",
+ "title": "Crater Lake",
+ "subtitle": "Why is it so blue?",
+ "yt_title": "Why Is Crater Lake So Blue? 🇺🇸🤯 #shorts",
+ "yt_title_es": "¿Por qué el lago del Cráter es tan azul? 🇺🇸🤯 #shorts",
+ "description": "Crater Lake in Oregon fills the hole left when the volcano Mount Mazama erupted and collapsed about 7,700 years ago. At 1,943 feet deep it's the deepest lake in the United States. No rivers flow in or out: it's filled almost only by rain and snow, which makes it one of the clearest, bluest lakes on Earth.\n#CraterLake #Oregon #Volcano #NationalPark #Lakes #USA #Geography #EarthDecoded #shorts",
+ "description_es": "El lago del Cráter, en Oregón, llena el hueco que quedó cuando el volcán Mazama hizo erupción y se colapsó hace unos 7,700 años. Con 592 metros de profundidad, es el lago más profundo de Estados Unidos. Ningún río entra ni sale: se llena casi solo con lluvia y nieve.\n#LagoDelCrater #Oregon #Volcanes #shorts",
+ "tags": [
+  "crater lake",
+  "oregon",
+  "mount mazama",
+  "volcano",
+  "deepest lake",
+  "national park",
+  "blue lake",
+  "wizard island",
+  "usa",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "wiki": [
+   "Crater Lake",
+   "Crater Lake National Park",
+   "Wizard Island"
+  ],
+  "commons": [
+   "Crater Lake Oregon",
+   "Crater Lake Wizard Island"
+  ],
+  "query": "Crater Lake",
+  "white": "A VOLCANO",
+  "accent": "FULL OF WATER?!",
+  "badge": "1,943 FT DEEP",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why is this lake in Oregon one of the bluest lakes on the planet?",
+   "es": "¿Por qué este lago de Oregón es uno de los lagos más azules del planeta?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Crater Lake"
+    ],
+    "query": "Crater Lake"
+   }
+  },
+  {
+   "text": "This is Crater Lake, in the Cascade Mountains of southern Oregon.",
+   "es": "Este es el lago del Cráter, en la cordillera de las Cascadas, al sur de Oregón.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -128,
+     -114,
+     38,
+     49
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -122.1,
+     42.94
+    ],
+    "label": "Crater Lake"
+   },
+   "headline": "OREGON"
+  },
+  {
+   "text": "About 7,700 years ago, a huge volcano here, Mount Mazama, blew out so much rock that its top collapsed, leaving a giant hole.",
+   "es": "Hace unos 7,700 años, un enorme volcán, el monte Mazama, expulsó tanta roca que su cima se colapsó y dejó un hueco gigante.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Mount Mazama",
+     "Caldera"
+    ],
+    "commons": [
+     "Crater Lake caldera aerial"
+    ],
+    "query": "Crater Lake"
+   },
+   "headline": "A VOLCANO COLLAPSED"
+  },
+  {
+   "text": "Over hundreds of years, rain and snow filled it. Today it's the deepest lake in the United States.",
+   "es": "Durante cientos de años, la lluvia y la nieve lo llenaron. Hoy es el lago más profundo de Estados Unidos.",
+   "visual": {
+    "type": "card",
+    "big": "1,943 FT",
+    "label": "the deepest lake in the US",
+    "sub": "592 meters"
+   }
+  },
+  {
+   "text": "Here's the secret: no rivers flow in or out. Almost all its water falls straight from the sky, so there's almost no mud or sediment to cloud it.",
+   "es": "Este es el secreto: ningún río entra ni sale. Casi toda su agua cae directo del cielo, así que casi no hay lodo ni sedimento que la enturbie.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Crater Lake National Park"
+    ],
+    "commons": [
+     "Crater Lake National Park Oregon"
+    ],
+    "query": "Crater Lake"
+   },
+   "headline": "NO RIVERS IN OR OUT"
+  },
+  {
+   "text": "Clear, deep water soaks up the other colors of sunlight and scatters back the blue. That's why it looks like ink.",
+   "es": "El agua clara y profunda absorbe los otros colores de la luz del sol y refleja el azul. Por eso parece tinta.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Wizard Island"
+    ],
+    "commons": [
+     "Wizard Island Crater Lake"
+    ],
+    "query": "Wizard Island"
+   },
+   "headline": "DEEP BLUE"
+  },
+  {
+   "text": "That island is Wizard Island, a small volcano that grew inside the crater. And a tree trunk called the Old Man of the Lake has floated upright here for more than a hundred years.",
+   "es": "Esa isla es la isla Wizard, un pequeño volcán que creció dentro del cráter. Y un tronco llamado el Viejo del Lago ha flotado de pie aquí por más de cien años.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Old Man of the Lake",
+     "Wizard Island"
+    ],
+    "commons": [
+     "Old Man of the Lake Crater Lake"
+    ],
+    "query": "Crater Lake"
+   },
+   "headline": "A FLOATING TREE"
+  },
+  {
+   "text": "Would you swim in a lake inside a volcano? Tell me in the comments.",
+   "es": "¿Nadarías en un lago dentro de un volcán? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "wiki": [
+     "Crater Lake National Park",
+     "Crater Lake"
+    ],
+    "commons": [
+     "Crater Lake winter"
+    ],
+    "query": "Crater Lake",
+    "big": "WOULD YOU SWIM?"
+   }
+  }
+ ]
+}

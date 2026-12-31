@@ -1,0 +1,174 @@
+{
+ "number": 74,
+ "publish": "2027-02-04 12:00",
+ "kicker": "WHO OWNS IT?",
+ "title": "Nevada",
+ "subtitle": "Why does the government own 80% of it?",
+ "yt_title": "Why Does the US Government Own 80% of Nevada? 🇺🇸🤯 #shorts",
+ "yt_title_es": "¿Por qué el gobierno de EE. UU. es dueño del 80% de Nevada? 🇺🇸🤯 #shorts",
+ "description": "About 80% of Nevada is federal land, more than any other state. When Nevada joined the Union in 1864, it had to give up any claim to the unclaimed public land, and almost nobody wanted to homestead the dry Great Basin desert. Today most of it is managed by the Bureau of Land Management.\n#Nevada #FederalLand #BLM #GreatBasin #LasVegas #USA #Geography #EarthDecoded #shorts",
+ "description_es": "Cerca del 80% de Nevada es tierra federal, más que en cualquier otro estado. Cuando Nevada se unió a la Unión en 1864, tuvo que renunciar a las tierras públicas sin dueño, y casi nadie quiso poblar el seco desierto de la Gran Cuenca.\n#Nevada #EstadosUnidos #Desierto #shorts",
+ "tags": [
+  "nevada",
+  "federal land",
+  "bureau of land management",
+  "blm",
+  "great basin",
+  "las vegas",
+  "public land",
+  "usa map",
+  "us states",
+  "geography",
+  "earth decoded",
+  "shorts"
+ ],
+ "thumbnail": {
+  "wiki": [
+   "Valley of Fire State Park",
+   "Great Basin Desert",
+   "Black Rock Desert"
+  ],
+  "commons": [
+   "Life in the Nevada Desert",
+   "Nevada Desert (2562070172)"
+  ],
+  "query": "Nevada desert",
+  "white": "WHO OWNS",
+  "accent": "NEVADA?",
+  "badge": "80% FEDERAL LAND",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "text": "Why does the United States government own about eighty percent of Nevada?",
+   "es": "¿Por qué el gobierno de Estados Unidos es dueño de cerca del ochenta por ciento de Nevada?",
+   "visual": {
+    "type": "title",
+    "wiki": [
+     "Great Basin Desert"
+    ],
+    "commons": [
+     "Life in the Nevada Desert"
+    ],
+    "query": "Nevada desert"
+   }
+  },
+  {
+   "text": "Nevada is the seventh-largest state, but if you add up all the private land, it's only a small slice of the map.",
+   "es": "Nevada es el séptimo estado más grande, pero si sumas toda la tierra privada, es solo una pequeña parte del mapa.",
+   "visual": {
+    "type": "map",
+    "extent": [
+     -125,
+     -105,
+     31,
+     46
+    ],
+    "highlight": [
+     "United States of America"
+    ],
+    "marker": [
+     -116.6,
+     39.3
+    ],
+    "label": "Nevada"
+   },
+   "headline": "THE SILVER STATE"
+  },
+  {
+   "text": "About eighty percent is federal land, the highest share of any state. Most of it is run by the Bureau of Land Management.",
+   "es": "Cerca del ochenta por ciento es tierra federal, la proporción más alta de cualquier estado. La mayor parte la administra la Oficina de Administración de Tierras.",
+   "visual": {
+    "type": "card",
+    "big": "80%",
+    "label": "of Nevada is federal land",
+    "sub": "more than any other state"
+   }
+  },
+  {
+   "text": "It goes back to 1864. Nevada was rushed into the Union during the Civil War, and to get in, it had to give up any claim to the unclaimed public land.",
+   "es": "Todo empezó en 1864. Nevada entró rápido a la Unión durante la Guerra Civil, y para entrar, tuvo que renunciar a las tierras públicas sin dueño.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Nevada State Capitol"
+    ],
+    "commons": [
+     "Nevada State Capitol Carson City"
+    ],
+    "query": "Carson City Nevada"
+   },
+   "headline": "1864: THE DEAL"
+  },
+  {
+   "text": "The plan was that settlers would claim it over time. But this is the Great Basin, one of the driest places in the country.",
+   "es": "La idea era que los colonos la fueran reclamando con el tiempo. Pero esta es la Gran Cuenca, uno de los lugares más secos del país.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Black Rock Desert",
+     "Great Basin Desert"
+    ],
+    "commons": [
+     "Black Rock Desert Playa in Nevada",
+     "Nevada Desert (2561238289)"
+    ],
+    "query": "Nevada desert"
+   },
+   "headline": "TOO DRY TO FARM"
+  },
+  {
+   "text": "A family farm of a hundred and sixty acres was useless with no water. So almost nobody claimed it, and the land stayed federal.",
+   "es": "Una granja familiar de sesenta y cinco hectáreas no servía sin agua. Así que casi nadie la reclamó, y la tierra se quedó en manos federales.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Great Basin National Park",
+     "Wheeler Peak (Nevada)"
+    ],
+    "commons": [
+     "Great Basin National Park"
+    ],
+    "query": "Great Basin"
+   },
+   "headline": "NOBODY WANTED IT"
+  },
+  {
+   "text": "Today it's used for cattle grazing, mining, wild horses, and military sites, while most Nevadans live packed into cities like Las Vegas.",
+   "es": "Hoy se usa para ganado, minería, caballos salvajes y bases militares, mientras la mayoría de los habitantes vive apretada en ciudades como Las Vegas.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Las Vegas Strip",
+     "Las Vegas Valley"
+    ],
+    "commons": [
+     "Reflection of the Flamingo Hotel in front of the Bellagio",
+     "Las Vegas Strip at sunset (26744429678)"
+    ],
+    "query": "Las Vegas"
+   },
+   "headline": "CROWDED CITIES"
+  },
+  {
+   "text": "Should the government give this land back to Nevada? Tell me in the comments.",
+   "es": "¿El gobierno debería devolverle esta tierra a Nevada? Dímelo en los comentarios.",
+   "visual": {
+    "type": "end",
+    "wiki": [
+     "Valley of Fire State Park",
+     "Red Rock Canyon National Conservation Area"
+    ],
+    "commons": [
+     "Nevada Desert (2562066152)",
+     "Nevada desert (19952795876)"
+    ],
+    "query": "Nevada desert",
+    "big": "GIVE IT BACK?"
+   }
+  }
+ ]
+}
