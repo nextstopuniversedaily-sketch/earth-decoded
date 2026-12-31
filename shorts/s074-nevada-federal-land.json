@@ -154,18 +154,10 @@
    "es": "¿El gobierno debería devolverle esta tierra a Nevada? Dímelo en los comentarios.",
    "visual": {
     "type": "end",
-    "commons": [
-     "Black Rock Desert Playa in Nevada (35428075856)",
-     "Black Rock Desert Playa in Nevada (35428075856)",
-     "Black Rock Desert Playa in Nevada (35428075856)",
-     "Black Rock Desert Playa in Nevada (35428075856)",
-     "Black Rock Desert Playa in Nevada (35428075856)",
-     "Black Rock Desert Playa in Nevada (35428075856)",
-     "Nevada Desert (2561238289)",
-     "Nevada Desert (2561238289)",
-     "Nevada Desert (2561238289)"
+    "wiki": [
+     "Great Basin Desert"
     ],
-    "query": "Lake Mead",
+    "query": "Great Basin",
     "big": "GIVE IT BACK?"
    }
   }
