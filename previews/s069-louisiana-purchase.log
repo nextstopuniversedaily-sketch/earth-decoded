@@ -1,4 +1,4 @@
-[0;93m2026-12-31 22:32:33.120687070 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-31 22:52:56.335856200 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 69: The Louisiana Purchase
   audio 74.1s
   segment 1/9 [title] 6.5s
@@ -9,16 +9,13 @@
   segment 4/9 [image] 12.9s
   segment 5/9 [card] 8.8s
   segment 6/9 [map] 6.6s
-  - skip File:Great_plains_storm_-_Great_Sand_Dunes_National_Park.jpg: license 'CC BY-SA 2.0'
-  - skip File:Missouri_River_in_2021_01.jpg: license 'CC BY-SA 4.0'
-  ! commons search failed Great Plain 'query'
-  ! commons search failed The Great Plains, on Union Pacific system 'query'
-  NASA 'Great Plains' -> iss042e049059: iss042e049059
+  WIKI File:Missouri River Aerial Photos 7 17 11 (5951538914).jpg (Public domain)
   segment 7/9 [image] 8.8s
   - skip File:Missouri_River_in_2021_01.jpg: license 'CC BY-SA 4.0'
   - skip File:MK00609_Badlands.jpg: license 'CC BY-SA 3.0'
-  WIKI File:Missouri River Aerial Inspection (6124222619).jpg (Public domain)
+  ! commons search failed Missouri River Aerial Inspection (6124222619) 'query'
+  WIKI File:Missouri River Aerial Photos 7 17 11 (5951539886).jpg (Public domain)
   segment 8/9 [image] 7.5s
   WIKI File:Efmo_View_from_Fire_Point.jpg (Public domain)
   segment 9/9 [end] 4.4s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s069.mp4 (14.6 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s069.mp4 (13.3 MB)
