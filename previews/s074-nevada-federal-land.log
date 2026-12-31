@@ -1,4 +1,4 @@
-[0;93m2026-12-31 23:02:56.348806162 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-31 23:13:18.387932901 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Short 74: Nevada
   audio 66.3s
   WIKI File:Red_Rock_Canyon_National_Conservation_Area_view_031513.JPG (CC0)
@@ -13,8 +13,9 @@
   segment 6/8 [image] 9.2s
   - skip File:Las_Vegas_Strip_09_2017_4897.jpg: license 'CC BY-SA 4.0'
   WIKI File:View_of_Las_Vegas'_strip_from_the_helicopter.jpg (CC BY 2.0)
-  segment 7/8 [image] 10.2s
+  segment 7/8 [image] 10.1s
   - skip File:Valley_of_fire_State_Park.jpg: license 'CC BY-SA 3.0'
+  ! commons search failed Life in the Nevada Desert (19979118585) 'query'
   WIKI File:Life in the Nevada Desert (19979118585).jpg (Public domain)
   segment 8/8 [end] 5.0s
-  -> /home/runner/work/earth-decoded/earth-decoded/videos/s074.mp4 (25.8 MB)
+  -> /home/runner/work/earth-decoded/earth-decoded/videos/s074.mp4 (25.9 MB)
