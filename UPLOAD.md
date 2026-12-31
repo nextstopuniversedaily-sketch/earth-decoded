@@ -2688,7 +2688,33 @@ Holanda no es un país. Son dos de las 12 provincias de los Países Bajos: Holan
 ## 83. Wed Feb 3, 12:00 PM · Short
 **Why Does This US Town Go 2 Months Without Sunrise? 🇺🇸🤯 #shorts**
 
-_Still rendering — check back in a few minutes._
+- ⬇️ **Video:** [download](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s073.mp4)
+- 🖼️ **Thumbnail:** already built into the first frame of the video — nothing to do. ([image](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/previews/sthumb-s073.jpg) if Studio offers "Upload thumbnail")
+- 💬 **Subtitles:** [English .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s073.en.srt) · [Spanish .srt](https://github.com/nextstopuniversedaily-sketch/earth-decoded/raw/main/videos/s073.es.srt)
+
+**Title** (copy):
+```text
+Why Does This US Town Go 2 Months Without Sunrise? 🇺🇸🤯 #shorts
+```
+**Description** (copy):
+```text
+Utqiaġvik, formerly Barrow, is the northernmost city in the United States. Every November the sun sets and doesn't rise again for about 65 days. In summer it's the opposite: the sun doesn't set for about 80 days.
+#Utqiagvik #Barrow #Alaska #PolarNight #Arctic #USA #Geography #EarthDecoded #shorts
+```
+**Tags** (copy):
+```text
+utqiagvik, barrow alaska, polar night, midnight sun, alaska, arctic, northernmost city, usa, geography, earth decoded, shorts
+```
+<details><summary>Spanish title & description (optional: Studio → Languages → Add translation)</summary>
+
+```text
+¿Por qué este pueblo de EE. UU. pasa 2 meses sin amanecer? 🇺🇸🤯 #shorts
+```
+```text
+Utqiaġvik, antes llamada Barrow, es la ciudad más al norte de Estados Unidos. Cada noviembre el sol se pone y no vuelve a salir por unos 65 días. En verano pasa lo contrario: el sol no se pone por unos 80 días.
+#Utqiagvik #Alaska #NochePolar #shorts
+```
+</details>
 
 ## 84. Thu Feb 4, 12:00 PM · Short
 **Why Does the US Government Own 80% of Nevada? 🇺🇸🤯 #shorts**
