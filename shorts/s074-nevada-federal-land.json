@@ -106,13 +106,9 @@
    "visual": {
     "type": "image",
     "wiki": [
-     "Basin and Range Province"
+     "Great Basin Desert"
     ],
-    "commons": [
-     "Black Rock Desert Playa in Nevada (35428075856)",
-     "Black Rock Desert Playa in Nevada (35428075856)"
-    ],
-    "query": "Great Basin"
+    "query": "Great Basin Desert"
    },
    "headline": "TOO DRY TO FARM"
   },
@@ -155,9 +151,11 @@
    "visual": {
     "type": "end",
     "wiki": [
-     "Great Basin Desert"
+     "Hoover Dam",
+     "Lake Mead",
+     "Lake Tahoe"
     ],
-    "query": "Great Basin",
+    "query": "Lake Tahoe",
     "big": "GIVE IT BACK?"
    }
   }
